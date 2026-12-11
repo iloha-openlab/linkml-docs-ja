@@ -29,12 +29,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout linkml-docs-ja (with upstream submodule)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           submodules: true        # fetch-depth 1 がサブモジュールにも適用される
 
       - name: Checkout OmegaT team project
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           repository: iloha-openlab/omegat-linkml-ja
           path: ${{ env.OMEGAT_PROJECT }}
@@ -47,9 +47,9 @@ jobs:
           java-version: "17"
 
       - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@v4
+        uses: gradle/actions/setup-gradle@v6
         with:
-          gradle-version: "8.5"
+          gradle-version: "8.14"
 
       - name: Generate translated PO files
         working-directory: ${{ env.OMEGAT_PROJECT }}
