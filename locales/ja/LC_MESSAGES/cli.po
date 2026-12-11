@@ -1,0 +1,2598 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2021-2026, LinkML Authors
+# This file is distributed under the same license as the linkml package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr "Project-Id-Version: linkml \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 13:03+0900\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: ja\n"
+"Language-Team: ja <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../cli/config.md:2
+msgid "`linkml config`"
+msgstr ""
+
+#: ../../cli/config.md
+msgid "linkml config"
+msgstr ""
+
+#: ../../linkml ../../linkml:1 config:1
+msgid "LinkML Global Configuration"
+msgstr ""
+
+#: ../../cli/config.md ../../cli/generate.md ../../cli/linkml.md
+msgid "Commands"
+msgstr ""
+
+#: ../../linkml config:1
+msgid "Get a configuration value."
+msgstr ""
+
+#: ../../linkml config:1
+msgid "Set a configuration value in the global..."
+msgstr ""
+
+#: ../../cli/config.md:11
+msgid "`linkml config get`"
+msgstr ""
+
+#: ../../cli/config.md
+msgid "linkml config get"
+msgstr ""
+
+#: ../../linkml config get:1
+msgid ""
+"Get a configuration value. If no setting name is passed, show entire "
+"config"
+msgstr ""
+
+#: ../../cli/config.md ../../cli/generate.md ../../cli/lint.md
+#: ../../cli/validate.md
+msgid "Arguments"
+msgstr ""
+
+#: ../../linkml config get:1 set:1
+msgid "Optional argument"
+msgstr ""
+
+#: ../../cli/config.md:20
+msgid "`linkml config set`"
+msgstr ""
+
+#: ../../cli/config.md
+msgid "linkml config set"
+msgstr ""
+
+#: ../../linkml config set:1
+msgid "Set a configuration value in the global `linkml_config.yaml` file."
+msgstr ""
+
+#: ../../linkml config set:1
+msgid "If a ``value`` is absent, the key is deleted from the global yaml config."
+msgstr ""
+
+#: (full) ../../linkml cli:1 config csv:1 doc:1 erdiagram:1 excel:1
+#: gen-pandera:1 generate golang:1 golr-views:1 graphql:1 graphviz:1 java:1
+#: json-schema:1 jsonld:1 jsonld-context:1 linkml:1 lint:1 namespaces:1
+#: openapi:1 ossie:1 owl:1 plantuml:1 prefix-map:1 project:1 proto:1 pydantic:1
+#: python:1 rdf:1 rust:1 set:1 shacl:1 shex:1 sparql:1 sqla:1 sqltables:1
+#: sqlvalidation:1 sssom:1 summary:1 terminusdb:1 yaml:1 yarrrml:1
+msgid "Required argument"
+msgstr ""
+
+#: ../../cli/entrypoints.md:1
+msgid "Entrypoints"
+msgstr ""
+
+#: ../../cli/entrypoints.md:3
+msgid "Utils"
+msgstr ""
+
+#: ../../cli/entrypoints.md:5
+#, python-brace-format
+msgid "{ref}`linkml-convert <data/conversion:linkml-convert>`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:6
+#, python-brace-format
+msgid "{ref}`linkml-lint <schemas/linter:linkml-lint>`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:7
+msgid "`linkml-sqldb`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:8
+msgid "`linkml-schema-fixer`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:9
+msgid "`linkml-run-examples`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:10
+msgid "`run-tutorial`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:12
+msgid "Validators"
+msgstr ""
+
+#: ../../cli/entrypoints.md:14
+#, python-brace-format
+msgid "{ref}`linkml-validate <code/validator:linkml-validate>`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:15
+msgid "`linkml-jsonschema-validate`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:16
+msgid "`linkml-sparql-validate`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:18
+msgid "Generators"
+msgstr ""
+
+#: ../../cli/entrypoints.md:20
+msgid ""
+"Not all of these have API documentation, try running them with `--help` "
+"and see what happens!"
+msgstr ""
+
+#: ../../cli/entrypoints.md:23
+#, python-brace-format
+msgid "{ref}`gen-jsonld-context <generators/jsonld-context:gen-jsonld-context>`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:24
+#, python-brace-format
+msgid "{ref}`gen-prefix-map <generators/prefixmap:gen-prefix-map>`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:25
+msgid "[gen-csv](../generators/csv.rst)"
+msgstr ""
+
+#: ../../cli/entrypoints.md:26
+msgid "`gen-graphviz`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:27
+msgid "`gen-golang`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:28
+msgid "`gen-golr-views`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:29
+#, python-brace-format
+msgid "{ref}`gen-graphql <generators/graphql:gen-graphql>`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:30
+#, python-brace-format
+msgid "{ref}`gen-java <generators/java:gen-java>`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:31
+#, python-brace-format
+msgid "{ref}`gen-jsonld <generators/jsonld:gen-jsonld>`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:32
+#, python-brace-format
+msgid "{ref}`gen-json-schema <generators/json-schema:gen-json-schema>`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:33
+msgid "`gen-doc`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:34
+msgid "`gen-namespace`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:35
+#, python-brace-format
+msgid "{ref}`gen-owl <generators/owl:gen-owl>`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:36
+msgid "`gen-plantuml`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:37
+#, python-brace-format
+msgid "{ref}`gen-proto <generators/protobuf:gen-proto>`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:38
+msgid "`gen-py-classes`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:39
+#, python-brace-format
+msgid "{ref}`gen-python <generators/python:gen-python>`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:40
+#, python-brace-format
+msgid "{ref}`gen-pydantic <generators/pydantic:gen-pydantic>`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:41
+#, python-brace-format
+msgid "{ref}`gen-rdf <generators/rdf:gen-rdf>`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:42
+#, python-brace-format
+msgid "{ref}`gen-yarrrml <generators/yarrrml:gen-yarrrml>`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:43
+#, python-brace-format
+msgid "{ref}`gen-shex <generators/shex:gen-shex>`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:44
+#, python-brace-format
+msgid "{ref}`gen-shacl <generators/shacl:gen-shacl>`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:45
+#, python-brace-format
+msgid "{ref}`gen-sparql <generators/sparql:gen-sparql>`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:46
+#, python-brace-format
+msgid "{ref}`gen-typescript <generators/typescript:gen-typescript>`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:47
+#, python-brace-format
+msgid "{ref}`gen-terminusdb <generators/terminusdb:gen-terminusdb>`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:48
+msgid "`gen-yaml`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:49
+#, python-brace-format
+msgid "{ref}`gen-erdiagram <generators/erdiagram:gen-erdiagram>`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:50
+#, python-brace-format
+msgid "{ref}`gen-sqla <generators/sqlalchemy:gen-sqla>`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:51
+#, python-brace-format
+msgid "{ref}`gen-sqlddl <generators/sqltable:gen-sqltables>`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:52
+#, python-brace-format
+msgid "{ref}`gen-sqltables <generators/sqltable:gen-sqltables>`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:53
+msgid "`gen-summary`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:54
+#, python-brace-format
+msgid "{ref}`gen-project <generators/project-generator:gen-project>`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:55
+#, python-brace-format
+msgid "{ref}`gen-excel <generators/excel:gen-excel>`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:56
+#, python-brace-format
+msgid "{ref}`gen-sssom <generators/sssom:gen-sssom>`"
+msgstr ""
+
+#: ../../cli/entrypoints.md:57
+#, python-brace-format
+msgid "{ref}`gen-linkml <generators/linkml:gen-linkml>`"
+msgstr ""
+
+#: ../../cli/generate.md:2
+msgid "`linkml generate`"
+msgstr ""
+
+#: ../../cli/generate.md:4
+msgid "Summary"
+msgstr ""
+
+#: ../../cli/generate.md:6
+#, python-brace-format
+msgid ""
+"See the individual [generator](../generators/index.rst) pages, or run "
+"`linkml generate {format} --help` for additional usage information"
+msgstr ""
+
+#: ../../cli/generate.md
+msgid "linkml generate"
+msgstr ""
+
+#: (full):1 ../../linkml ../../linkml:1 generate generate:1
+msgid "Generate formats from a LinkML schema"
+msgstr ""
+
+#: ../../cli/generate.md ../../cli/linkml.md ../../cli/lint.md
+#: ../../cli/validate.md
+msgid "Options"
+msgstr ""
+
+#: (full) (full):1 ../../linkml ../../linkml:1 cli:1 csv:1 doc:1 erdiagram:1
+#: excel:1 gen-pandera:1 generate generate:1 golang:1 golr-views:1 graphql:1
+#: graphviz:1 java:1 json-schema:1 jsonld:1 jsonld-context:1 linkml:1 lint:1
+#: namespaces:1 openapi:1 owl:1 plantuml:1 prefix-map:1 project:1 proto:1
+#: pydantic:1 python:1 rdf:1 rust:1 shacl:1 shex:1 sparql:1 sqla:1 sqltables:1
+#: sqlvalidation:1 sssom:1 summary:1 terminusdb:1 validate:1 yaml:1 yarrrml:1
+msgid "Show the version and exit."
+msgstr ""
+
+#: (full) ../../linkml cli:1 generate generate:1
+msgid "Generate typescript interfaces and types"
+msgstr ""
+
+#: (full) ../../linkml cli:1 generate generate:1
+msgid "CLI for LinkML to DBML generator."
+msgstr ""
+
+#: (full) ../../linkml csv:1 generate generate:1
+msgid "Generate CSV/TSV file from LinkML model"
+msgstr ""
+
+#: ../../linkml generate:1
+msgid "Generate documentation folder from a..."
+msgstr ""
+
+#: (full) ../../linkml erdiagram:1 generate generate:1
+msgid "Generate a mermaid ER diagram from a schema."
+msgstr ""
+
+#: ../../linkml generate:1
+msgid "Generate Excel representation of a LinkML..."
+msgstr ""
+
+#: ../../linkml generate:1
+msgid "Generate Pandera classes to represent a..."
+msgstr ""
+
+#: (full) ../../linkml generate generate:1 golang:1
+msgid "Generate Golang structs from a LinkML schema."
+msgstr ""
+
+#: ../../linkml generate:1
+msgid "Generate GOLR representation of a LinkML..."
+msgstr ""
+
+#: ../../linkml generate:1
+msgid "Generate graphql representation of a..."
+msgstr ""
+
+#: ../../linkml generate:1
+msgid "Generate graphviz representations of the..."
+msgstr ""
+
+#: ../../linkml generate:1
+msgid "Generate java classes to represent a..."
+msgstr ""
+
+#: ../../linkml generate:1
+msgid "Generate JSON Schema representation of a..."
+msgstr ""
+
+#: (full) ../../linkml generate generate:1 jsonld:1
+msgid "Generate JSONLD file from LinkML schema."
+msgstr ""
+
+#: ../../linkml generate:1
+msgid "Generate jsonld @context definition from..."
+msgstr ""
+
+#: ../../linkml generate:1
+msgid "Generate a namespace manager for all of..."
+msgstr ""
+
+#: ../../linkml generate:1
+msgid "Generate an OpenAPI YAML with resources..."
+msgstr ""
+
+#: ../../linkml generate:1
+msgid "Generate an Apache Ossie ontology from a..."
+msgstr ""
+
+#: ../../linkml generate:1
+msgid "Generate an OWL representation of a LinkML..."
+msgstr ""
+
+#: ../../linkml generate:1
+msgid "Generate a UML representation of a LinkML..."
+msgstr ""
+
+#: (full) ../../linkml generate generate:1 project:1
+msgid "Generate an entire project LinkML schema"
+msgstr ""
+
+#: (full) ../../linkml generate generate:1 proto:1
+msgid "Generate proto representation of LinkML model"
+msgstr ""
+
+#: ../../linkml generate:1
+msgid "Generate pydantic classes to represent a..."
+msgstr ""
+
+#: ../../linkml generate:1
+msgid "Generate python classes to represent a..."
+msgstr ""
+
+#: ../../linkml generate:1
+msgid "Generate an RDF representation of a LinkML..."
+msgstr ""
+
+#: (full) ../../linkml generate generate:1 shacl:1
+msgid "Generate SHACL turtle from a LinkML model"
+msgstr ""
+
+#: ../../linkml generate:1
+msgid "Generate a ShEx Schema for a LinkML model"
+msgstr ""
+
+#: (full) ../../linkml generate generate:1 sparql:1
+msgid "Generate SPARQL queries for validation"
+msgstr ""
+
+#: (full) ../../linkml generate generate:1 sqla:1
+msgid "Generate SQL DDL representation"
+msgstr ""
+
+#: (full) ../../linkml generate generate:1 sqltables:1
+msgid "Generate SQL DDL representation."
+msgstr ""
+
+#: ../../linkml generate:1
+msgid "Generate SQL validation queries from..."
+msgstr ""
+
+#: ../../linkml generate:1
+msgid "Generate SSSOM TSV to represent a LinkML..."
+msgstr ""
+
+#: ../../linkml generate:1
+msgid "Generate TSV summary files for viewing in..."
+msgstr ""
+
+#: ../../linkml generate:1
+msgid "Generate TerminusDB JSON-LD schema from a..."
+msgstr ""
+
+#: ../../linkml generate:1
+msgid "Validate input and produce fully resolved..."
+msgstr ""
+
+#: ../../linkml generate:1
+msgid "Generate YARRRML mappings from a LinkML..."
+msgstr ""
+
+#: ../../cli/generate.md:15
+msgid "Complete"
+msgstr ""
+
+#: ../../cli/generate.md:17
+msgid "You'll probably need to use the side navigation bar..."
+msgstr ""
+
+#: ../../cli/generate.md:20
+msgid ""
+"The command isn't actually `linkml generate (full)` it's just a quirk of "
+"the package we use for documenting the cli"
+msgstr ""
+
+#: ../../cli/generate.md:19
+msgid "linkml generate (full)"
+msgstr ""
+
+#: (full) ../../linkml cli:1 generate
+msgid "See https://github.com/linkml/linkml-runtime.js"
+msgstr ""
+
+#: (full) ../../linkml cli:1 generate
+msgid ""
+"If --expand-subproperty-of (default), slots with subproperty_of will "
+"generate union types containing all slot descendants. Use --no-expand-"
+"subproperty-of to disable this behavior."
+msgstr ""
+
+#: (full) ../../linkml cli csv doc erdiagram excel gen-pandera generate golang
+#: golr-views graphql graphviz java json-schema jsonld jsonld-context linkml
+#: lint namespaces openapi ossie owl plantuml prefix-map project proto pydantic
+#: python rdf rust shacl shex sparql sqla sqltables sqlvalidation sssom summary
+#: terminusdb validate yaml yarrrml
+msgid "default"
+msgstr ""
+
+#: (full) ../../linkml cli:1 csv:1 doc:1 erdiagram:1 excel:1 gen-pandera:1
+#: generate golang:1 golr-views:1 graphql:1 graphviz:1 java:1 json-schema:1
+#: jsonld:1 jsonld-context:1 linkml:1 namespaces:1 openapi:1 ossie:1 owl:1
+#: plantuml:1 prefix-map:1 project:1 proto:1 pydantic:1 python:1 rdf:1 rust:1
+#: shacl:1 shex:1 sparql:1 sqla:1 sqltables:1 sqlvalidation:1 sssom:1 summary:1
+#: terminusdb:1 yaml:1 yarrrml:1
+msgid "``True``"
+msgstr ""
+
+#: (full) ../../linkml cli:1 generate
+msgid "Generate slots induced through inheritance"
+msgstr ""
+
+#: (full) ../../linkml cli:1 generate
+msgid "Generate Type checking utils"
+msgstr ""
+
+#: (full) ../../linkml cli:1 csv:1 doc:1 erdiagram:1 excel:1 generate golang:1
+#: golr-views:1 graphql:1 graphviz:1 java:1 json-schema:1 jsonld:1
+#: jsonld-context:1 linkml:1 namespaces:1 openapi:1 ossie:1 owl:1 plantuml:1
+#: prefix-map:1 proto:1 pydantic:1 python:1 rdf:1 rust:1 shacl:1 shex:1
+#: sparql:1 sqla:1 sqltables:1 sqlvalidation:1 sssom:1 summary:1 terminusdb:1
+#: yaml:1 yarrrml:1
+msgid "Output format"
+msgstr ""
+
+#: (full) ../../linkml cli:1 generate
+msgid "``'text'``"
+msgstr ""
+
+#: (full) ../../linkml cli csv doc erdiagram excel generate golang golr-views
+#: graphql graphviz java json-schema jsonld jsonld-context linkml lint
+#: namespaces openapi ossie owl plantuml prefix-map project proto pydantic
+#: python rdf rust shacl shex sparql sqla sqltables sqlvalidation sssom summary
+#: terminusdb yaml yarrrml
+msgid "options"
+msgstr ""
+
+#: (full) ../../linkml cli:1 generate
+msgid "text"
+msgstr ""
+
+#: (full) ../../linkml cli:1 csv:1 doc:1 erdiagram:1 excel:1 generate golang:1
+#: golr-views:1 graphql:1 graphviz:1 java:1 json-schema:1 jsonld:1
+#: jsonld-context:1 linkml:1 namespaces:1 openapi:1 ossie:1 owl:1 plantuml:1
+#: prefix-map:1 proto:1 pydantic:1 python:1 rdf:1 rust:1 shacl:1 shex:1
+#: sparql:1 sqla:1 sqltables:1 sqlvalidation:1 sssom:1 summary:1 terminusdb:1
+#: yaml:1 yarrrml:1
+msgid "Include metadata in output"
+msgstr ""
+
+#: (full) ../../linkml cli:1 csv:1 doc:1 erdiagram:1 excel:1 generate golang:1
+#: golr-views:1 graphql:1 graphviz:1 java:1 json-schema:1 jsonld:1
+#: jsonld-context:1 linkml:1 namespaces:1 openapi:1 ossie:1 owl:1 plantuml:1
+#: prefix-map:1 proto:1 pydantic:1 python:1 rdf:1 rust:1 shacl:1 shex:1
+#: sparql:1 sqla:1 sqltables:1 sqlvalidation:1 sssom:1 summary:1 terminusdb:1
+#: yaml:1 yarrrml:1
+msgid ""
+"Stamp output with the generation_date timestamp. Off by default so output"
+" is reproducible across runs."
+msgstr ""
+
+#: (full) ../../linkml cli:1 csv:1 doc:1 erdiagram:1 excel:1 generate golang:1
+#: golr-views:1 graphql:1 graphviz:1 java:1 json-schema:1 jsonld:1
+#: jsonld-context:1 linkml:1 namespaces:1 openapi:1 ossie:1 owl:1 plantuml:1
+#: prefix-map:1 proto:1 pydantic:1 python:1 rdf:1 rust:1 shacl:1 shex:1
+#: sparql:1 sqla:1 sqltables:1 sqlvalidation:1 sssom:1 summary:1 terminusdb:1
+#: validate:1 yaml:1 yarrrml:1
+msgid "``False``"
+msgstr ""
+
+#: (full) ../../linkml cli:1 csv:1 doc:1 erdiagram:1 excel:1 generate golang:1
+#: golr-views:1 graphql:1 graphviz:1 java:1 json-schema:1 jsonld:1
+#: jsonld-context:1 linkml:1 namespaces:1 openapi:1 ossie:1 owl:1 plantuml:1
+#: prefix-map:1 proto:1 pydantic:1 python:1 rdf:1 rust:1 shacl:1 shex:1
+#: sparql:1 sqla:1 sqltables:1 sqlvalidation:1 sssom:1 summary:1 terminusdb:1
+#: yaml:1 yarrrml:1
+msgid "Use class and slot URIs over model uris"
+msgstr ""
+
+#: (full) ../../linkml cli:1 csv:1 doc:1 erdiagram:1 excel:1 generate golang:1
+#: golr-views:1 graphql:1 graphviz:1 java:1 json-schema:1 jsonld:1
+#: jsonld-context:1 linkml:1 namespaces:1 openapi:1 ossie:1 owl:1 plantuml:1
+#: prefix-map:1 proto:1 pydantic:1 python:1 rdf:1 rust:1 shacl:1 shex:1
+#: sparql:1 sqla:1 sqltables:1 sqlvalidation:1 sssom:1 summary:1 terminusdb:1
+#: yaml:1 yarrrml:1
+msgid "Import mapping file"
+msgstr ""
+
+#: (full) ../../linkml cli:1 csv:1 doc:1 erdiagram:1 excel:1 generate golang:1
+#: golr-views:1 graphql:1 graphviz:1 java:1 json-schema:1 jsonld:1
+#: jsonld-context:1 linkml:1 namespaces:1 openapi:1 ossie:1 owl:1 plantuml:1
+#: prefix-map:1 project:1 proto:1 pydantic:1 python:1 rdf:1 rust:1 shacl:1
+#: shex:1 sparql:1 sqla:1 sqltables:1 sqlvalidation:1 sssom:1 summary:1
+#: terminusdb:1 yaml:1 yarrrml:1
+msgid "Logging level"
+msgstr ""
+
+#: (full) ../../linkml cli:1 csv:1 doc:1 erdiagram:1 excel:1 generate golang:1
+#: golr-views:1 graphql:1 graphviz:1 java:1 json-schema:1 jsonld:1
+#: jsonld-context:1 linkml:1 namespaces:1 openapi:1 ossie:1 owl:1 plantuml:1
+#: prefix-map:1 project:1 proto:1 pydantic:1 python:1 rdf:1 rust:1 shacl:1
+#: shex:1 sparql:1 sqla:1 sqltables:1 sqlvalidation:1 sssom:1 summary:1
+#: terminusdb:1 yaml:1 yarrrml:1
+msgid "``'WARNING'``"
+msgstr ""
+
+#: (full) ../../linkml cli:1 csv:1 doc:1 erdiagram:1 excel:1 generate golang:1
+#: golr-views:1 graphql:1 graphviz:1 java:1 json-schema:1 jsonld:1
+#: jsonld-context:1 linkml:1 namespaces:1 openapi:1 ossie:1 owl:1 plantuml:1
+#: prefix-map:1 project:1 proto:1 pydantic:1 python:1 rdf:1 rust:1 shacl:1
+#: shex:1 sparql:1 sqla:1 sqltables:1 sqlvalidation:1 sssom:1 summary:1
+#: terminusdb:1 yaml:1 yarrrml:1
+msgid "CRITICAL | ERROR | WARNING | INFO | DEBUG"
+msgstr ""
+
+#: (full) ../../linkml cli:1 csv:1 doc:1 erdiagram:1 excel:1 generate golang:1
+#: golr-views:1 graphql:1 graphviz:1 java:1 json-schema:1 jsonld:1
+#: jsonld-context:1 linkml:1 namespaces:1 openapi:1 ossie:1 owl:1 plantuml:1
+#: prefix-map:1 proto:1 pydantic:1 python:1 rdf:1 rust:1 shacl:1 shex:1
+#: sparql:1 sqla:1 sqltables:1 sqlvalidation:1 sssom:1 summary:1 terminusdb:1
+#: yaml:1 yarrrml:1
+msgid "Verbosity. Takes precedence over --log_level."
+msgstr ""
+
+#: (full) ../../linkml cli:1 csv:1 doc:1 erdiagram:1 excel:1 generate golang:1
+#: golr-views:1 graphql:1 graphviz:1 java:1 json-schema:1 jsonld:1
+#: jsonld-context:1 linkml:1 namespaces:1 openapi:1 ossie:1 owl:1 plantuml:1
+#: prefix-map:1 proto:1 pydantic:1 python:1 rdf:1 rust:1 shacl:1 shex:1
+#: sparql:1 sqla:1 sqltables:1 sqlvalidation:1 sssom:1 summary:1 terminusdb:1
+#: yaml:1 yarrrml:1
+msgid "Merge imports into source file (default=mergeimports)"
+msgstr ""
+
+#: (full) ../../linkml cli:1 csv:1 doc:1 erdiagram:1 excel:1 generate golang:1
+#: golr-views:1 graphql:1 graphviz:1 java:1 json-schema:1 jsonld:1
+#: jsonld-context:1 linkml:1 namespaces:1 openapi:1 ossie:1 owl:1 plantuml:1
+#: prefix-map:1 proto:1 pydantic:1 python:1 rdf:1 rust:1 shacl:1 shex:1
+#: sparql:1 sqla:1 sqltables:1 sqlvalidation:1 sssom:1 summary:1 terminusdb:1
+#: yaml:1 yarrrml:1
+msgid "Print a stack trace when an error occurs"
+msgstr ""
+
+#: (full) ../../linkml cli:1 generate
+msgid "**Required** Path to the LinkML schema YAML file"
+msgstr ""
+
+#: (full) ../../linkml cli:1 generate
+msgid ""
+"Path to save the generated DBML file. If not specified, DBML will be "
+"printed to stdout."
+msgstr ""
+
+#: (full) ../../linkml csv:1 generate graphviz:1
+msgid "Class(es) to transform"
+msgstr ""
+
+#: (full) ../../linkml csv:1 generate
+msgid "``'csv'``"
+msgstr ""
+
+#: (full) ../../linkml csv:1 generate
+msgid "csv | tsv"
+msgstr ""
+
+#: (full) ../../linkml doc:1 generate
+msgid "Generate documentation folder from a LinkML YAML schema"
+msgstr ""
+
+#: (full) ../../linkml doc:1 generate
+msgid ""
+"Currently a default set of templates for markdown is provided (see the "
+"folder linkml/generators/docgen/)"
+msgstr ""
+
+#: (full) ../../linkml doc:1 generate
+msgid ""
+"If you specify another format (e.g. html) then you need to provide a "
+"template_directory argument, with a template for each type of entity "
+"inside."
+msgstr ""
+
+#: (full) ../../linkml doc:1 generate
+msgid ""
+"Examples can optionally be integrated into the documentation; to enable "
+"this, pass in the --example-directory argument.  The example directory "
+"should contain one file per example, following the naming convention "
+"<ClassName>-<ExampleName>.<extension>."
+msgstr ""
+
+#: (full) ../../linkml doc:1 generate
+msgid "For example, to include examples on the page for Person, include examples"
+msgstr ""
+
+#: (full) ../../linkml doc:1 generate
+msgid "Person-001.yaml, Person-002.yaml, etc."
+msgstr ""
+
+#: (full) ../../linkml doc:1 generate
+msgid "Currently examples must be in yaml"
+msgstr ""
+
+#: (full) ../../linkml doc:1 generate
+msgid ""
+"Preserve original LinkML names in documentation output (e.g., for page "
+"titles, links, and file names)."
+msgstr ""
+
+#: (full) ../../linkml doc:1 generate
+msgid ""
+"Whether to truncate long (potentially spanning multiple lines) "
+"descriptions of classes, slots, etc., in the docs. Set to true for "
+"truncated descriptions, and false to display full descriptions."
+msgstr ""
+
+#: (full) ../../linkml doc:1 generate
+msgid ""
+"Separate type (class, slot, etc.) outputs in different subfolders for "
+"navigation purposes"
+msgstr ""
+
+#: (full) ../../linkml doc:1 generate json-schema:1
+msgid ""
+"Include LinkML Schema outside of imports mechanism.  Helpful in including"
+" deprecated classes and slots in a separate YAML, and including it when "
+"necessary but not by default (e.g. in documentation or for backwards "
+"compatibility)"
+msgstr ""
+
+#: (full) ../../linkml doc:1 generate
+msgid ""
+"Folder in which example files are found. These are used to make inline "
+"examples"
+msgstr ""
+
+#: (full) ../../linkml doc:1 generate
+msgid "Render also the documentation of elements from imported schemas"
+msgstr ""
+
+#: (full) ../../linkml doc:1 generate
+msgid "Render class table on index page in a hierarchically indented view"
+msgstr ""
+
+#: (full) ../../linkml doc:1 generate
+msgid "Use IDs from class_uri instead of names"
+msgstr ""
+
+#: (full) ../../linkml doc:1 generate
+msgid "Use IDs from slot_uri instead of names"
+msgstr ""
+
+#: (full) ../../linkml doc:1 generate
+msgid "Path to the directory with custom jinja2 templates"
+msgstr ""
+
+#: (full) ../../linkml doc:1 generate python:1
+msgid "Generating metamodel. Only use this for generating meta.py"
+msgstr ""
+
+#: (full) ../../linkml doc:1 generate
+msgid "Metaslot to use to sort elements by e.g. rank, name, title"
+msgstr ""
+
+#: (full) ../../linkml doc:1 generate
+msgid "``'name'``"
+msgstr ""
+
+#: (full) ../../linkml doc:1 generate
+msgid "Include ER diagram of the entire schema on index page."
+msgstr ""
+
+#: (full) ../../linkml doc:1 generate
+msgid "Type of UML diagram to be rendered on class documentation pages."
+msgstr ""
+
+#: (full) ../../linkml doc:1 generate
+msgid "mermaid_class_diagram | plantuml_class_diagram | er_diagram"
+msgstr ""
+
+#: (full) ../../linkml doc:1 generate
+msgid "Dialect or 'flavor' of Markdown used."
+msgstr ""
+
+#: (full) ../../linkml doc:1 generate
+msgid "Name of the index document."
+msgstr ""
+
+#: (full) ../../linkml doc:1 generate
+msgid "``'index'``"
+msgstr ""
+
+#: (full) ../../linkml doc:1 generate
+msgid ""
+"**Required** Path to the directory where you want the Markdown files to "
+"be written to"
+msgstr ""
+
+#: (full) ../../linkml doc:1 erdiagram:1 generate
+msgid "``'markdown'``"
+msgstr ""
+
+#: (full) ../../linkml doc:1 generate
+msgid "markdown | rst | html | latex"
+msgstr ""
+
+#: (full) ../../linkml erdiagram:1 generate
+msgid ""
+"By default, all entities traversable from the tree_root are included. If "
+"no tree_root is present, then all entities are included."
+msgstr ""
+
+#: (full) ../../linkml erdiagram:1 generate
+msgid "To create an ER diagram for selected classes, use the --classes option."
+msgstr ""
+
+#: (full) ../../linkml erdiagram:1 generate
+msgid "Include upstream classes"
+msgstr ""
+
+#: (full) ../../linkml erdiagram:1 generate
+msgid "List of classes to serialize"
+msgstr ""
+
+#: (full) ../../linkml erdiagram:1 generate
+msgid "Maximum number of hops"
+msgstr ""
+
+#: (full) ../../linkml erdiagram:1 generate
+msgid "If True, follow references even if not inlined"
+msgstr ""
+
+#: (full) ../../linkml erdiagram:1 generate
+msgid "If True, do not include abstract classes in the diagram"
+msgstr ""
+
+#: (full) ../../linkml erdiagram:1 generate
+msgid "If True, do not include attributes in entities"
+msgstr ""
+
+#: (full) ../../linkml erdiagram:1 generate
+msgid ""
+"If True, then only the tree_root and entities reachable from the root are"
+" drawn"
+msgstr ""
+
+#: (full) ../../linkml erdiagram:1 generate
+msgid "markdown | mermaid"
+msgstr ""
+
+#: (full) ../../linkml excel:1 generate
+msgid "Generate Excel representation of a LinkML model"
+msgstr ""
+
+#: (full) ../../linkml excel:1 generate
+msgid "Split model into separate Excel workbooks/files, one for each class"
+msgstr ""
+
+#: (full) ../../linkml excel:1 generate
+msgid "Include mixin classes in the generated Excel workbook/workbooks"
+msgstr ""
+
+#: (full) ../../linkml excel:1 generate
+msgid ""
+"Name of Excel spreadsheet to be created, or name of directory to create "
+"split workbooks in"
+msgstr ""
+
+#: (full) ../../linkml excel:1 generate
+msgid "``'xlsx'``"
+msgstr ""
+
+#: (full) ../../linkml excel:1 generate
+msgid "xlsx"
+msgstr ""
+
+#: (full) ../../linkml gen-pandera:1 generate
+msgid "Generate Pandera classes to represent a LinkML model"
+msgstr ""
+
+#: (full) ../../linkml gen-pandera:1 generate
+msgid ""
+"Merge imports into source file. Forwarded to the underlying "
+"``DataframeGenerator`` (and the SchemaLoader used to materialize the "
+"metamodel) so ``gen-pandera`` accepts the same flag every other LinkML "
+"generator CLI does."
+msgstr ""
+
+#: (full) ../../linkml gen-pandera:1 generate
+msgid ""
+"Generator class to use. Options: ['PanderaDataframeGenerator', "
+"'PolarsSchemaDataframeGenerator'] (not used with --package)"
+msgstr ""
+
+#: (full) ../../linkml gen-pandera:1 generate
+msgid ""
+"Optional jinja2 template to use for class generation (not used with "
+"--package)"
+msgstr ""
+
+#: (full) ../../linkml gen-pandera:1 generate
+msgid "Optional jinja2 template directory within module (not used with --package)"
+msgstr ""
+
+#: (full) ../../linkml gen-pandera:1 generate java:1
+msgid "Package name where relevant for generated class files"
+msgstr ""
+
+#: (full) ../../linkml generate golang:1
+msgid ""
+"This generator produces idiomatic Go code with: - Structs for classes - "
+"Const blocks for enums - JSON tags for serialization - Struct embedding "
+"for inheritance"
+msgstr ""
+
+#: (full) ../../linkml generate golang:1
+msgid "Optional jinja2 template directory to use for Go code generation."
+msgstr ""
+
+#: (full) ../../linkml generate golang:1
+msgid ""
+"Pass a directory containing templates with the same name as any of the "
+"default GolangTemplateModel templates to override them. The given "
+"directory will be searched for matching templates, and use the default "
+"templates as a fallback if an override is not found."
+msgstr ""
+
+#: (full) ../../linkml generate golang:1 pydantic:1
+msgid "Available templates to override:"
+msgstr ""
+
+#: (full) ../../linkml generate golang:1
+msgid "- module.go.jinja"
+msgstr ""
+
+#: (full) ../../linkml generate golang:1
+msgid "- struct.go.jinja"
+msgstr ""
+
+#: (full) ../../linkml generate golang:1
+msgid "- field.go.jinja"
+msgstr ""
+
+#: (full) ../../linkml generate golang:1
+msgid "- enum.go.jinja"
+msgstr ""
+
+#: (full) ../../linkml generate golang:1
+msgid "- imports.go.jinja"
+msgstr ""
+
+#: (full) ../../linkml generate golang:1
+msgid ""
+"Generate named Go types for parent slots with is_a children for type "
+"safety."
+msgstr ""
+
+#: (full) ../../linkml generate golang:1
+msgid ""
+"Use pointer types for optional primitives so omitempty only triggers on "
+"nil."
+msgstr ""
+
+#: (full) ../../linkml generate golang:1
+msgid "Sort structs and enums alphabetically for deterministic output."
+msgstr ""
+
+#: (full) ../../linkml generate golang:1
+#, python-brace-format
+msgid ""
+"Path to a YAML config file supplying defaults under 'generator_args: "
+"{golang: {package: ...}}'. Keys are this command's own option names with "
+"dashes as underscores; explicit command-line options always take "
+"precedence over the config file."
+msgstr ""
+
+#: (full) ../../linkml generate golang:1
+msgid "DEPRECATED alias for --package"
+msgstr ""
+
+#: (full) ../../linkml generate golang:1
+msgid "Override the Go package name (default: derived from schema name)"
+msgstr ""
+
+#: (full) ../../linkml generate golang:1
+msgid "``'go'``"
+msgstr ""
+
+#: (full) ../../linkml generate golang:1
+msgid "go | golang"
+msgstr ""
+
+#: (full) ../../linkml generate golr-views:1
+msgid "Generate GOLR representation of a LinkML model"
+msgstr ""
+
+#: (full) ../../linkml generate golr-views:1
+msgid "Output directory"
+msgstr ""
+
+#: (full) ../../linkml generate golr-views:1
+msgid "``'golr-views'``"
+msgstr ""
+
+#: (full) ../../linkml generate golr-views:1
+msgid "``'golr'``"
+msgstr ""
+
+#: (full) ../../linkml generate golr-views:1
+msgid "golr"
+msgstr ""
+
+#: (full) ../../linkml generate graphql:1
+msgid "Generate graphql representation of a LinkML model"
+msgstr ""
+
+#: (full) ../../linkml generate graphql:1
+msgid "Treat warnings about invalid names or schema elements as errors."
+msgstr ""
+
+#: (full) ../../linkml generate graphql:1
+msgid "``'graphql'``"
+msgstr ""
+
+#: (full) ../../linkml generate graphql:1
+msgid "graphql"
+msgstr ""
+
+#: (full) ../../linkml generate graphviz:1
+msgid "Generate graphviz representations of the LinkML model"
+msgstr ""
+
+#: (full) ../../linkml generate graphviz:1
+msgid "Output directory - if supplied, a graph per class will be generated"
+msgstr ""
+
+#: (full) ../../linkml generate graphviz:1
+msgid "Target file -- if supplied, one large graph will be generated"
+msgstr ""
+
+#: (full) ../../linkml generate graphviz:1
+msgid "``'png'``"
+msgstr ""
+
+#: (full) ../../linkml generate graphviz:1
+msgid ""
+"png | bmp | canon | cgimage | cmap | cmapx | cmapx_np | dot | dot_json | "
+"eps | exr | fig | gd | gd2 | gif | gtk | gv | ico | imap | imap_np | "
+"ismap | jp2 | jpe | jpeg | jpg | json | json0 | pct | pdf | pic | pict | "
+"plain | plain-ext | png | pov | ps | ps2 | psd | sgi | svg | svg_inline |"
+" svgz | tga | tif | tiff | tk | vml | vmlz | vrml | wbmp | webp | x11 | "
+"xdot | xdot1.2 | xdot1.4 | xdot_json | xlib"
+msgstr ""
+
+#: (full) ../../linkml generate java:1
+msgid "Generate java classes to represent a LinkML model"
+msgstr ""
+
+#: (full) ../../linkml generate java:1
+msgid "Use aliases when available to name fields"
+msgstr ""
+
+#: (full) ../../linkml generate java:1
+msgid "Treat enums as distinct types rather than strings"
+msgstr ""
+
+#: (full) ../../linkml generate java:1
+msgid "Generate a visitor interface for the specified class"
+msgstr ""
+
+#: (full) ../../linkml generate java:1
+msgid "Name of an additional, arbitrary template to use"
+msgstr ""
+
+#: (full) ../../linkml generate java:1
+msgid ""
+"Optional Java 17 record implementation (deprecated, use --template-"
+"variant=records instead)"
+msgstr ""
+
+#: (full) ../../linkml generate java:1
+msgid ""
+"Optional jinja2 template to use for class generation (takes precedence "
+"over --template-dir)"
+msgstr ""
+
+#: (full) ../../linkml generate java:1
+msgid "Use the specified template variant"
+msgstr ""
+
+#: (full) ../../linkml generate java:1
+msgid "Directory containing the Jinja2 templates to use"
+msgstr ""
+
+#: (full) ../../linkml generate java:1
+#, python-brace-format
+msgid ""
+"Path to a YAML config file supplying defaults under 'generator_args: "
+"{java: {package: ...}}'. Keys are this command's own option names with "
+"dashes as underscores; explicit command-line options always take "
+"precedence over the config file."
+msgstr ""
+
+#: (full) ../../linkml generate java:1
+msgid "Output directory for individually generated class files"
+msgstr ""
+
+#: (full) ../../linkml generate java:1
+msgid "``'output'``"
+msgstr ""
+
+#: (full) ../../linkml generate java:1
+msgid "``'java'``"
+msgstr ""
+
+#: (full) ../../linkml generate java:1
+msgid "java"
+msgstr ""
+
+#: (full) ../../linkml generate json-schema:1
+msgid "Generate JSON Schema representation of a LinkML model"
+msgstr ""
+
+#: (full) ../../linkml generate json-schema:1
+msgid ""
+"Generate references to types rather than inlining them. Note that "
+"declaring a slot as inlined: true will always inline the class"
+msgstr ""
+
+#: (full) ../../linkml generate json-schema:1
+msgid ""
+"Top level class; slots of this class will become top level properties in "
+"the json-schema"
+msgstr ""
+
+#: (full) ../../linkml generate json-schema:1
+msgid ""
+"Allow data to include properties that the schema does not declare. Closed"
+" by default, following the metamodel; an explicit `extra_slots` on a "
+"class always wins. The top level takes its value from the document's root"
+" class."
+msgstr ""
+
+#: (full) ../../linkml generate json-schema:1
+msgid ""
+"Use CURIEs based on class_uri/slot_uri for class definitions and non-"
+"identifier slot properties. Identifier properties retain their slot-name "
+"aliases to match the JSON-LD @id alias."
+msgstr ""
+
+#: (full) ../../linkml generate json-schema:1
+msgid ""
+"When handling range constraints, include all descendants of the range "
+"class instead of just the range class"
+msgstr ""
+
+#: (full) ../../linkml generate json-schema:1
+msgid ""
+"If this is a positive number the resulting JSON will be pretty-printed "
+"with that indent level. Set to 0 to disable pretty-printing and return "
+"the most compact JSON representation"
+msgstr ""
+
+#: (full) ../../linkml generate json-schema:1
+msgid "``4``"
+msgstr ""
+
+#: (full) ../../linkml generate json-schema:1
+msgid "Specify from which slot are JSON Schema 'title' annotations generated."
+msgstr ""
+
+#: (full) ../../linkml generate json-schema:1
+msgid "name | title"
+msgstr ""
+
+#: (full) ../../linkml generate json-schema:1
+msgid ""
+"Deprecated compatibility option; structured patterns are resolved "
+"automatically."
+msgstr ""
+
+#: (full) ../../linkml generate json-schema:1
+msgid ""
+"Preserve original LinkML names in JSON Schema output (e.g., for $defs, "
+"properties, $ref targets)."
+msgstr ""
+
+#: (full) ../../linkml generate json-schema:1
+msgid "If set, expand subproperty_of constraints to enum constraints."
+msgstr ""
+
+#: (full) ../../linkml generate json-schema:1
+msgid ""
+"If set (default), optional slots also accept an explicit JSON null. Use "
+"--no-include-null to forbid explicit null on optional slots."
+msgstr ""
+
+#: (full) ../../linkml generate json-schema:1 linkml:1 prefix-map:1
+#: terminusdb:1
+msgid "``'json'``"
+msgstr ""
+
+#: (full) ../../linkml generate json-schema:1 terminusdb:1
+msgid "json"
+msgstr ""
+
+#: (full) ../../linkml generate jsonld:1
+msgid "Status: incomplete"
+msgstr ""
+
+#: (full) ../../linkml generate jsonld:1
+msgid ""
+"JSONLD context file (default: https://w3id.org/linkml/meta.context.jsonld"
+" and <model>.prefixes.context.jsonld)"
+msgstr ""
+
+#: (full) ../../linkml generate jsonld:1
+msgid ""
+"kwargs passed to the JSONLD Context generator when instantiated. Since "
+"the context is embedded within the JSON-LD document, only the boolean "
+"instance attributes are formally supported, e.g. \"output\" and \"base\" "
+"are not applicable. The `emit_metadata` value is forced to be False."
+msgstr ""
+
+#: (full) ../../linkml generate jsonld:1
+#, python-brace-format
+msgid "multiple kwargs like `-k {key} {value}` can be passed"
+msgstr ""
+
+#: (full) ../../linkml generate jsonld:1
+msgid "``'jsonld'``"
+msgstr ""
+
+#: (full) ../../linkml generate jsonld:1
+msgid "jsonld | json"
+msgstr ""
+
+#: (full) ../../linkml generate jsonld-context:1 prefix-map:1
+msgid "Generate jsonld @context definition from LinkML model"
+msgstr ""
+
+#: (full) ../../linkml generate jsonld-context:1 prefix-map:1
+msgid "Base URI for model"
+msgstr ""
+
+#: (full) ../../linkml generate jsonld-context:1
+msgid "Emit context for prefixes (default=--prefixes)"
+msgstr ""
+
+#: (full) ../../linkml generate jsonld-context:1
+msgid "Emit context for model elements (default=--model)"
+msgstr ""
+
+#: (full) ../../linkml generate jsonld-context:1
+msgid ""
+"Emit non-JSON-LD compliant prefixes as an object (deprecated: use gen-"
+"prefix-map instead)."
+msgstr ""
+
+#: (full) ../../linkml generate jsonld-context:1
+msgid "Also emit a <schema>.frame.jsonld file with @embed rules for framing"
+msgstr ""
+
+#: (full) ../../linkml generate jsonld-context:1
+msgid ""
+"Emit a <schema>.frame.jsonld file with @context embedded directly (single"
+" file)"
+msgstr ""
+
+#: (full) ../../linkml generate jsonld-context:1 owl:1 rdf:1 shex:1 sssom:1
+msgid "Output file name"
+msgstr ""
+
+#: (full) ../../linkml generate jsonld-context:1
+msgid ""
+"For multivalued attributes declare a fix container type ('@set' for "
+"lists, '@index' for dictionaries)."
+msgstr ""
+
+#: (full) ../../linkml generate jsonld-context:1
+msgid ""
+"Use --exclude-imports to exclude imported elements from the generated "
+"JSON-LD context. This is useful when extending an ontology whose terms "
+"already have context definitions in their own JSON-LD context file."
+msgstr ""
+
+#: (full) ../../linkml generate jsonld-context:1
+msgid ""
+"Exclude elements from URL-based external vocabulary imports while keeping"
+" local file imports. Useful when extending ontologies (e.g. W3C VC v2) "
+"whose terms are @protected in their own JSON-LD context."
+msgstr ""
+
+#: (full) ../../linkml generate jsonld-context:1
+msgid ""
+"Deprecated and without effect: values of uri, uriorcurie and the types "
+"derived from them are always IRIs."
+msgstr ""
+
+#: (full) ../../linkml generate jsonld-context:1
+msgid ""
+"Use class_uri/slot_uri CURIEs as class and non-identifier slot context "
+"keys; identifier slots retain their slot-name key and map to @id."
+msgstr ""
+
+#: (full) ../../linkml generate jsonld-context:1
+msgid "``'context'``"
+msgstr ""
+
+#: (full) ../../linkml generate jsonld-context:1
+msgid "context | json"
+msgstr ""
+
+#: (full) ../../linkml generate linkml:1
+msgid "Name of JSON or YAML file to be created"
+msgstr ""
+
+#: (full) ../../linkml generate linkml:1
+msgid "Deprecated: materialize structured patterns as patterns"
+msgstr ""
+
+#: (full) ../../linkml generate linkml:1
+msgid "Materialize induced slots as attributes"
+msgstr ""
+
+#: (full) ../../linkml generate linkml:1
+msgid ""
+"Materialize induced slots as attributes and use the deprecated "
+"structured-pattern materialization behavior"
+msgstr ""
+
+#: (full) ../../linkml generate linkml:1
+msgid "json | yaml"
+msgstr ""
+
+#: (full) ../../linkml generate namespaces:1
+msgid ""
+"Generate a namespace manager for all of the prefixes represented in a "
+"LinkML model"
+msgstr ""
+
+#: (full) ../../linkml generate namespaces:1 python:1
+msgid "``'py'``"
+msgstr ""
+
+#: (full) ../../linkml generate namespaces:1 python:1
+msgid "py"
+msgstr ""
+
+#: (full) ../../linkml generate openapi:1
+msgid ""
+"Generate an OpenAPI YAML with resources modelled with LinkML. If no "
+"OpenAPI template is provided, a generic one with one exemplary class/type"
+" schema is printed out."
+msgstr ""
+
+#: (full) ../../linkml generate openapi:1
+msgid ""
+"OpenAPI template - includes the header, the endpoints and the security "
+"schemes"
+msgstr ""
+
+#: (full) ../../linkml generate openapi:1
+msgid "Keep schemas listed in the template even if not referenced by any endpoint"
+msgstr ""
+
+#: (full) ../../linkml generate openapi:1
+msgid ""
+"Inline enum subschemas into their parent schemas instead of generating "
+"separate schema entries"
+msgstr ""
+
+#: (full) ../../linkml generate openapi:1
+msgid "``'openapi'``"
+msgstr ""
+
+#: (full) ../../linkml generate openapi:1
+msgid "openapi"
+msgstr ""
+
+#: (full) ../../linkml generate ossie:1
+msgid "Generate an Apache Ossie ontology from a LinkML model."
+msgstr ""
+
+#: (full) ../../linkml generate ossie:1
+msgid ""
+"Classes become EntityType concepts, enums and types become ValueType "
+"concepts, slots become relationships, and is_a and mixins become extends."
+" Use --pruning-mode to leave out elements that are not reachable from the"
+" root schema or from the tree root class."
+msgstr ""
+
+#: (full) ../../linkml generate ossie:1
+msgid ""
+"The generator is implemented in ohi LinkML, which is maintained "
+"separately. Please submit bug reports and feature requests to "
+"https://github.com/NeverBlink-OSS/ohi/issues"
+msgstr ""
+
+#: (full) ../../linkml generate ossie:1
+msgid "Show the linkml and ohi LinkML versions and exit."
+msgstr ""
+
+#: (full) ../../linkml generate ossie:1
+msgid "Output file name. Writes to stdout if not given."
+msgstr ""
+
+#: (full) ../../linkml generate ossie:1
+msgid "Tree root class name to use instead of the schema-defined tree_root."
+msgstr ""
+
+#: (full) ../../linkml generate ossie:1
+msgid ""
+"Which unused elements (classes, types, enums) to remove. tree_root - "
+"remove all elements unreachable from the tree_root class. schema - remove"
+" all elements unreachable from any of the classes defined in the root "
+"schema. skip - do not remove unused elements."
+msgstr ""
+
+#: (full) ../../linkml generate ossie:1
+msgid "``'skip'``"
+msgstr ""
+
+#: (full) ../../linkml generate ossie:1
+msgid "skip | schema | tree_root"
+msgstr ""
+
+#: (full) ../../linkml generate ossie:1 yaml:1
+msgid "``'yaml'``"
+msgstr ""
+
+#: (full) ../../linkml generate ossie:1
+msgid "yaml | json"
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid "Generate an OWL representation of a LinkML model"
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid "Generate OWL using default parameters:"
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid "gen-owl my_schema.yaml"
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid ""
+"Note that in previous versions of this generator, the default was to use "
+"type objects and to include metaclasses. To restore this behavior:"
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid "gen-owl --metaclasses --type-objects my_schema.yaml"
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid "For more info, see: https://linkml.io/linkml/generators/owl"
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid ""
+"What kind of metadata profile to use for annotations on generated OWL "
+"objects"
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid "``'linkml'``"
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid "linkml | rdfs | ols"
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid "If true, will model linkml types as objects, not literals"
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid ""
+"If true, include linkml metamodel classes as metaclasses. Note this "
+"introduces punning in OWL-DL"
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid "If true, include linkml metamodel classes as superclasses."
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid ""
+"If true, auto-include annotations from https://www.ebi.ac.uk/ols/docs"
+"/installation-guide"
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid "Suffix to append to schema id to generate OWL Ontology IRI"
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid "``'.owl.ttl'``"
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid "If true, add owl:equivalentClass between a class and a class_uri"
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid "If true, then mixins are represented as existential expressions"
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid "Use model URIs rather than class/slot URIs"
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid "Default OWL type for permissible values"
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid "``'http://www.w3.org/2002/07/owl#Class'``"
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid "IRI separator for enums."
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid "``'#'``"
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid ""
+"If true, suppress owl:allValuesFrom restrictions whose filler is "
+"owl:Thing or the same URI as the property's globally declared rdfs:range,"
+" as these are entailed and carry no additional information. Default will "
+"change to true in a future release."
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid ""
+"If true, suppress owl:minCardinality 0 restrictions. Such axioms are "
+"vacuously satisfied by every individual and never carry information. "
+"Default will change to true in a future release."
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid ""
+"If true, emit a single owl:cardinality restriction when "
+"minimum_cardinality equals maximum_cardinality, instead of separate "
+"owl:minCardinality and owl:maxCardinality. Default will change to true in"
+" a future release."
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid ""
+"If true, translate LinkML enum inherits relationships into OWL "
+"rdfs:subClassOf axioms."
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid ""
+"If true, suppress rdfs:subClassOf owl:unionOf(subclasses) covering axioms"
+" for abstract classes. By default such axioms are emitted for every "
+"abstract class that has direct is_a children. Note: an info message is "
+"logged for abstract classes with zero children (no axiom); a warning is "
+"emitted for one child (equivalence)."
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid ""
+"Deprecated and without effect: slots whose values are IRIs, such as uri "
+"and uriorcurie, are always object properties."
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid ""
+"Default BCP 47 language tag for human-readable string literals (e.g. en, "
+"de, zh-Hans).  When set, rdfs:label, rdfs:comment, skos:definition and "
+"other text annotations are emitted with the specified language tag.  "
+"Element-level in_language overrides this."
+msgstr ""
+
+#: (full) ../../linkml generate owl:1 rdf:1 shacl:1
+msgid ""
+"Reduce blank-node label churn across edits. See "
+"https://linkml.io/linkml/howtos/collaborative-development.html#rdf-in-"
+"version-control"
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid "``'owl'``"
+msgstr ""
+
+#: (full) ../../linkml generate owl:1
+msgid ""
+"owl | ttl | json-ld | xml | n3 | turtle | ttl | ntriples | nt | nt11 | "
+"nquads | trix | trig | hext | patch"
+msgstr ""
+
+#: (full) ../../linkml generate plantuml:1
+msgid ""
+"Generate a UML representation of a LinkML model. PlantUML code print out "
+"only if no directory provided."
+msgstr ""
+
+#: (full) ../../linkml generate plantuml:1
+msgid "Class(es) to emit"
+msgstr ""
+
+#: (full) ../../linkml generate plantuml:1
+msgid ""
+"Output directory - if supplied, PlantUML rendering will be saved in file;"
+" otherwise, only PlantUML code will be printed out"
+msgstr ""
+
+#: (full) ../../linkml generate plantuml:1
+msgid "URL of the Kroki server to use for diagram drawing"
+msgstr ""
+
+#: (full) ../../linkml generate plantuml:1
+msgid "Print out Kroki URL calls instead of sending the real requests"
+msgstr ""
+
+#: (full) ../../linkml generate plantuml:1
+msgid ""
+"Preserve original LinkML names in PlantUML diagram output (e.g., for "
+"class names, slot names, file names)."
+msgstr ""
+
+#: (full) ../../linkml generate plantuml:1
+msgid ""
+"If true, render enumerations referenced by the selected classes as "
+"PlantUML enum blocks and add association arrows from classes to their "
+"enum-typed slots."
+msgstr ""
+
+#: (full) ../../linkml generate plantuml:1
+msgid ""
+"If true, annotate mixin classes with a <<(M,orchid) mixin>> PlantUML spot"
+" stereotype so they are visually distinguishable from regular classes."
+msgstr ""
+
+#: (full) ../../linkml generate plantuml:1
+msgid ""
+"Include all classes and enumerations from the schema. Overrides --classes"
+" and implies all enumerations are rendered."
+msgstr ""
+
+#: (full) ../../linkml generate plantuml:1
+msgid "``'puml'``"
+msgstr ""
+
+#: (full) ../../linkml generate plantuml:1
+msgid "puml | plantuml | png | pdf | jpg | json | svg"
+msgstr ""
+
+#: (full) ../../linkml generate prefix-map:1
+msgid "Output file path"
+msgstr ""
+
+#: (full) ../../linkml generate prefix-map:1
+msgid "json | tsv"
+msgstr ""
+
+#: (full) ../../linkml generate project:1
+msgid "Generate all downstream artefacts using default configuration:"
+msgstr ""
+
+#: (full) ../../linkml generate project:1
+msgid "Exclusion lists: all except ShEx:"
+msgstr ""
+
+#: (full) ../../linkml generate project:1
+msgid "Inclusion lists: only jsonschema and python:"
+msgstr ""
+
+#: (full) ../../linkml generate project:1
+msgid "Configuration, on command line:"
+msgstr ""
+
+#: (full) ../../linkml generate project:1
+msgid "Configuration, via yaml file:"
+msgstr ""
+
+#: (full) ../../linkml generate project:1
+msgid "config.yaml:"
+msgstr ""
+
+#: (full) ../../linkml generate project:1
+msgid ""
+"Both together: ``-A`` is layered over the file setting by setting, so "
+"naming one setting on the command line keeps the rest of that generator's"
+" settings from the file."
+msgstr ""
+
+#: (full) ../../linkml generate project:1
+msgid ""
+"directory in which to place generated files. E.g. linkml_model, "
+"biolink_model"
+msgstr ""
+
+#: (full) ../../linkml generate project:1
+msgid "yaml configuration for generators"
+msgstr ""
+
+#: (full) ../../linkml generate project:1
+msgid "path to yaml configuration"
+msgstr ""
+
+#: (full) ../../linkml generate project:1
+msgid "list of artefacts to be excluded"
+msgstr ""
+
+#: (full) ../../linkml generate project:1
+msgid "list of artefacts to be included. If not set, defaults to all"
+msgstr ""
+
+#: (full) ../../linkml generate project:1
+msgid "Merge imports into source file"
+msgstr ""
+
+#: (full) ../../linkml generate proto:1
+#, python-brace-format
+msgid ""
+"Path to a YAML config file supplying defaults under 'generator_args: "
+"{proto: {importmap: ...}}'. Keys are this command's own option names with"
+" dashes as underscores; explicit command-line options always take "
+"precedence over the config file."
+msgstr ""
+
+#: (full) ../../linkml generate proto:1
+msgid "``'proto'``"
+msgstr ""
+
+#: (full) ../../linkml generate proto:1
+msgid "proto"
+msgstr ""
+
+#: (full) ../../linkml generate pydantic:1
+msgid "Generate pydantic classes to represent a LinkML model"
+msgstr ""
+
+#: (full) ../../linkml generate pydantic:1
+msgid ""
+"Use empty list for optional multivalued defaults instead of None (default"
+" behavior)."
+msgstr ""
+
+#: (full) ../../linkml generate pydantic:1
+msgid ""
+"How to include linkml schema metadata in generated pydantic classes. See "
+"docs for MetadataMode for full description of choices. Default (auto) is "
+"to include all metadata that can't be otherwise represented"
+msgstr ""
+
+#: (full) ../../linkml generate pydantic:1
+msgid "full | except_children | auto | None"
+msgstr ""
+
+#: (full) ../../linkml generate pydantic:1
+msgid "Format generated models with black (must be present in the environment)"
+msgstr ""
+
+#: (full) ../../linkml generate pydantic:1
+msgid "How to handle extra fields in BaseModel."
+msgstr ""
+
+#: (full) ../../linkml generate pydantic:1
+msgid "allow | ignore | forbid"
+msgstr ""
+
+#: (full) ../../linkml generate pydantic:1
+msgid ""
+"List of array representations to accept for array slots. Default is list "
+"of lists."
+msgstr ""
+
+#: (full) ../../linkml generate pydantic:1
+msgid "list | numpydantic | json_schema"
+msgstr ""
+
+#: (full) ../../linkml generate pydantic:1
+msgid "Optional jinja2 template directory to use for class generation."
+msgstr ""
+
+#: (full) ../../linkml generate pydantic:1
+msgid ""
+"Pass a directory containing templates with the same name as any of the "
+"default :class:`.PydanticTemplateModel` templates to override them. The "
+"given directory will be searched for matching templates, and use the "
+"default templates as a fallback if an override is not found"
+msgstr ""
+
+#: (full) ../../linkml generate pydantic:1
+msgid "- attribute.py.jinja"
+msgstr ""
+
+#: (full) ../../linkml generate pydantic:1
+msgid "- base_model.py.jinja"
+msgstr ""
+
+#: (full) ../../linkml generate pydantic:1
+msgid "- class.py.jinja"
+msgstr ""
+
+#: (full) ../../linkml generate pydantic:1
+msgid "- conditional_import.py.jinja"
+msgstr ""
+
+#: (full) ../../linkml generate pydantic:1
+msgid "- enum.py.jinja"
+msgstr ""
+
+#: (full) ../../linkml generate pydantic:1
+msgid "- imports.py.jinja"
+msgstr ""
+
+#: (full) ../../linkml generate pydantic:1
+msgid "- module.py.jinja"
+msgstr ""
+
+#: (full) ../../linkml generate pydantic:1
+msgid "- validator.py.jinja"
+msgstr ""
+
+#: (full) ../../linkml generate pydantic:1
+msgid "``'pydantic'``"
+msgstr ""
+
+#: (full) ../../linkml generate pydantic:1
+msgid "pydantic"
+msgstr ""
+
+#: (full) ../../linkml generate python:1
+msgid "Generate python classes to represent a LinkML model"
+msgstr ""
+
+#: (full) ../../linkml generate python:1
+msgid "Emit metadata heading"
+msgstr ""
+
+#: (full) ../../linkml generate python:1
+msgid "Generate CLASSVAR info"
+msgstr ""
+
+#: (full) ../../linkml generate python:1
+msgid "Generate Slot information"
+msgstr ""
+
+#: (full) ../../linkml generate python:1
+msgid "Validate generated code by compiling it"
+msgstr ""
+
+#: (full) ../../linkml generate rdf:1
+msgid "Generate an RDF representation of a LinkML model"
+msgstr ""
+
+#: (full) ../../linkml generate rdf:1
+msgid "JSONLD context file (default: vendored meta.context.jsonld)"
+msgstr ""
+
+#: (full) ../../linkml generate rdf:1
+msgid "``'/home/miurahr/PyCharmProjects/linkml/packages/linkml_runtime/src/linkml_runtime/linkml_model/jsonld/meta.context.jsonld'``"
+msgstr ""
+
+#: (full) ../../linkml generate rdf:1 shacl:1
+msgid "``'ttl'``"
+msgstr ""
+
+#: (full) ../../linkml generate rdf:1
+msgid ""
+"ttl | hext | json-ld | n3 | nquads | nt | nt11 | ntriples | patch | trig "
+"| trix | ttl | turtle | xml"
+msgstr ""
+
+#: (full) ../../linkml generate rust:1
+msgid "Output directory (crate mode) or .rs file (file mode)"
+msgstr ""
+
+#: (full) ../../linkml generate rust:1
+msgid "Name of the generated crate/module"
+msgstr ""
+
+#: (full) ../../linkml generate rust:1
+msgid ""
+"When enabled, place generated sources under src/generated and create a "
+"shim lib.rs for handwritten code. The shim is only created on first run "
+"and left untouched on subsequent regenerations."
+msgstr ""
+
+#: (full) ../../linkml generate rust:1
+msgid ""
+"Add 'serde' to Cargo.toml default features. Source always includes "
+"#[cfg(feature=\"serde\")] derives/attrs; this flag only enables the crate"
+" feature by default."
+msgstr ""
+
+#: (full) ../../linkml generate rust:1
+msgid ""
+"Add 'pyo3' to Cargo.toml default features and emit Python module glue "
+"(cdylib + #[pymodule]). Source always includes #[cfg(feature=\"pyo3\")] "
+"gates; this flag only enables the crate feature by default."
+msgstr ""
+
+#: (full) ../../linkml generate rust:1
+msgid "Overwrite output if it already exists"
+msgstr ""
+
+#: (full) ../../linkml generate rust:1
+msgid "Generation mode: 'crate' (Cargo package) or 'file' (single .rs)"
+msgstr ""
+
+#: (full) ../../linkml generate rust:1
+msgid "crate | file"
+msgstr ""
+
+#: (full) ../../linkml generate rust:1
+msgid "``'rust'``"
+msgstr ""
+
+#: (full) ../../linkml generate rust:1
+msgid "rust"
+msgstr ""
+
+#: (full) ../../linkml generate shacl:1
+msgid ""
+"Use '--closed' to generate closed SHACL shapes. Use '--non-closed' to "
+"generate open SHACL shapes."
+msgstr ""
+
+#: (full) ../../linkml generate shacl:1
+msgid ""
+"Use --suffix to append given string to SHACL class name (e. g. --suffix "
+"Shape: Person becomes PersonShape)."
+msgstr ""
+
+#: (full) ../../linkml generate shacl:1
+msgid ""
+"Use --include-annotations to include annotations of slots, types, and "
+"classes in the generated SHACL shapes."
+msgstr ""
+
+#: (full) ../../linkml generate shacl:1
+msgid ""
+"Use --exclude-imports to exclude imported elements from the generated "
+"SHACL shapes. This is useful when extending a substantial ontology to "
+"avoid large output files."
+msgstr ""
+
+#: (full) ../../linkml generate shacl:1
+msgid ""
+"If --use-class-uri-names (default), SHACL shape names are based on "
+"class_uri. If --use-native-names, SHACL shape names are based on LinkML "
+"class names from the schema file. Suffixes from the --suffix option can "
+"still be appended."
+msgstr ""
+
+#: (full) ../../linkml generate shacl:1
+msgid ""
+"If --expand-subproperty-of (default), slots with subproperty_of will "
+"generate sh:in constraints containing all slot descendants. Use --no-"
+"expand-subproperty-of to disable this behavior."
+msgstr ""
+
+#: (full) ../../linkml generate shacl:1
+msgid ""
+"Default BCP 47 language tag for human-readable string literals (e.g. en, "
+"de, zh-Hans).  When set, sh:name, sh:description, rdfs:label and "
+"rdfs:comment are emitted with the specified language tag."
+msgstr ""
+
+#: (full) ../../linkml generate shacl:1
+#, python-brace-format
+msgid ""
+"Template string for sh:message on each property shape. Placeholders: "
+"{name} (slot name), {title} (slot title or name), {description} (slot "
+"description), {comments} (slot comments joined with '; '), {class} (class"
+" name), {path} (fully-expanded property IRI). Example: \"{name} "
+"({class}): {description} [{comments}]\""
+msgstr ""
+
+#: (full) ../../linkml generate shacl:1
+msgid ""
+"Emit sh:sparql constraints from LinkML rules: blocks. When enabled "
+"(default), recognised rule patterns (e.g. boolean-guard) are translated "
+"into SHACL-SPARQL constraints on the corresponding sh:NodeShape. Use "
+"--no-emit-rules to suppress rule generation."
+msgstr ""
+
+#: (full) ../../linkml generate shacl:1
+msgid "ttl"
+msgstr ""
+
+#: (full) ../../linkml generate shex:1
+msgid "Generate a ShEx Schema for a  LinkML model"
+msgstr ""
+
+#: (full) ../../linkml generate shex:1
+msgid ""
+"If --expand-subproperty-of (default), slots with subproperty_of will "
+"generate NodeConstraint values containing all slot descendants. Use --no-"
+"expand-subproperty-of to disable this behavior."
+msgstr ""
+
+#: (full) ../../linkml generate shex:1
+msgid ""
+"Reduce blank-node label churn across edits (--format rdf). See "
+"https://linkml.io/linkml/howtos/collaborative-development.html#rdf-in-"
+"version-control"
+msgstr ""
+
+#: (full) ../../linkml generate shex:1
+msgid "``'shex'``"
+msgstr ""
+
+#: (full) ../../linkml generate shex:1
+msgid "shex | json | rdf"
+msgstr ""
+
+#: (full) ../../linkml generate sparql:1
+msgid ""
+"This will generate a directory of queries that can be used for QC over a "
+"triplestore that is conformant to the same LinkML schema."
+msgstr ""
+
+#: (full) ../../linkml generate sparql:1
+msgid "Each query in the directory will be of the form"
+msgstr ""
+
+#: (full) ../../linkml generate sparql:1
+msgid "CHECK_<ConstraintType>_<SchemaElement>.rq"
+msgstr ""
+
+#: (full) ../../linkml generate sparql:1
+msgid "Example:"
+msgstr ""
+
+#: (full) ../../linkml generate sparql:1
+msgid "gen-sparql -d ./sparql/ personinfo.yaml"
+msgstr ""
+
+#: (full) ../../linkml generate sparql:1
+msgid "Directory in which queries will be deposited"
+msgstr ""
+
+#: (full) ../../linkml generate sparql:1
+msgid "``'sparql'``"
+msgstr ""
+
+#: (full) ../../linkml generate sparql:1
+msgid "sparql"
+msgstr ""
+
+#: (full) ../../linkml generate sqla:1
+msgid ""
+"SQLAlchemy style to generate (1 or 2). Defaults to 1. Only applies in "
+"declarative mode."
+msgstr ""
+
+#: (full) ../../linkml generate sqla:1
+msgid "1 | 2"
+msgstr ""
+
+#: (full) ../../linkml generate sqla:1 sqltables:1
+msgid "Emit FK declarations"
+msgstr ""
+
+#: (full) ../../linkml generate sqla:1
+msgid "If True, generate Pydantic classes (imperative mode only)"
+msgstr ""
+
+#: (full) ../../linkml generate sqla:1
+msgid "If True, generate Python datamodel (imperative mode only)"
+msgstr ""
+
+#: (full) ../../linkml generate sqla:1
+msgid "Generate SQL Alchemy declarative vs imperative"
+msgstr ""
+
+#: (full) ../../linkml generate sqla:1
+msgid "``'sqla'``"
+msgstr ""
+
+#: (full) ../../linkml generate sqla:1
+msgid "sqla"
+msgstr ""
+
+#: (full) ../../linkml generate sqltables:1
+msgid "SQL-Alchemy dialect, e.g. sqlite, mysql+odbc"
+msgstr ""
+
+#: (full) ../../linkml generate sqltables:1 sqlvalidation:1
+msgid "``'sqlite'``"
+msgstr ""
+
+#: (full) ../../linkml generate sqltables:1
+msgid "Path to sqlalchemy generated python"
+msgstr ""
+
+#: (full) ../../linkml generate sqltables:1
+msgid "Path to intermediate LinkML YAML of transformed relational model"
+msgstr ""
+
+#: (full) ../../linkml generate sqltables:1
+msgid "Python import header for generated sql-alchemy code"
+msgstr ""
+
+#: (full) ../../linkml generate sqltables:1
+msgid "Default length of varchar based arguments for oracle dialects"
+msgstr ""
+
+#: (full) ../../linkml generate sqltables:1
+msgid "``4096``"
+msgstr ""
+
+#: (full) ../../linkml generate sqltables:1
+msgid "Enable the creation of indexes on all columns generated"
+msgstr ""
+
+#: (full) ../../linkml generate sqltables:1
+msgid ""
+"A manual override to omit the abstract classes, set to true as a default "
+"for testing sake"
+msgstr ""
+
+#: (full) ../../linkml generate sqltables:1
+msgid ""
+"Rename every class-range slot to <slot>_<target_pk> in the emitted DDL so"
+" column names match SQLAlchemy 2.x declarative ORM output (gen-sqlalchemy"
+" --template declarative_2x)."
+msgstr ""
+
+#: (full) ../../linkml generate sqltables:1 sqlvalidation:1
+msgid "``'sql'``"
+msgstr ""
+
+#: (full) ../../linkml generate sqltables:1 sqlvalidation:1
+msgid "sql"
+msgstr ""
+
+#: (full) ../../linkml generate sqlvalidation:1
+msgid "Generate SQL validation queries from LinkML schema."
+msgstr ""
+
+#: (full) ../../linkml generate sqlvalidation:1
+msgid "SQL dialect (sqlite, postgresql)"
+msgstr ""
+
+#: (full) ../../linkml generate sqlvalidation:1
+msgid "Generate queries for required field violations"
+msgstr ""
+
+#: (full) ../../linkml generate sqlvalidation:1
+msgid "Generate queries for min/max value violations"
+msgstr ""
+
+#: (full) ../../linkml generate sqlvalidation:1
+msgid "Generate queries for pattern violations"
+msgstr ""
+
+#: (full) ../../linkml generate sqlvalidation:1
+msgid "Generate queries for enum violations"
+msgstr ""
+
+#: (full) ../../linkml generate sqlvalidation:1
+msgid "Generate queries for unique key violations"
+msgstr ""
+
+#: (full) ../../linkml generate sqlvalidation:1
+msgid "Generate queries for rule (precondition/postcondition) violations"
+msgstr ""
+
+#: (full) ../../linkml generate sqlvalidation:1
+msgid "Include description of tests in generated query"
+msgstr ""
+
+#: (full) ../../linkml generate sssom:1
+msgid "Generate SSSOM TSV to represent a LinkML model"
+msgstr ""
+
+#: (full) ../../linkml generate sssom:1 summary:1
+msgid "``'tsv'``"
+msgstr ""
+
+#: (full) ../../linkml generate sssom:1 summary:1
+msgid "tsv"
+msgstr ""
+
+#: (full) ../../linkml generate summary:1
+msgid "Generate TSV summary files for viewing in Excel and the like"
+msgstr ""
+
+#: (full) ../../linkml generate terminusdb:1
+msgid "Generate TerminusDB JSON-LD schema from a LinkML model"
+msgstr ""
+
+#: (full) ../../linkml generate yaml:1
+msgid "Validate input and produce fully resolved yaml equivalent"
+msgstr ""
+
+#: (full) ../../linkml generate yaml:1
+msgid "Use the raw loader and do not inject additional information"
+msgstr ""
+
+#: (full) ../../linkml generate yaml:1
+msgid "Just validate / generate output (default: generate)"
+msgstr ""
+
+#: (full) ../../linkml generate yaml:1
+msgid "yaml"
+msgstr ""
+
+#: (full) ../../linkml generate yarrrml:1
+msgid "Generate YARRRML mappings from a LinkML schema."
+msgstr ""
+
+#: (full) ../../linkml generate yarrrml:1
+msgid ""
+"YARRRML source shorthand, e.g., data.json~jsonpath or data.csv~csv (TSV "
+"works too)"
+msgstr ""
+
+#: (full) ../../linkml generate yarrrml:1
+#, python-brace-format
+msgid "JSONPath iterator template; supports {Class}, default: \"$[*]\""
+msgstr ""
+
+#: (full) ../../linkml generate yarrrml:1
+msgid "``'yml'``"
+msgstr ""
+
+#: (full) ../../linkml generate yarrrml:1
+msgid "yml | yaml"
+msgstr ""
+
+#: ../../cli/index.md:1
+msgid "CLI"
+msgstr ""
+
+#: ../../cli/index.md:3
+msgid "The CLI interface to LinkML is currently divided into two styles:"
+msgstr ""
+
+#: ../../cli/index.md:4
+msgid "One combined cli underneath [`linkml`](./linkml.md)"
+msgstr ""
+
+#: ../../cli/index.md:5 ../../cli/linkml.md:14
+msgid "[`linkml config`](./config.md)"
+msgstr ""
+
+#: ../../cli/index.md:6 ../../cli/linkml.md:15
+msgid "[`linkml generate`](./generate.md)"
+msgstr ""
+
+#: ../../cli/index.md:7 ../../cli/linkml.md:16
+msgid "[`linkml lint`](./lint.md)"
+msgstr ""
+
+#: ../../cli/index.md:8 ../../cli/linkml.md:17
+msgid "[`linkml validate`](./validate.md)"
+msgstr ""
+
+#: ../../cli/index.md:9
+msgid ""
+"Many independent entrypoints for each generator or tool, see "
+"[Entrypoints](./entrypoints.md)"
+msgstr ""
+
+#: ../../cli/linkml.md:2
+msgid "`linkml`"
+msgstr ""
+
+#: ../../cli/linkml.md
+msgid "linkml"
+msgstr ""
+
+#: ../../linkml:1
+msgid "LinkML: A flexible linked data modeling language"
+msgstr ""
+
+#: ../../linkml:1
+msgid "Converts instance data to and from..."
+msgstr ""
+
+#: ../../linkml:1
+msgid "Helper tools for linkml development"
+msgstr ""
+
+#: ../../linkml:1
+msgid "Process a folder of examples and a folder..."
+msgstr ""
+
+#: ../../linkml:1
+msgid "Apply schema-fixer commands."
+msgstr ""
+
+#: ../../linkml ../../linkml:1 lint:1
+msgid "Run linter on SCHEMA."
+msgstr ""
+
+#: ../../linkml:1
+msgid "Run the LinkML SQL CLI."
+msgstr ""
+
+#: ../../linkml:1
+msgid "Validate data against a LinkML schema, or..."
+msgstr ""
+
+#: ../../cli/linkml.md:10
+msgid "Subcommands"
+msgstr ""
+
+#: ../../cli/linkml.md:12
+msgid "See subpages for further details on commands:"
+msgstr ""
+
+#: ../../cli/lint.md:2
+msgid "`linkml lint`"
+msgstr ""
+
+#: ../../cli/lint.md:4
+msgid ""
+"Validate a LinkML schema against the metamodel and check it against "
+"configurable quality rules."
+msgstr ""
+
+#: ../../cli/lint.md:7 ../../cli/validate.md:6
+msgid "Usage"
+msgstr ""
+
+#: ../../cli/lint.md:13
+msgid "`linkml lint` runs two levels of checking:"
+msgstr ""
+
+#: ../../cli/lint.md:15
+msgid ""
+"**Metamodel validation** — verifies the schema conforms to the LinkML "
+"metamodel (required fields, valid types, URI format, NCName constraints)."
+" This always runs and cannot be disabled."
+msgstr ""
+
+#: ../../cli/lint.md:19
+msgid ""
+"**Quality rules** — checks best practices like naming conventions, "
+"recommended fields, canonical prefixes, and tree root classes. These are "
+"configurable via a `.linkmllint.yaml` configuration file."
+msgstr ""
+
+#: ../../cli/lint.md:23
+msgid ""
+"If you only need to check whether a schema is structurally valid (without"
+" quality rules), use [`linkml validate schema.yaml`](./validate.md) "
+"instead."
+msgstr ""
+
+#: ../../cli/lint.md:26 ../../cli/validate.md:42
+msgid "Deprecated"
+msgstr ""
+
+#: ../../cli/lint.md:28
+msgid ""
+"**`--validate`** — metamodel validation now always runs. This flag has no"
+" effect and will be removed in a future release."
+msgstr ""
+
+#: ../../cli/lint.md:30
+msgid "**`--validate-only`** — use `linkml validate schema.yaml` instead."
+msgstr ""
+
+#: ../../cli/lint.md:32 ../../cli/validate.md:48
+msgid "Reference"
+msgstr ""
+
+#: ../../cli/lint.md
+msgid "linkml lint"
+msgstr ""
+
+#: ../../linkml lint:1
+msgid ""
+"SCHEMA can be a single LinkML YAML file or a directory. If it is a "
+"directory every YAML file found in the directory (recursively) will be "
+"linted."
+msgstr ""
+
+#: ../../linkml lint:1
+msgid "Process files that start with '.'."
+msgstr ""
+
+#: ../../linkml lint:1
+msgid "Custom linter configuration file."
+msgstr ""
+
+#: ../../linkml lint:1
+msgid "Report format."
+msgstr ""
+
+#: ../../linkml lint:1
+msgid "``'terminal'``"
+msgstr ""
+
+#: ../../linkml lint:1
+msgid "terminal | markdown | json | tsv"
+msgstr ""
+
+#: ../../linkml lint:1
+msgid "Metamodel validation now always runs. This flag has no effect.(DEPRECATED)"
+msgstr ""
+
+#: ../../linkml lint:1
+msgid "Use 'linkml validate schema.yaml' instead.(DEPRECATED)"
+msgstr ""
+
+#: ../../linkml lint:1
+msgid "Report file name."
+msgstr ""
+
+#: ../../linkml lint:1
+msgid "Do not exit with an error status if only warnings are found."
+msgstr ""
+
+#: ../../linkml lint:1
+msgid ""
+"Do not exit with an error status if up to this number of warnings (and no"
+" errors) are found."
+msgstr ""
+
+#: ../../linkml lint:1
+msgid "``0``"
+msgstr ""
+
+#: ../../cli/validate.md:2
+msgid "`linkml validate`"
+msgstr ""
+
+#: ../../cli/validate.md:4
+msgid ""
+"Validate data against a LinkML schema, or validate a schema itself "
+"against the metamodel."
+msgstr ""
+
+#: ../../cli/validate.md:8
+msgid "**Validate data against a schema:**"
+msgstr ""
+
+#: ../../cli/validate.md:14
+msgid "**Validate a schema against the metamodel** (no `-s` flag):"
+msgstr ""
+
+#: ../../cli/validate.md:20
+msgid ""
+"When `-s`/`--schema` is omitted, positional arguments are treated as "
+"schema files and validated against the LinkML metamodel — verifying "
+"required fields, correct types, valid URIs, and NCName constraints."
+msgstr ""
+
+#: ../../cli/validate.md:24
+msgid "**Validate and fix data:**"
+msgstr ""
+
+#: ../../cli/validate.md:30
+msgid ""
+"With `--fix`, data is normalized before validation: types are coerced "
+"(e.g. `\"5\"` → `5`), collection forms are restructured, and the "
+"corrected data is output. Any issues that couldn't be fixed are reported."
+msgstr ""
+
+#: ../../cli/validate.md:34
+msgid ""
+"For schema quality checks (naming conventions, recommended fields, "
+"canonical prefixes), use [`linkml lint`](./lint.md) instead."
+msgstr ""
+
+#: ../../cli/validate.md:37
+msgid "Related Tools"
+msgstr ""
+
+#: ../../cli/validate.md:39
+msgid ""
+"**`linkml lint`** — validates the schema against the metamodel *and* "
+"checks quality rules (naming conventions, recommended fields, etc.)."
+msgstr ""
+
+#: ../../cli/validate.md:44
+msgid ""
+"**`linkml-normalize`** — deprecated in favor of `linkml validate --fix`. "
+"The `linkml-normalize` CLI performed the same normalization and "
+"validation but as a standalone entry point in `linkml-runtime`."
+msgstr ""
+
+#: ../../cli/validate.md
+msgid "linkml validate"
+msgstr ""
+
+#: ../../linkml validate:1
+msgid ""
+"Validate data against a LinkML schema, or validate a schema against the "
+"metamodel."
+msgstr ""
+
+#: ../../linkml validate:1
+msgid ""
+"When -s/--schema is provided, positional arguments are data files to "
+"validate against that schema."
+msgstr ""
+
+#: ../../linkml validate:1
+msgid ""
+"When -s/--schema is omitted, positional arguments are treated as schema "
+"files and validated against the LinkML metamodel."
+msgstr ""
+
+#: ../../linkml validate:1
+msgid ""
+"Schema file or URL to validate data against. When omitted, positional "
+"arguments are treated as schemas and validated against the LinkML "
+"metamodel."
+msgstr ""
+
+#: ../../linkml validate:1
+msgid "Class within the schema to validate data against"
+msgstr ""
+
+#: ../../linkml validate:1
+msgid "Validation configuration YAML file."
+msgstr ""
+
+#: ../../linkml validate:1
+msgid ""
+"Exit after the first validation failure is found. If not specified all "
+"validation failures are reported."
+msgstr ""
+
+#: ../../linkml validate:1
+msgid "Include additional context when reporting of validation errors."
+msgstr ""
+
+#: ../../linkml validate:1
+msgid ""
+"Downgrade enum validation errors to warnings when the value is null/empty"
+" and the slot is not required. Prevents 'None is not one of [...]' and "
+"\"'' is not one of [...]\" errors for optional enum slots."
+msgstr ""
+
+#: ../../linkml validate:1
+msgid ""
+"Additional schema files to include. Rules and classification rules from "
+"these schemas are additively merged onto matching classes in the base "
+"schema. May be specified multiple times."
+msgstr ""
+
+#: ../../linkml validate:1
+msgid ""
+"Normalize a YAML/JSON data file to conform to the schema (type coercion, "
+"collection form restructuring) and write the corrected data to stdout. "
+"Diagnostics go to stderr. The normalized output is then validated to "
+"report any remaining issues."
+msgstr ""
+
+#: ../../linkml validate:1
+msgid "Optional argument(s)"
+msgstr ""
+

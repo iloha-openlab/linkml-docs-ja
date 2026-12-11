@@ -1,0 +1,76 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2021-2026, LinkML Authors
+# This file is distributed under the same license as the linkml package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr "Project-Id-Version: linkml \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 13:03+0900\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: ja\n"
+"Language-Team: ja <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../specifications/linkml-spec.md:1
+msgid "LinkML specification"
+msgstr ""
+
+#: ../../specifications/linkml-spec.md:3
+msgid "The LinkML specification has a permanent URL:"
+msgstr ""
+
+#: ../../specifications/linkml-spec.md:5
+msgid "[https://w3id.org/linkml/specification](https://w3id.org/linkml/specification)"
+msgstr ""
+
+#: ../../specifications/linkml-spec.md:7
+msgid ""
+"Note the specification is hosted on the [linkml-"
+"model](https://github.com/linkml/linkml-model) repository."
+msgstr ""
+
+#: ../../specifications/linkml-spec.md:9
+msgid ""
+"This specification is aimed at implementers of LinkML tools rather than "
+"general users. It is more formal in its language than this main LinkML "
+"guide."
+msgstr ""
+
+#: ../../specifications/linkml-spec.md:12
+msgid "The specification is in the following parts:"
+msgstr ""
+
+#: ../../specifications/linkml-spec.md:14
+msgid "**Introduction**: general background"
+msgstr ""
+
+#: ../../specifications/linkml-spec.md:15
+msgid "**Instances**: formalization of what instance data is in LinkML."
+msgstr ""
+
+#: ../../specifications/linkml-spec.md:16
+msgid "**Schemas**: the LinkML metamodel and the structure of LinkML schemas."
+msgstr ""
+
+#: ../../specifications/linkml-spec.md:17
+msgid ""
+"**Derived Schemas**: Inference rules for schemas - for example how "
+"[is_a](https://w3id.org/linkml/is_a) is used."
+msgstr ""
+
+#: ../../specifications/linkml-spec.md:18
+msgid "**Validation**: Rules for validating instance data given a schema."
+msgstr ""
+
+#: ../../specifications/linkml-spec.md:19
+msgid ""
+"**Mapping**: Serializing and deserializing instance data to dictionary "
+"and graph representations."
+msgstr ""
+

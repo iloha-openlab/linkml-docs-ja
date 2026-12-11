@@ -1,0 +1,49 @@
+[project]
+name = "linkml-docs-ja"
+version = "0.1.0"
+description = "Japanese translation of the LinkML documentation (LinkML ドキュメント日本語訳)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "CC0-1.0"
+# 翻訳サイトのビルドに必要なもの（上流 packages/linkml の docs グループ + conf.py の要求）
+dependencies = [
+  # conf.py が linkml を import し、sphinx-click / programoutput が CLI を実行するため本体が必要
+  "linkml",
+  "linkml-runtime",
+  # Sphinx 本体とテーマ・拡張（上流 docs グループに準拠）
+  "sphinx",
+  "furo>=2025.12.19",
+  "sphinx-rtd-theme",
+  "sphinx-click",
+  "sphinx-design>=0.7.0",
+  "sphinx-jinja>=2.0.2",
+  "sphinxcontrib-mermaid>=2.1.0",
+  "sphinxcontrib-programoutput>=0.20",
+  "myst-parser",
+  "matplotlib>=3.11.2",
+  # conf.py は myst_nb を使うが、上流では dev グループ側に入っている
+  "myst-nb>=1.4.0",
+  # docs/schemas/arrays.md などの code-cell 実行用カーネル
+  "ipykernel",
+  # arrays.md のコード実行が rich / black を要求（上流では dev グループ側）
+  "rich>=15.0.0",
+  "black>=26.10.0",
+]
+
+[dependency-groups]
+# 翻訳者用（.pot → .po の更新、統計）。サイトのビルドには不要
+i18n = [
+  "sphinx-intl",
+]
+
+[tool.uv]
+# このリポジトリ自体はパッケージとして配布しない
+package = false
+default-groups = ["i18n"]
+# 上流ルートの制約に合わせる（上流更新時に見直す）
+constraint-dependencies = ["click>=8.3.3,<8.4", "pillow>=13.0.0,<13.1"]
+
+[tool.uv.sources]
+# 上流 linkml は git submodule として upstream/ に置く
+linkml = { path = "upstream/packages/linkml", editable = true }
+linkml-runtime = { path = "upstream/packages/linkml_runtime", editable = true }

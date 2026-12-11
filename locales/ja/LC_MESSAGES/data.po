@@ -1,0 +1,1718 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2021-2026, LinkML Authors
+# This file is distributed under the same license as the linkml package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr "Project-Id-Version: linkml \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 13:03+0900\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: ja\n"
+"Language-Team: ja <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../data/conversion.rst:2
+msgid "Converting between different representations"
+msgstr ""
+
+#: ../../data/conversion.rst:4
+msgid "LinkML allows you to specify schemas for data in a variety of forms:"
+msgstr ""
+
+#: ../../data/conversion.rst:6
+msgid "JSON / YAML"
+msgstr ""
+
+#: ../../data/conversion.rst:7
+msgid "Python object models"
+msgstr ""
+
+#: ../../data/conversion.rst:8
+msgid "SQL databases"
+msgstr ""
+
+#: ../../data/conversion.rst:9
+msgid "Spreadsheets and tabular data"
+msgstr ""
+
+#: ../../data/conversion.rst:10
+msgid "RDF/Linked Data"
+msgstr ""
+
+#: ../../data/conversion.rst:11
+msgid "Property Graphs"
+msgstr ""
+
+#: ../../data/conversion.rst:13
+msgid ""
+"The process of loading from one of these formats into an internal "
+"representation is called *loading*. The opposite process, going from an "
+"internal representation into an external format is called *dumping*"
+msgstr ""
+
+#: ../../data/conversion.rst:17
+msgid "The “native” form for LinkML can be considered JSON/YAML."
+msgstr ""
+
+#: ../../data/conversion.rst:19
+msgid ""
+"See `PersonSchema/data "
+"<https://github.com/linkml/linkml/tree/main/examples/PersonSchema/data>`__"
+" for example toy data files"
+msgstr ""
+
+#: ../../data/conversion.rst:23
+msgid "Specification:"
+msgstr ""
+
+#: ../../data/conversion.rst:25
+msgid ""
+"`LinkML metamodel source <https://github.com/linkml/linkml-"
+"model/tree/main/linkml_model/model/schema>`_ (see mapping rules)"
+msgstr ""
+
+#: ../../data/conversion.rst:28
+msgid "LinkML-Convert"
+msgstr ""
+
+#: ../../data/conversion.rst:30
+msgid ""
+"The ``linkml-convert`` script can be used to convert data from one form "
+"to another, following a schema"
+msgstr ""
+
+#: ../../data/conversion.rst:33
+msgid "This makes use of loaders and dumpers in the linkml-runtime."
+msgstr ""
+
+#: ../../data/conversion.rst:35
+msgid "See below for command line docs"
+msgstr ""
+
+#: ../../data/conversion.rst:38
+msgid "Loading from and dumping to JSON"
+msgstr ""
+
+#: ../../data/conversion.rst:40
+msgid ""
+"You can use the linkml-convert script to load or dump from JSON into "
+"another representation."
+msgstr ""
+
+#: ../../data/conversion.rst:43
+msgid ""
+"Dumping to JSON can be lossy; if your objects contain typing information "
+"that cannot be inferred from range constraints."
+msgstr ""
+
+#: ../../data/conversion.rst:46
+msgid "For example, if you have a schema:"
+msgstr ""
+
+#: ../../data/conversion.rst:64
+msgid "and a person object:"
+msgstr ""
+
+#: ../../data/conversion.rst:74
+msgid ""
+"Then there is insufficient information to determine whether the internal "
+"representation of the organization the person is employed at should be "
+"instantiated as a NonProfit or a Corporation."
+msgstr ""
+
+#: ../../data/conversion.rst:78
+msgid ""
+"LinkML allows a slot to be set with `designates_type "
+"<https://w3id.org/linkml/designates_type>`__, the value of which is a "
+"name of a class from the schema. However, the loaders currently do not "
+"yet make use of this when loading from JSON into the internal "
+"representation."
+msgstr ""
+
+#: ../../data/conversion.rst:85
+msgid "Loading from and dumping to YAML"
+msgstr ""
+
+#: ../../data/conversion.rst:87
+msgid ""
+"The native YAML representation for LinkML is essentially identical to "
+"JSON."
+msgstr ""
+
+#: ../../data/conversion.rst:90
+msgid ""
+"Importantly, this means that YAML-specific features, such as the "
+"automatic typing of untagged nodes into non-numeric scalars (e.g. dates) "
+"or, conversely, the explicit typing of nodes through tags, are not "
+"expected to be used and can lead to undefined behaviours."
+msgstr ""
+
+#: ../../data/conversion.rst:95
+msgid ""
+"For example, a date-typed slot MUST be serialised in YAML as a string (as"
+" it would be in JSON):"
+msgstr ""
+
+#: ../../data/conversion.rst:102
+msgid "and NOT as a date scalar, even though this is legal in YAML:"
+msgstr ""
+
+#: ../../data/conversion.rst:108
+msgid ""
+"In future there may be support for a *direct* translation to YAML that "
+"utilizes YAML tags to encode typing information."
+msgstr ""
+
+#: ../../data/conversion.rst:112
+msgid "Loading from and dumping to RDF"
+msgstr ""
+
+#: ../../data/conversion.rst:114
+msgid ""
+"Loading and dumping works in a similar fashion for RDF. One difference is"
+" that the schema must be present as this contains crucial information for"
+" being able to map classes and slots to URIs."
+msgstr ""
+
+#: ../../data/conversion.rst:118
+msgid "See :doc:`RDF <rdf>` for more details"
+msgstr ""
+
+#: ../../data/conversion.rst:121
+msgid "Loading from and dumping to CSVs"
+msgstr ""
+
+#: ../../data/conversion.rst:123
+msgid "See :doc:`CSVs <./csvs>` for more details"
+msgstr ""
+
+#: ../../data/conversion.rst:126
+msgid "Inferring missing values"
+msgstr ""
+
+#: ../../data/conversion.rst:128
+msgid "The ``--infer`` flag can be provided to perform missing value inference"
+msgstr ""
+
+#: ../../data/conversion.rst:130
+msgid ""
+"See :doc:`advanced schemas </schemas/advanced>` for more information on "
+"inference"
+msgstr ""
+
+#: ../../data/conversion.rst:134
+msgid "Programmatic usage"
+msgstr ""
+
+#: ../../data/conversion.rst:136
+msgid ""
+"See :doc:`developer docs </developers/index>` for documentation of the "
+"relevant python classes"
+msgstr ""
+
+#: ../../data/conversion.rst:140
+msgid "Command Line"
+msgstr ""
+
+#: ../../linkml-convert:1
+msgid ""
+"Converts instance data to and from different LinkML Runtime serialization"
+" formats."
+msgstr ""
+
+#: ../../linkml-convert:1
+msgid ""
+"The instance data must conform to a LinkML model, and either a path to a "
+"python module must be passed, or a path to a schema."
+msgstr ""
+
+#: ../../linkml-convert:1
+msgid ""
+"The converter works by first using a linkml-runtime *loader* to "
+"instantiate in-memory model objects, then a *dumper* is used to "
+"serialize. A validation step is optionally performed in between"
+msgstr ""
+
+#: ../../linkml-convert:1
+msgid "When converting to or from RDF, a path to a schema must be provided."
+msgstr ""
+
+#: ../../linkml-convert:1
+msgid "For more information, see https://linkml.io/linkml/data/index.html"
+msgstr ""
+
+#: ../../data/conversion.rst ../../data/validating-data.rst
+msgid "Options"
+msgstr ""
+
+#: ../../linkml-convert:1
+msgid "Path to python datamodel module"
+msgstr ""
+
+#: ../../linkml-convert:1
+msgid "Path to output file"
+msgstr ""
+
+#: ../../linkml-convert:1
+msgid "Input format. Inferred from input suffix if not specified"
+msgstr ""
+
+#: ../../linkml-convert
+msgid "options"
+msgstr ""
+
+#: ../../linkml-convert:1
+msgid "yml | yaml | json | rdf | ttl | json-ld | csv | tsv"
+msgstr ""
+
+#: ../../linkml-convert:1
+msgid "Output format. Inferred from output suffix if not specified"
+msgstr ""
+
+#: ../../linkml-convert:1
+msgid "name of class in datamodel that the root node instantiates"
+msgstr ""
+
+#: ../../linkml-convert:1
+#, python-brace-format
+msgid ""
+"Infer the target class from the filename, should be ClassName-<other-"
+"chars>.{yaml,json,...}"
+msgstr ""
+
+#: ../../linkml-convert ../../linkml-validate
+msgid "default"
+msgstr ""
+
+#: ../../linkml-convert:1 ../../linkml-validate:1
+msgid "``False``"
+msgstr ""
+
+#: ../../linkml-convert:1
+msgid "top level slot. Required for CSV dumping/loading"
+msgstr ""
+
+#: ../../linkml-convert:1
+msgid "Path to schema specified as LinkML yaml"
+msgstr ""
+
+#: ../../linkml-convert:1
+msgid "Prefixmap base=URI pairs"
+msgstr ""
+
+#: ../../linkml-convert:1
+msgid "Path to yaml file containing base=URI pairs"
+msgstr ""
+
+#: ../../linkml-convert:1
+msgid "Validate against the schema"
+msgstr ""
+
+#: ../../linkml-convert:1
+msgid "``True``"
+msgstr ""
+
+#: ../../linkml-convert:1
+msgid "Infer missing slot values"
+msgstr ""
+
+#: ../../linkml-convert:1
+msgid "path to JSON-LD context file"
+msgstr ""
+
+#: ../../linkml-convert:1
+#, python-brace-format
+msgid ""
+"Wrapper style for multivalued fields in CSV/TSV: 'square' [a|b], 'curly' "
+"{a|b}, 'paren' (a|b), 'none' a|b. Overrides schema annotation if set."
+msgstr ""
+
+#: ../../linkml-convert:1
+msgid "square | curly | paren | none"
+msgstr ""
+
+#: ../../linkml-convert:1
+msgid ""
+"Delimiter between list items in CSV/TSV (default: pipe character). "
+"Overrides schema annotation if set."
+msgstr ""
+
+#: ../../linkml-convert:1
+msgid ""
+"Strip whitespace around list delimiters when loading and dumping CSV/TSV "
+"(default: strip). Overrides schema annotation if set."
+msgstr ""
+
+#: ../../linkml-convert:1
+msgid ""
+"Raise an error if any multivalued field value contains the list delimiter"
+" character. Prevents silent data corruption during round-tripping. "
+"Overrides schema annotation if set."
+msgstr ""
+
+#: ../../linkml-convert:1
+msgid ""
+"How to write booleans in CSV/TSV output (default: true/false). Overrides "
+"the boolean_output schema annotation."
+msgstr ""
+
+#: ../../linkml-convert:1
+msgid "true | True | TRUE | yes | Yes | YES | on | On | ON | 1"
+msgstr ""
+
+#: ../../linkml-convert:1
+msgid ""
+"Additional truthy values to accept when loading booleans from CSV/TSV "
+"(comma-separated, e.g. 'yes,on,1'). Added to the defaults (T, TRUE) and "
+"any boolean_truthy schema annotation."
+msgstr ""
+
+#: ../../linkml-convert:1
+msgid ""
+"Additional falsy values to accept when loading booleans from CSV/TSV "
+"(comma-separated, e.g. 'no,off,0'). Added to the defaults (F, FALSE) and "
+"any boolean_falsy schema annotation."
+msgstr ""
+
+#: ../../linkml-convert:1 ../../linkml-validate:1
+msgid "Show the version and exit."
+msgstr ""
+
+#: ../../data/conversion.rst ../../data/validating-data.rst
+msgid "Arguments"
+msgstr ""
+
+#: ../../linkml-convert:1
+msgid "Required argument"
+msgstr ""
+
+#: ../../data/csvs.md:1
+msgid "CSVs and Tabular Data"
+msgstr ""
+
+#: ../../data/csvs.md:3
+msgid ""
+"LinkML can support both complex interlinked normalized relational data as"
+" well as flat/denormalized data as typically found in spreadsheets and in"
+" CSVs used by data scientists."
+msgstr ""
+
+#: ../../data/csvs.md:5
+msgid ""
+"Our philosophy is \"always have a schema\" even when working with simple "
+"tabular data."
+msgstr ""
+
+#: ../../data/csvs.md:7
+msgid "Conversion"
+msgstr ""
+
+#: ../../data/csvs.md:9
+msgid ""
+"the `linkml-convert` script can be used to convert between CSVs/TSVs and "
+"other formats like JSON/RDF. The same tooling for [validating-data"
+"](validating-data) operate in the same way."
+msgstr ""
+
+#: ../../data/csvs.md:11
+msgid "Conventions for working with tabular data"
+msgstr ""
+
+#: ../../data/csvs.md:13
+msgid ""
+"LinkML allows you to create schemas with complex nested data - these "
+"don't necessarily have a simple unified mapping to tables/TSVs. However, "
+"you can still work with tabular representations if your schema has a "
+"certain \"shape\" and you provide sufficient hints."
+msgstr ""
+
+#: ../../data/csvs.md:18
+msgid "Container objects"
+msgstr ""
+
+#: ../../data/csvs.md:20
+msgid ""
+"See [part 2 of the tutorial](../intro/tutorial02) for an introduction to "
+"container objects."
+msgstr ""
+
+#: ../../data/csvs.md:22
+msgid ""
+"To serialize your data objects as TSVs, it's assumed that you have a "
+"class in your schema that serves the role of *container*. It can be "
+"called whatever you like. You can also annotate this with "
+"[tree_root](https://w3id.org/linkml/tree_root) set to true. This class "
+"will have a multivalued slot pointing at the list of things you want to "
+"serialize in the TSV. This slot is known as the *index slot*"
+msgstr ""
+
+#: ../../data/csvs.md:27
+msgid ""
+"For example, in the "
+"[PersonSchema](https://github.com/linkml/linkml/tree/main/examples/PersonSchema)"
+" schema, the Container class has two possible index slots:"
+msgstr ""
+
+#: ../../data/csvs.md:29
+msgid "persons: points at a list of Person objects"
+msgstr ""
+
+#: ../../data/csvs.md:30
+msgid "organizations: points at a list of Organization objects"
+msgstr ""
+
+#: ../../data/csvs.md:32
+msgid ""
+"You can only serialize one of these in any one TSV (using more advanced "
+"techniques you could create a union class for Person and Organization and"
+" serialize this, but this is outside the scope of this tutorial)"
+msgstr ""
+
+#: ../../data/csvs.md:34
+msgid ""
+"The linkml command line tools for conversion and validation will do their"
+" best to guess the index slot and the container, but if there is no "
+"unambiguous choice, then have to provide these using the following "
+"arguments:"
+msgstr ""
+
+#: ../../data/csvs.md:47
+msgid ""
+"For example, to serialize the organizations in the provided YAML data "
+"file in this repository, you can run:"
+msgstr ""
+
+#: ../../data/csvs.md:53
+msgid ""
+"Note that currently serializing the person objects won't work, as the "
+"Person class is too nested to be serialized as TSV"
+msgstr ""
+
+#: ../../data/csvs.md:55
+msgid "On the fly denormalization"
+msgstr ""
+
+#: ../../data/csvs.md:57
+msgid ""
+"The [json-flattener/](https://github.com/cmungall/json-flattener/) "
+"library is used to do on-the-fly denormalizations. For example:"
+msgstr ""
+
+#: ../../data/csvs.md:59
+msgid "multivalued slots are serialized using a `|` separator"
+msgstr ""
+
+#: ../../data/csvs.md:60
+msgid ""
+"nested slots are flattened to paths, e.g if Container has a slot persons,"
+" and Person has a slot name, then the path with be `persons_name`"
+msgstr ""
+
+#: ../../data/csvs.md:62
+msgid "Customizing multivalued field formatting"
+msgstr ""
+
+#: ../../data/csvs.md:64
+msgid ""
+"By default, multivalued fields are serialized with square brackets and "
+"pipe delimiters:"
+msgstr ""
+
+#: ../../data/csvs.md:70
+msgid ""
+"However, when working with spreadsheets, users often prefer typing values"
+" without brackets:"
+msgstr ""
+
+#: ../../data/csvs.md:76
+msgid "You can customize the formatting using schema-level annotations:"
+msgstr ""
+
+#: ../../data/csvs.md:94
+msgid ""
+"Note: These annotations apply to ALL multivalued fields in the CSV/TSV "
+"output. This is because the underlying json-flattener library uses a "
+"single global configuration for list formatting."
+msgstr ""
+
+#: ../../data/csvs.md:98
+msgid "Available annotations"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "Annotation"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "Values"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "Default"
+msgstr ""
+
+#: ../../data/csvs.md ../../data/validating-data.rst:123
+msgid "Description"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "`list_wrapper`"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "`square`, `curly`, `paren`, `none`"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "`square`"
+msgstr ""
+
+#: ../../data/csvs.md
+#, python-brace-format
+msgid ""
+"`square` uses `[a|b]`, `curly` uses `{a|b}`, `paren` uses `(a|b)`, `none`"
+" has no wrapper `a|b`"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "`list_delimiter`"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "any string"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "`|`"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "Character(s) used to separate list items"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "`list_strip_whitespace`"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "`true`, `false`"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "`true`"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid ""
+"Strip whitespace around delimiters when loading and dumping (e.g., `a | "
+"b` → `['a', 'b']`)"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "`refuse_delimiter_in_data`"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "`false`"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid ""
+"Raise an error before serializing if any multivalued field value contains"
+" the delimiter character. Prevents silent data corruption during round-"
+"tripping."
+msgstr ""
+
+#: ../../data/csvs.md:107
+msgid "CLI options"
+msgstr ""
+
+#: ../../data/csvs.md:109
+msgid "You can override schema annotations using CLI options on `linkml-convert`:"
+msgstr ""
+
+#: ../../data/csvs.md ../../data/csvs.md:321
+msgid "CLI Option"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "`--list-wrapper`"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "`square`, `curly`, `paren`, or `none` - overrides schema annotation"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "`--list-delimiter`"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "Delimiter string - overrides schema annotation"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "`--list-strip-whitespace` / `--no-list-strip-whitespace`"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "Strip whitespace from list values (default: strip)"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "`--refuse-delimiter-in-data` / `--no-refuse-delimiter-in-data`"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid ""
+"Raise an error if any multivalued value contains the delimiter (default: "
+"allow)"
+msgstr ""
+
+#: ../../data/csvs.md:126
+msgid "All options apply to both input (loading) and output (dumping):"
+msgstr ""
+
+#: ../../data/csvs.md:128
+msgid ""
+"**On input**: `a | b | c` is parsed as `['a', 'b', 'c']` (stripped) or "
+"`['a ', ' b ', ' c']` (preserved)"
+msgstr ""
+
+#: ../../data/csvs.md:129
+msgid ""
+"**On output**: `['dog   ', 'cat']` is written as `dog|cat` (stripped) or "
+"`dog   |cat` (preserved)"
+msgstr ""
+
+#: ../../data/csvs.md:131
+msgid "Examples"
+msgstr ""
+
+#: ../../data/csvs.md:133
+msgid "**Default behavior (square brackets):**"
+msgstr ""
+
+#: ../../data/csvs.md:146
+msgid "TSV output: `[Alice|Bob|Charlie]`"
+msgstr ""
+
+#: ../../data/csvs.md:148
+msgid "**No wrapper with pipe delimiter:**"
+msgstr ""
+
+#: ../../data/csvs.md:163
+msgid "TSV output: `Alice|Bob|Charlie`"
+msgstr ""
+
+#: ../../data/csvs.md:165
+msgid "**No wrapper with semicolon delimiter:**"
+msgstr ""
+
+#: ../../data/csvs.md:180
+msgid "TSV output: `category1;category2;category3`"
+msgstr ""
+
+#: ../../data/csvs.md:182
+msgid "Working example"
+msgstr ""
+
+#: ../../data/csvs.md:184
+msgid ""
+"To try this with existing test files in the repository, first compare the"
+" default output:"
+msgstr ""
+
+#: ../../data/csvs.md:192
+msgid "This produces default (square-bracketed) output like `[scifi|fantasy]`."
+msgstr ""
+
+#: ../../data/csvs.md:194
+msgid ""
+"To get unwrapped output, copy the schema and add the annotations block "
+"after `imports:`:"
+msgstr ""
+
+#: ../../data/csvs.md:210
+msgid "Then run with your modified schema:"
+msgstr ""
+
+#: ../../data/csvs.md:218
+msgid "This produces unwrapped output like `scifi|fantasy` (no brackets)."
+msgstr ""
+
+#: ../../data/csvs.md:220
+msgid "Loading unwrapped TSV back to YAML"
+msgstr ""
+
+#: ../../data/csvs.md:222
+msgid ""
+"The annotations also control how TSV data is parsed back into structured "
+"YAML. Given a TSV file with unwrapped pipe-delimited values:"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "id"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "name"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "genres"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "S001"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "Lord of the Rings"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "fantasy"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "S002"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "The Culture Series"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "scifi"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "S003"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "Book of the New Sun"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "scifi|fantasy"
+msgstr ""
+
+#: ../../data/csvs.md:231
+msgid "Using a schema with unwrapped annotations:"
+msgstr ""
+
+#: ../../data/csvs.md:239
+msgid "The `scifi|fantasy` value is correctly parsed as a list:"
+msgstr ""
+
+#: ../../data/csvs.md:258
+msgid "Boolean Values"
+msgstr ""
+
+#: ../../data/csvs.md:260
+msgid ""
+"Boolean values in CSV/TSV files can be represented in various ways "
+"depending on the source (spreadsheets, databases, etc.). LinkML follows "
+"[Postel's law](https://en.wikipedia.org/wiki/Robustness_principle): **be "
+"liberal in what you accept, conservative in what you produce**."
+msgstr ""
+
+#: ../../data/csvs.md:262
+msgid ""
+"**Loading** (liberal): accepts multiple truthy/falsy representations, "
+"extensible per-schema"
+msgstr ""
+
+#: ../../data/csvs.md:263
+msgid ""
+"**Dumping** (conservative): produces one canonical format, defaulting to "
+"`true`/`false`"
+msgstr ""
+
+#: ../../data/csvs.md:265
+msgid "Loading Booleans"
+msgstr ""
+
+#: ../../data/csvs.md:267
+msgid ""
+"When loading CSV/TSV data, LinkML coerces string values to booleans for "
+"slots with `range: boolean`. The defaults follow pandas/R conventions "
+"(case-insensitive):"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "Truthy Values"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "Falsy Values"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "`T`, `TRUE` (case-insensitive)"
+msgstr ""
+
+#: ../../data/csvs.md
+msgid "`F`, `FALSE` (case-insensitive)"
+msgstr ""
+
+#: ../../data/csvs.md:273
+msgid ""
+"This coercion is **schema-aware** — only values in slots declared as "
+"`range: boolean` are converted. String values like \"yes\" in a text "
+"field remain as strings."
+msgstr ""
+
+#: ../../data/csvs.md:275
+msgid "Empty strings"
+msgstr ""
+
+#: ../../data/csvs.md:277
+msgid ""
+"Empty strings (`\"\"`) in CSV/TSV are coerced to null regardless of the "
+"slot type."
+msgstr ""
+
+#: ../../data/csvs.md:279
+msgid "Extending the defaults"
+msgstr ""
+
+#: ../../data/csvs.md:281
+msgid ""
+"Many datasets (e.g. NCBI BioSamples, MIxS) use `yes`/`no`, `1`/`0`, or "
+"`on`/`off` for boolean values. You can add these via schema annotations "
+"or CLI options — they are **added to** the defaults, not replacing them."
+msgstr ""
+
+#: ../../data/csvs.md:283
+msgid "**Schema annotations:**"
+msgstr ""
+
+#: ../../data/csvs.md:293
+msgid "**CLI options:**"
+msgstr ""
+
+#: ../../data/csvs.md:302
+msgid "CLI options extend schema annotations if both are set."
+msgstr ""
+
+#: ../../data/csvs.md:304
+msgid "Dumping Booleans"
+msgstr ""
+
+#: ../../data/csvs.md:306
+msgid ""
+"By default, boolean values are written as lowercase `true`/`false`. This "
+"can be changed for interoperability with systems that expect a different "
+"format."
+msgstr ""
+
+#: ../../data/csvs.md:308
+msgid "Schema Annotation"
+msgstr ""
+
+#: ../../data/csvs.md:310
+msgid "Add the `boolean_output` annotation at the schema level:"
+msgstr ""
+
+#: ../../data/csvs.md:319
+msgid ""
+"Supported values: `true`, `True`, `TRUE`, `yes`, `Yes`, `YES`, `on`, "
+"`On`, `ON`, `1`"
+msgstr ""
+
+#: ../../data/csvs.md:323
+msgid "Override the schema annotation with `--boolean-output`:"
+msgstr ""
+
+#: ../../data/csvs.md:331
+msgid "Example"
+msgstr ""
+
+#: ../../data/csvs.md:333
+msgid "Given this data:"
+msgstr ""
+
+#: ../../data/csvs.md:343
+msgid "Default output (`true`/`false`):"
+msgstr ""
+
+#: ../../data/csvs.md:350
+msgid "With `--boolean-output yes`:"
+msgstr ""
+
+#: ../../data/csvs.md:357
+msgid "With `--boolean-output 1`:"
+msgstr ""
+
+#: ../../data/csvs.md:364
+msgid "Inference of schemas from tabular data"
+msgstr ""
+
+#: ../../data/csvs.md:366
+msgid ""
+"Use `generalize-tsv` command in the [schema-"
+"automator](https://github.com/linkml/schema-automator)"
+msgstr ""
+
+#: ../../data/index.rst:9
+msgid "Contents:"
+msgstr ""
+
+#: ../../data/index.rst:4
+msgid "Working with Data"
+msgstr ""
+
+#: ../../data/index.rst:6
+msgid ""
+"This section describes what you need to know for working with data that "
+"conforms to a LinkML schema."
+msgstr ""
+
+#: ../../data/python.md:1
+msgid "Python"
+msgstr ""
+
+#: ../../data/python.md:3
+msgid "Dataclasses"
+msgstr ""
+
+#: ../../data/python.md:5
+msgid ""
+"Python dataclasses can be generated from any LinkML model (see "
+"[generators/python](/generators/python))."
+msgstr ""
+
+#: ../../data/python.md:7
+msgid "For example, for the personinfo schema, a Person dataclass is created:"
+msgstr ""
+
+#: ../../data/python.md:34
+msgid ""
+"You can also use the [pydantic generator](../generators/pydantic) for a "
+"different style of data classes."
+msgstr ""
+
+#: ../../data/python.md:36
+msgid ""
+"The generated python classes have additional functionality to help with "
+"serializing/deserializing."
+msgstr ""
+
+#: ../../data/python.md:38
+msgid "Use in programs"
+msgstr ""
+
+#: ../../data/python.md:40
+msgid "This can be used for programmatic manipulation, e.g:"
+msgstr ""
+
+#: ../../data/python.md:47
+msgid "Loaders and dumpers"
+msgstr ""
+
+#: ../../data/python.md:49
+msgid ""
+"The [linkml-"
+"runtime](https://github.com/linkml/linkml/tree/main/packages/linkml_runtime)"
+" framework is included by default, allowing for dynamic conversion to and"
+" from other formats:"
+msgstr ""
+
+#: ../../data/python.md:51
+msgid "The core LinkML formats are:"
+msgstr ""
+
+#: ../../data/python.md:53
+msgid "json_loader/json_dumper: to export to and from JSON"
+msgstr ""
+
+#: ../../data/python.md:54
+msgid "yaml_loader/yaml_dumper: to export to and from YAML"
+msgstr ""
+
+#: ../../data/python.md:55
+msgid ""
+"rdflib_loader/rdflib_dumper: to export to and from any rdflib-supported "
+"serialization (e.g. .ttl)"
+msgstr ""
+
+#: ../../data/python.md:57
+msgid "We also provide a csv loader/dumper, see [CSVs](csvs) section of the docs"
+msgstr ""
+
+#: ../../data/python.md:59
+msgid "Dumping:"
+msgstr ""
+
+#: ../../data/python.md:73
+msgid "Loading:"
+msgstr ""
+
+#: ../../data/python.md:81
+msgid ""
+"For more developer documentations, see the [loaders-and-"
+"dumpers](/developers/loaders-and-dumpers) section of the developer docs"
+msgstr ""
+
+#: ../../data/rdf.md:1
+msgid "Working with RDF and LinkML"
+msgstr ""
+
+#: ../../data/rdf.md:3
+msgid ""
+"LinkML can be used to structure data housed as RDF triples, and to "
+"convert data between RDF and other forms."
+msgstr ""
+
+#: ../../data/rdf.md:5
+msgid ""
+"Our philosophy is to allow reuse of semantic web and linked data tooling "
+"without forcing a commitment to the full RDF stack, which many developers"
+" find [daunting or off-putting](https://us2ts.org/2019/posts/program-"
+"session-x.html)"
+msgstr ""
+
+#: ../../data/rdf.md:7
+msgid "Converting and validating RDF"
+msgstr ""
+
+#: ../../data/rdf.md:9
+msgid ""
+"Both `linkml-convert` and `linkml-validate` (see previous section) will "
+"work with RDF data. Any RDF serialization format that is supported by "
+"RDFLib can be used."
+msgstr ""
+
+#: ../../data/rdf.md:11
+msgid "JSON-LD"
+msgstr ""
+
+#: ../../data/rdf.md:13
+msgid ""
+"JSON-LD contexts can be generated from any LinkML schema. These are "
+"compatible with the JSON objects that conform to the same schema. This "
+"allows model developers to control both the shape of the JSON and how it "
+"maps to RDF in a single model rather than having these be disconnected."
+msgstr ""
+
+#: ../../data/rdf.md:19
+msgid "When this JSON-LD context is combined with JSON it generates valid RDF"
+msgstr ""
+
+#: ../../data/rdf.md:21
+msgid "Note there are some features missing from JSON-LD generation:"
+msgstr ""
+
+#: ../../data/rdf.md:23
+msgid "`@type` information is not generated at all levels"
+msgstr ""
+
+#: ../../data/rdf.md:25
+msgid "These should be addressed in future LinkML releases"
+msgstr ""
+
+#: ../../data/rdf.md:27
+msgid "ShEx and SHACL"
+msgstr ""
+
+#: ../../data/rdf.md:29
+msgid "A ShEx or SHACL shapefile can be generated from any LinkML schema"
+msgstr ""
+
+#: ../../data/rdf.md:31
+msgid "[ShEx generator](https://linkml.io/linkml/generators/shex.html)"
+msgstr ""
+
+#: ../../data/rdf.md:32
+msgid "[SHACL generator](https://linkml.io/linkml/generators/shacl.html)"
+msgstr ""
+
+#: ../../data/rdf.md:34
+msgid "OWL"
+msgstr ""
+
+#: ../../data/rdf.md:36
+msgid ""
+"OWL can be generated from an LinkML schema. Note that OWL has open world-"
+"semantics which makes it less suitable for data structure validation. "
+"However, generation of OWL can be useful for leveraging OWL tooling."
+msgstr ""
+
+#: ../../data/sql-databases.md:1
+msgid "Working with data in SQL Databases"
+msgstr ""
+
+#: ../../data/sql-databases.md:3
+msgid "**NOTE**: Currently SQL Database support is incomplete"
+msgstr ""
+
+#: ../../data/sql-databases.md:5
+msgid "See [part 9 of the tutorial](../intro/tutorial09) for an introduction."
+msgstr ""
+
+#: ../../data/sql-databases.md:7
+msgid "Storing and retrieving data in SQLite3"
+msgstr ""
+
+#: ../../data/sql-databases.md:9
+msgid "See [Using SQL DBs](../developers/using-sql-dbs) in the Developers Guide"
+msgstr ""
+
+#: ../../data/sql-databases.md:11
+msgid "Mapping from a LinkML model to SQL Schemas"
+msgstr ""
+
+#: ../../data/sql-databases.md:13
+msgid ""
+"The [SQL Table Generator](../generators/sqltable) can be used to generate"
+" SQL DDL (`CREATE TABLE` statements) from a schema."
+msgstr ""
+
+#: ../../data/sql-databases.md:15
+msgid ""
+"There are many *possible* ways of mapping a LinkML schema to SQL DDL. The"
+" existing generator makes a specific set of decisions, in future it may "
+"be possible to customize this more to your needs."
+msgstr ""
+
+#: ../../data/sql-databases.md:18
+msgid "Classes are mapped to a Tables"
+msgstr ""
+
+#: ../../data/sql-databases.md:19
+msgid "Class slots are mapped to Columns"
+msgstr ""
+
+#: ../../data/sql-databases.md:20
+msgid "identifier slots are translated to Primary Keys"
+msgstr ""
+
+#: ../../data/sql-databases.md:21
+msgid "required slots are translated to mandatory fields"
+msgstr ""
+
+#: ../../data/sql-databases.md:22
+msgid "When handling [inheritance](../schemas/inheritance):"
+msgstr ""
+
+#: ../../data/sql-databases.md:23
+msgid "Tables are generated for both superclasses and child classes"
+msgstr ""
+
+#: ../../data/sql-databases.md:24
+msgid "Slots are \"rolled down\" to child classes"
+msgstr ""
+
+#: ../../data/sql-databases.md:25
+msgid "A slot `s` that has a range of a class `c`:"
+msgstr ""
+
+#: ../../data/sql-databases.md:26
+#, python-brace-format
+msgid "is transformed to a slot `s_{key}`"
+msgstr ""
+
+#: ../../data/sql-databases.md:27
+#, python-brace-format
+msgid "this is a foreign key to `{key}` in `c`, where `{key}` is the primary key"
+msgstr ""
+
+#: ../../data/sql-databases.md:28
+msgid ""
+"The standard relational model does not allow for direct analogs of "
+"multivalued fields"
+msgstr ""
+
+#: ../../data/sql-databases.md:29
+msgid ""
+"A multivalued slot is modeled as a separate table with a *backreference* "
+"to the holder table"
+msgstr ""
+
+#: ../../data/sql-databases.md:30
+#, python-brace-format
+msgid ""
+"If the range of a multivalued slot `c.s` is a Type (literal):     - this "
+"generates a table `c_s` with a backref `c_{key}`     - the table also "
+"include a single-valued `s`"
+msgstr ""
+
+#: ../../data/sql-databases.md:33
+msgid ""
+"If the range of a multivalued slot `c.s` is a Class `r`:     - if `s` is "
+"inlined, a backref to `c` is inserted into the table for `r`     - if `s`"
+" is not inlined, a new *join table* `c_s` is created"
+msgstr ""
+
+#: ../../data/sql-databases.md:37
+msgid ""
+"Mapping is done via SQL Alchemy, which takes care of difference in SQL "
+"*dialects*."
+msgstr ""
+
+#: ../../data/sql-databases.md:39
+msgid "Creation of an Object-Relation Mapping layer"
+msgstr ""
+
+#: ../../data/sql-databases.md:41
+msgid ""
+"The [SQLAlchemy Generator](../generators/sqlalchemy) will generate a "
+"Python ORM."
+msgstr ""
+
+#: ../../data/sql-databases.md:43
+msgid "Currently there is no support for ORM generation in other languages."
+msgstr ""
+
+#: ../../data/sql-databases.md:45
+msgid ""
+"Given that ORM layers need to tuned to specific use cases, you may wish "
+"to provide your own mapping. For Java you can do this by tuning the "
+"Jinja2 templates that are generated, see [Java "
+"Generation](../generators/java)"
+msgstr ""
+
+#: ../../data/validating-data.rst:2
+msgid "Data Validation"
+msgstr ""
+
+#: ../../data/validating-data.rst:4
+msgid ""
+"LinkML is designed to allow for a variety of strategies for data "
+"validation. The overall philosophy is to provide maximum expressivity in "
+"the language to allow model designers to state all constraints in a "
+"declarative fashion, and then to leverage existing frameworks and to "
+"allow the user to balance concerns such as expressivity vs efficiency."
+msgstr ""
+
+#: ../../data/validating-data.rst:10
+msgid "Currently there are several supported strategies:"
+msgstr ""
+
+#: ../../data/validating-data.rst:12
+msgid "validation with the ``linkml.validator`` package and its CLI"
+msgstr ""
+
+#: ../../data/validating-data.rst:13
+msgid "validation via Python object instantiation"
+msgstr ""
+
+#: ../../data/validating-data.rst:14
+msgid "validation via JSON Schema using external tools"
+msgstr ""
+
+#: ../../data/validating-data.rst:15
+msgid ""
+"validation of triples in a triplestore or RDF file via generation of "
+"SPARQL constraints"
+msgstr ""
+
+#: ../../data/validating-data.rst:16
+msgid "validation of RDF via generation of ShEx or SHACL"
+msgstr ""
+
+#: ../../data/validating-data.rst:17
+msgid "validation via SQL loading and queries"
+msgstr ""
+
+#: ../../data/validating-data.rst:19
+msgid ""
+"However, others will be supported in future; in particular, scalable "
+"validation of massive databases."
+msgstr ""
+
+#: ../../data/validating-data.rst:23
+msgid "The ``linkml.validator`` package and CLI"
+msgstr ""
+
+#: ../../data/validating-data.rst:25
+msgid ""
+"This package contains the main entry point for various flexible "
+"validation strategies."
+msgstr ""
+
+#: ../../data/validating-data.rst:28
+msgid "Validation in Python code"
+msgstr ""
+
+#: ../../data/validating-data.rst:30
+msgid ""
+"If you are writing your own Python code to perform validation the "
+"simplest approach is to use the :func:`linkml.validator.validate` "
+"function. For example:"
+msgstr ""
+
+#: ../../data/validating-data.rst:51
+msgid ""
+"This function takes a single instance (typically represented as a Python "
+"dict) and validates it according to the given schema (specified here by a"
+" path to the source file, but dict or object representation of the schema"
+" is also accepted). This example also explicitly specifies which class "
+"within the schema (``Person``) the data instance should adhere to. If "
+"this is omitted, the function will attempt to infer it."
+msgstr ""
+
+#: ../../data/validating-data.rst:53
+msgid ""
+"The other high-level function is :func:`linkml.validator.validate_file`. "
+"It loads data instances from a file and validates each of them according "
+"to a class in a schema. Assuming the contents of ``people.csv`` look "
+"like:"
+msgstr ""
+
+#: ../../data/validating-data.rst:61
+msgid "Each row can be validated with:"
+msgstr ""
+
+#: ../../data/validating-data.rst:69
+msgid ""
+"Under the hood, both of these functions use a strategy of generating a "
+"JSON Schema artifact from the LinkML schema and validating instances "
+"using a JSON Schema validator."
+msgstr ""
+
+#: ../../data/validating-data.rst:71
+msgid ""
+"While many LinkML constructs can be expressed in JSON Schema (which makes"
+" it a good default validation strategy), there are some features of "
+"LinkML not supported by JSON Schema. For more fine-grained control over "
+"the validation strategy use the :class:`linkml.validator.Validator` "
+"class. Using this class it is possible to mix JSON Schema validation with"
+" other strategies or forego it altogether."
+msgstr ""
+
+#: ../../data/validating-data.rst:73
+msgid ""
+"The key idea behind the :class:`linkml.validator.Validator` is that it "
+"does not do any validation itself. Instead, it simply orchestrates "
+"validation according to a set of validation plugins. In this example, the"
+" basic JSON Schema validation will happen (disallowing additional "
+"properties because of the ``closed`` option) as well as a validation that"
+" checks that recommended slots are populated:"
+msgstr ""
+
+#: ../../data/validating-data.rst:89
+msgid ""
+"This example only uses a validation strategy based on generating "
+"`Pydantic <https://docs.pydantic.dev/latest/>`_ models from the LinkML "
+"schema instead:"
+msgstr ""
+
+#: ../../data/validating-data.rst:102
+msgid ""
+"Refer to the :mod:`linkml.validator.plugins` documentation for more "
+"information about the available plugins and their benefits and tradeoffs."
+msgstr ""
+
+#: ../../data/validating-data.rst:105
+msgid "The ``linkml-validate`` CLI"
+msgstr ""
+
+#: ../../data/validating-data.rst:107
+msgid ""
+"The same functionality is also available via a the ``linkml-validate`` "
+"command line interface. For basic validation, simply provide a schema and"
+" a source to load data instances from:"
+msgstr ""
+
+#: ../../data/validating-data.rst:114
+msgid ""
+"Similar to the :func:`linkml.validator.validate` and "
+":func:`linkml.validator.validate_file` functions, this will perform basic"
+" validation based on a JSON Schema validator. If advanced customization "
+"is needed, create a configuration YAML file and provide it with the "
+"``--config`` argument:"
+msgstr ""
+
+#: ../../data/validating-data.rst:120
+msgid ""
+"The configuration YAML file can have the following keys. All keys are "
+"optional:"
+msgstr ""
+
+#: ../../data/validating-data.rst:123
+msgid "Key"
+msgstr ""
+
+#: ../../data/validating-data.rst:123
+msgid "Default value"
+msgstr ""
+
+#: ../../data/validating-data.rst:125
+msgid "``schema``"
+msgstr ""
+
+#: ../../data/validating-data.rst:125
+msgid ""
+"Path to the LinkML schema. Overrides ``--schema`` CLI argument if both "
+"are provided."
+msgstr ""
+
+#: ../../data/validating-data.rst:125 ../../data/validating-data.rst:127
+#: ../../data/validating-data.rst:129
+msgid "None"
+msgstr ""
+
+#: ../../data/validating-data.rst:127
+msgid "``target_class``"
+msgstr ""
+
+#: ../../data/validating-data.rst:127
+msgid ""
+"Class in the schema to validate against. Overrides the ``--target-class``"
+" CLI argument if both are provided."
+msgstr ""
+
+#: ../../data/validating-data.rst:129
+msgid "``data_sources``"
+msgstr ""
+
+#: ../../data/validating-data.rst:129
+msgid ""
+"A list of sources where each source is either a string or a dictionary "
+"with a single key."
+msgstr ""
+
+#: ../../data/validating-data.rst:132
+msgid ""
+"If the source is a string it is interpreted as a file path and data will "
+"be loaded from it based on the file extension."
+msgstr ""
+
+#: ../../data/validating-data.rst:135
+msgid ""
+"If the source is a dictionary it should have a single key representing "
+"the the name of a :class:`linkml.validator.loaders.Loader` subclass. The "
+"value is a dictionary that will be interpreted as constructor keyword "
+"arguments for the given class."
+msgstr ""
+
+#: ../../data/validating-data.rst:141
+msgid "This value overrides any ``DATA_SOURCES`` arguments passed to the CLI"
+msgstr ""
+
+#: ../../data/validating-data.rst:143
+msgid "``plugins``"
+msgstr ""
+
+#: ../../data/validating-data.rst:143
+msgid ""
+"A dictionary where each key is the name of a "
+":class:`linkml.validator.plugins.ValidationPlugin` subclass. Each value "
+"is a dictionary that will be interpreted as constructor keyword arguments"
+" for the given class."
+msgstr ""
+
+#: ../../data/validating-data.rst:149
+msgid ""
+"Classes defined in the ``linkml.validator.plugins`` package do not "
+"required a full dotted name (e.g. just ``JsonschemaValidationPlugin`` is "
+"sufficient). Classes outside of this package can be used, but you must "
+"specify the full dotted name (e.g. "
+"``my_project.MyCustomValidationPlugin``)"
+msgstr ""
+
+#: ../../data/validating-data.rst:157
+msgid "Here is an example configuration file:"
+msgstr ""
+
+#: ../../linkml-validate:1
+msgid ""
+"Validate data against a LinkML schema, or validate a schema against the "
+"metamodel."
+msgstr ""
+
+#: ../../linkml-validate:1
+msgid ""
+"When -s/--schema is provided, positional arguments are data files to "
+"validate against that schema."
+msgstr ""
+
+#: ../../linkml-validate:1
+msgid ""
+"When -s/--schema is omitted, positional arguments are treated as schema "
+"files and validated against the LinkML metamodel."
+msgstr ""
+
+#: ../../linkml-validate:1
+msgid ""
+"Schema file or URL to validate data against. When omitted, positional "
+"arguments are treated as schemas and validated against the LinkML "
+"metamodel."
+msgstr ""
+
+#: ../../linkml-validate:1
+msgid "Class within the schema to validate data against"
+msgstr ""
+
+#: ../../linkml-validate:1
+msgid "Validation configuration YAML file."
+msgstr ""
+
+#: ../../linkml-validate:1
+msgid ""
+"Exit after the first validation failure is found. If not specified all "
+"validation failures are reported."
+msgstr ""
+
+#: ../../linkml-validate:1
+msgid "Include additional context when reporting of validation errors."
+msgstr ""
+
+#: ../../linkml-validate:1
+msgid ""
+"Downgrade enum validation errors to warnings when the value is null/empty"
+" and the slot is not required. Prevents 'None is not one of [...]' and "
+"\"'' is not one of [...]\" errors for optional enum slots."
+msgstr ""
+
+#: ../../linkml-validate:1
+msgid ""
+"Additional schema files to include. Rules and classification rules from "
+"these schemas are additively merged onto matching classes in the base "
+"schema. May be specified multiple times."
+msgstr ""
+
+#: ../../linkml-validate:1
+msgid ""
+"Normalize a YAML/JSON data file to conform to the schema (type coercion, "
+"collection form restructuring) and write the corrected data to stdout. "
+"Diagnostics go to stderr. The normalized output is then validated to "
+"report any remaining issues."
+msgstr ""
+
+#: ../../linkml-validate:1
+msgid "Optional argument(s)"
+msgstr ""
+
+#: ../../data/validating-data.rst:186
+msgid "Python object instantiation"
+msgstr ""
+
+#: ../../data/validating-data.rst:188
+msgid ""
+"If you have generated :doc:`../generators/python` dataclasses or "
+":doc:`../generators/pydantic` models from your LinkML schema, you can "
+"also use them as a lightweight form of validation."
+msgstr ""
+
+#: ../../data/validating-data.rst:205
+msgid ""
+"If you remove the ``id`` key from ``person.json`` and run the above code "
+"again, you will see a ``ValueError`` raised indicating that ``id`` is "
+"required."
+msgstr ""
+
+#: ../../data/validating-data.rst:208
+msgid "JSON Schema with external tools"
+msgstr ""
+
+#: ../../data/validating-data.rst:210
+msgid ""
+"If you need to perform validation outside of a Python-based project, JSON"
+" Schema validation is often the most straightforward to implement. From "
+"your LinkML schema project, generate a JSON Schema artifact:"
+msgstr ""
+
+#: ../../data/validating-data.rst:216
+msgid ""
+"The ``personinfo.schema.json`` artifact can then be used in any other "
+"project where a `JSON Schema implementation <https://json-"
+"schema.org/implementations>`_ is available."
+msgstr ""
+
+#: ../../data/validating-data.rst:219
+msgid "Validation of RDF triplestores using generated SPARQL"
+msgstr ""
+
+#: ../../data/validating-data.rst:221
+msgid ""
+"The LinkML framework can also be used to validate RDF, either in a file, "
+"or a triplestore. There are two steps:"
+msgstr ""
+
+#: ../../data/validating-data.rst:223
+msgid ""
+"generation of SPARQL constraint-style queries (see "
+"[sparqlgen](../generators/sparql) )"
+msgstr ""
+
+#: ../../data/validating-data.rst:224
+msgid "execution of those queries on an in-memory graph or external triplestore"
+msgstr ""
+
+#: ../../data/validating-data.rst:226
+msgid ""
+"The user can choose to run only the first step, to obtain a bank of "
+"SPARQL queries that can be applied selectively."
+msgstr ""
+
+#: ../../data/validating-data.rst:229
+msgid "Validation via shape languages"
+msgstr ""
+
+#: ../../data/validating-data.rst:231
+msgid ""
+"Currently the linkml framework does not provide builtin support for "
+"validating using a shape language, but the following strategy can be "
+"used:"
+msgstr ""
+
+#: ../../data/validating-data.rst:233
+msgid "Convert data to RDF using ``linkml-convert``"
+msgstr ""
+
+#: ../../data/validating-data.rst:234
+msgid "Convert schema to a shape language using ``gen-shex`` or ``gen-shacl``"
+msgstr ""
+
+#: ../../data/validating-data.rst:235
+msgid "Use a ShEx or SHACL validator"
+msgstr ""
+
+#: ../../data/validating-data.rst:237
+msgid "See next section for more details."
+msgstr ""
+
+#: ../../data/validating-data.rst:240
+msgid "Future plans"
+msgstr ""
+
+#: ../../data/validating-data.rst:242
+msgid ""
+"Future versions of LinkML will employ a powerful constraint and inference"
+" language."
+msgstr ""
+
+#: ../../data/validating-data.rst:244
+msgid ""
+"One of the use cases here is being able to specify that the ``length`` "
+"field is equal to ``end - start``. This declarative knowledge can then be"
+" used to either (1) infer the value of ``length`` if unspecified (2) "
+"infer either ``start`` or ``end`` if only one of these is specified "
+"alongside ``length`` (3) check consistency if all three are specified."
+msgstr ""
+
+#: ../../data/validating-data.rst:246
+msgid ""
+"These constraints can then be executed over large databases via a variety"
+" of strategies including:"
+msgstr ""
+
+#: ../../data/validating-data.rst:248
+msgid "generation of datalog programs for efficient engines such as souffle"
+msgstr ""
+
+#: ../../data/validating-data.rst:249
+msgid "generation of SQL queries to be used with relational databases"
+msgstr ""
+

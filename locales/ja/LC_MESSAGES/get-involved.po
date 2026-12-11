@@ -1,0 +1,2632 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2021-2026, LinkML Authors
+# This file is distributed under the same license as the linkml package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr "Project-Id-Version: linkml \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 13:03+0900\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: ja\n"
+"Language-Team: ja <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../get-involved/Community-Meetings.md:1
+msgid "Community Meetings"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md:3
+msgid ""
+"Join the LinkML community for regular sessions featuring presentations on"
+" LinkML applications, best practices, and community projects. The "
+"community meeting is hosted on the third Thursday of the month 8:00 AM PT"
+" / 4:00 PM UTC."
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md:6
+msgid "Organizers"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Name"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Affiliation"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "[Sarah Gehrke](https://tislab.org/members/sarah-gehrke.html)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "University of North Carolina at Chapel Hill"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "[Kevin Schaper](https://tislab.org/members/kevin-schaper.html)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "[Corey Cox](https://tislab.org/members/corey-cox.html)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "[Sierra Moxon](https://berkeleybop.org/people/sierra-moxon/)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Lawernce Berkeley National Laboratory"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md:14
+msgid "Guidelines for presenting at a Community meeting"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md:15
+msgid ""
+"All presenters, whether from academia, non-profit, or industry, share our"
+" **Open Science philosophy**. At a minimum, this means all LinkML models "
+"and documentation shown during a Community Call must be openly accessible"
+" for anyone to view e.g. in a public repository."
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md:16
+msgid ""
+"Slides will be shared and made publicly viewable unless there is an "
+"exception approved by the Core LinkML Developer team."
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md:17
+msgid ""
+"Community Meetings are recorded and uploaded to our [YouTube "
+"channel](https://www.youtube.com/@LinkML-org). This is the default. If "
+"you don't want your presentation posted online, it is the responsibility "
+"of the presenter to communicate that to the meeting organizers before "
+"your presentation."
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md:19
+msgid ""
+"**Interested in presenting?** Contact Sarah Gehrke on Slack and they can "
+"help get you on the schedule!"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md:21
+msgid "Helpful links"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md:22
+msgid ""
+"**[Community Meeting Agenda](https://docs.google.com/document/d"
+"/1MStpDyh9LOZYJTjLtnpOsNYc3HaeU-"
+"bz0CHAI9xOjfQ/edit?tab=t.0#heading=h.6sqkx1xhumse)**: In this document "
+"you can find the Zoom link to join the monthly call along with other "
+"helpful content."
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md:23
+msgid ""
+"Community Meeting updates are often shared in the **#linkml-community "
+"Slack channel**. To join the LinkML Slack workspace, fill out this "
+"[form](https://docs.google.com/forms/d/e/1FAIpQLScJbdW0QcCS3432mHkTiir9D-"
+"HwT5g2iaXYiiy2aOOiCFS3RQ/viewform?usp=dialog)."
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md:24
+msgid ""
+"As of 2026, find community calls on the [LinkML Youtube "
+"channel](https://www.youtube.com/@LinkML-org) to view anytime."
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md:26
+msgid "2026 Schedule"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Date"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Presenter 1"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Topic 1"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Presenter 2"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Topic 2"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Recording"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"[October 15, "
+"2026](https://docs.google.com/presentation/d/1wvKvVE40OzTYNWIW9iPpXDiJdMHf2sAigEvi3FmSeqY/edit?slide=id.g3787ece5496_0_13#slide=id.g3787ece5496_0_13)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Piotr Sowiński"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"[LinkML-Scala: a cross-platform, robust, and fast LinkML "
+"implementation](https://drive.google.com/file/d/1r-Eia79u-"
+"UpAKFHh80FcLtlqTksfszVh/view?usp=sharing)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Maia Kapur"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"[How LinkML supports autonomous science at "
+"EMSL](https://drive.google.com/file/d/1VeZ2vUn7GJAqIFiqi_x6W88d4SWZGu4r/view?usp=sharing)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "[here](https://youtu.be/InEw-k24qMY?si=bvxvyWRUECCLJyhi)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"[September 17, "
+"2026](https://docs.google.com/presentation/d/1b_XGol4vnEKsAp0zwCKludfVP_IOFnYoxwW3gBRbbLU/edit?slide=id.g36e69bd970c_1_50#slide=id.g36e69bd970c_1_50)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Matt Gehring"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"How [sniff.world](https://sniff.world/) uses LinkML: from consuming "
+"Biolink to publishing its own schemas"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Nolan Nicols"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"[Provenance as a Primitive: Building Knowledge Graphs with "
+"LOKF](https://docs.google.com/presentation/d/155JuRM4nBrLsFOFkMv3ZQfgQleqwieP27c0vWAo9SZM/edit?slide=id.p1#slide=id.p1)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "[link](https://youtu.be/AKq8pGpG_Cc?si=3-ocBcW2RFK8YZW8)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"[August 20, "
+"2026](https://docs.google.com/presentation/d/1_DgJTclLsi9XEcnmgAfftVD5HZ1Aa0TF6abGB_YCGx0/edit?slide=id.g36e69bd970c_1_50#slide=id.g36e69bd970c_1_50)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Patrick Golden"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"Working across boundaries: LinkML in the [Zebrafish Phenotype Atlas "
+"Project](https://zappfish.org/)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Alex Anderson"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Semantic Converters for Power Systems Data Interoperability and Agentic AI"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "[link](https://youtu.be/JrzJSwX_vqg?si=5XprExL9lzyoOwGZ)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"[July 16, "
+"2026](https://docs.google.com/presentation/d/1A05qfTbmI8RXyvoBSplpjSU9e4OP6BlIKJvQ1-eWhGw/edit?slide=id.g36e69bd970c_1_50#slide=id.g36e69bd970c_1_50)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Sierra Moxon"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "LinkML Microschemas"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Stephan Heunis"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+#, python-format
+msgid ""
+"[The ORINOCO project at Research Center Jülich - building self-hostable "
+"research information "
+"infrastructure](https://pool.psychoinformatics.de/ui/?sh%3ANodeShape=xyzri%3AXYZProject&pid=xyzrins%3Aprojects%2Forinoco)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "[link](https://youtu.be/6B02yS7doKc?si=g01aFrQdhSSEz02t)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"[June 18, "
+"2026](https://docs.google.com/presentation/d/1mA3xBfPglJLtMPbDLXT8lJ7SAu6iDPNL_HBJs_DZuB0/edit?slide=id.g36e69bd970c_1_50#slide=id.g36e69bd970c_1_50)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Anh Nguyet Vu"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Adopting LinkML at Sage: Workflows, Wins, and Works in Progress"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Cory Levinson"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"OAE Data Protocol: Data standardization for carbon removal research and "
+"deployment with LinkML"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "[link](https://youtu.be/jLbeSswJ3Do?si=8mhN1GW4D_wq8zwK)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"[May 21, 2026](https://docs.google.com/presentation/d"
+"/13KL_5xUkXBNg9IoGrv62OXUfzWXp-"
+"M94Pu4GF2TnIBc/edit?slide=id.g36e69bd970c_1_50#slide=id.g36e69bd970c_1_50)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Inge Vejsbjerg"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "[LinkML for AI Governance at IBM](https://ibm.github.io/ai-atlas-nexus/)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Joshua Send"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Why [TypeDB](https://typedb.com/) is the Natural Backend for LinkML"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "[link](https://youtu.be/6eftKDDpyxk?si=WSvgqUQ9ZDUQ2pqF)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"[April 16, 2026](https://docs.google.com/presentation/d"
+"/1d2AjM9TBESO6njMXBB-"
+"lw5A6WDIFMBb14ZhCRKN2GiY/edit?slide=id.g36e69bd970c_1_50#slide=id.g36e69bd970c_1_50)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Daniel Kapitan"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"[Introducing PLUGIN and why we fell in love with "
+"LinkML](https://docs.google.com/presentation/d/1KqwKnq-"
+"f4JsSwHVRtCXZrwqBI7JIP1aqbUqlO7iEjd0/edit?slide=id.p1#slide=id.p1)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Community Discussion Topics"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "RareLink/REDCap + LinkML with Adam Graefe"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "[link](https://youtu.be/_eTFkdHBuBc?si=2ctQEGsMOjjoavlM)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"[March 19, "
+"2026](https://docs.google.com/presentation/d/13gQtrlTJcF3V8XzW4ruva9_D1tzyp8ZzDLATp2TuuMY/edit?slide=id.g36e69bd970c_1_50#slide=id.g36e69bd970c_1_50)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Damien Goutte-Gattat"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"[linkml-java: a LinkML runtime library for the Java "
+"language](https://drive.google.com/file/d/1-hXJo9FFmIvpERrKNJjb_-tTO_6354cM/view?usp=sharing)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Chris Mungall"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"[Validating dynamic value sets with linkml-term-"
+"validator](https://docs.google.com/presentation/d/1lhdDImxBQDaj8yFgpRYF_pnCTNDVn3Ilkb_pHfoR7Po/edit?slide=id.p#slide=id.p)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "[link](https://youtu.be/TxVdCvFouPw?si=yHCPHiMwm-K401TP)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"[February 19, "
+"2026](https://docs.google.com/presentation/d/1Wa_vX8JhLeA_5b7dsRDDoWAA7uTG9fsiH0nMYjxjSz0/edit?slide=id.g36e69bd970c_1_50#slide=id.g36e69bd970c_1_50)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "David Linke"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"[The new LinkML project template based on copier and why we built "
+"it](https://zenodo.org/records/18704589) <br> Repo: [linkml-project-"
+"copier](https://github.com/linkml/linkml-project-copier)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Nico Matentzoglu"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"[The LinkML Community Governance & Community "
+"Discussion](https://drive.google.com/file/d/1s2Fslc2pN6ig2-TDkdtzjtBKa5z1oFqC/view?usp=sharing)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "[link](https://youtu.be/EOYypShdKdw?si=YxlnWwsWdoWuWw3y)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"[January 15, "
+"2026](https://docs.google.com/presentation/d/1ed5P1BsAylCiifEw6ATHmnNY24j91mViK62oZKcVYyo/edit?slide=id.g36e69bd970c_1_50#slide=id.g36e69bd970c_1_50)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Adam Graefe"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"[LinkML in Rare Diseases: Ontology-Based Interoperability for Clinical "
+"Registries and "
+"Analysis](https://docs.google.com/presentation/d/1Zeme_WzQOMyyMjHkx5UIkvZMyTIzDVHy/edit?usp=sharing&ouid=113016219988110049925&rtpof=true&sd=true)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Markdown-data-dictionary generator with Vlad Korolev"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "[link](https://youtu.be/HxGktw97Efo?si=UVgWNYXNcFF15rHk)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md:42
+msgid "2025 Schedule"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"[November 20, "
+"2025](https://docs.google.com/presentation/d/1WL35y7Ok4IgTMylOvvKPi1CoVDeYEsJUAUDExx3foJA/edit?slide=id.g36e69bd970c_1_50#slide=id.g36e69bd970c_1_50)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Sigfried Gold"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"Interactive Visualization of a LinkML Schema: The BioData Catalyst "
+"Harmonized Model Explorer"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"From spreadsheet to validated data entry: Vibe coding LinkML Schema and "
+"GH Pages Data Harmonizer Instance"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "[link](https://drive.google.com/drive/folders/1kW5Ox8v1IaRMZp0Qt7EyyVBDzc3GhaOC)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"[October 16, "
+"2025](https://docs.google.com/presentation/d/1n_UvJ7dMieaENLFNrPlgoTpUlgQg0axQS1BTyrXxBo0/edit?slide=id.g36e69bd970c_1_50#slide=id.g36e69bd970c_1_50)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "(1) Multilingual support; (2) ID handling; (3) Likert enumerations"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "-"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "[link](https://drive.google.com/drive/folders/1KTsiDrATf6bywXqFohByoMrn5mPddbI8)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"[September 18, 2025](https://docs.google.com/presentation/d"
+"/1fVYxth4vROhAc-GuU6mx99sdSH-"
+"UekjdXqZZHGm9y5w/edit?slide=id.g36e69bd970c_1_50#slide=id.g36e69bd970c_1_50)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Joonas Kesäniemi"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"Adapting existing RAiD service implementation with LinkML - Generating "
+"artefacts for initialization. documentation, and validation"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Corey Cox"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"The Data Model-Based Ingestion Pipeline Pilot: [dm-"
+"bip](https://github.com/linkml/dm-bip)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"[link](https://drive.google.com/drive/folders/1xEndy1tMwW9k7QN-"
+"N4pFVHpoaoucNlYc)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"[August 21, "
+"2025](https://docs.google.com/presentation/d/1RRDVeAAup3DCOR4vxPi4Mv6dL54dCDKJDcGvhd6II1s/edit)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Caterina Strambio De Castillia"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"A LinkML-based metadata framework for the Open Microscopy Metadata model "
+"to enable easy extension, data exchange with instrument manufacturers, "
+"and integration with related models."
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Frank Dekervel"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "LinkML in Rust"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "[link](https://drive.google.com/drive/folders/1X5uLV1NG3n7XoYJ0SwQyB93OPvI9bWSx)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"[July 17, "
+"2025](https://docs.google.com/presentation/d/1Mkjjnf07cOwbp0UMO2yoHB2Yx3cd0uuLYB6S63Mm5X0/edit?slide=id.g36e69bd970c_1_50#slide=id.g36e69bd970c_1_50)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Lex Jansen"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"[Modeling at CDISC with LinkML](https://drive.google.com/file/d/1wQd-"
+"PchoKUC7XPjOLMIgwnyC2LoH7pUv/view?usp=sharing)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "[link](https://drive.google.com/drive/folders/1Jbqzx2vaouCf2GAeyHgzdmrPY0oVnTyp?usp=drive_link)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "June 20, 2025"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Matt Diller"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"[Common Data Element Development for "
+"Myositis](https://docs.google.com/presentation/d/1AkQqGl0sR5qXuEpYhyVviRfU9lrMbfV2/edit?slide=id.p1#slide=id.p1)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Anson Parker"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Lexipedia + Merging legal ontologies"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "May 15, 2025"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Damion Dooley"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Recent developments in DataHarmonizer"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid ""
+"\"deprecation protocol\" and best practices for feature deprecation in "
+"LinkML"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "[link](https://drive.google.com/drive/folders/1hRaWBnmQ6j5EW4p0qlRmMSdw2Jwpoup3)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "April 17, 2025"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Adrian Gschwend"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Demonstrating LinkML output of a new DSL data modeling specification"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "[link](https://drive.google.com/drive/folders/1rv8cr9u1_Mi6Qy1e3bFLcTR9OhbZGGro)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "March 20, 2025"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Tim Fliss"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Pandera generator"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Mark Miller"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "MIxS Implementation Of LinkML"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "[link](https://drive.google.com/drive/folders/1MhMXDGm3L7AoEuHUkVCYZKFgs9zK2bDk)"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "February 20, 2025"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "Marco Mesiti & Emanuele Cavalleri"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "SchemaLink demo / Q&A"
+msgstr ""
+
+#: ../../get-involved/Community-Meetings.md
+msgid "[link](https://drive.google.com/drive/folders/1UZvmcDNeZHGSojfhZDyq7__geo7Al3-6?usp=drive_link)"
+msgstr ""
+
+#: ../../get-involved/index.rst:12
+msgid "Contents:"
+msgstr ""
+
+#: ../../get-involved/index.rst:2
+msgid "Get Involved"
+msgstr ""
+
+#: ../../get-involved/index.rst:4
+msgid "Learn about ways to get involved with the LinkML community."
+msgstr ""
+
+#: ../../get-involved/index.rst:6
+msgid ""
+"**Mailing list**: This is low traffic; this list is mainly used to share "
+"a periodic newsletter that includes current developments and upcoming "
+"workshops or meeting opportunities. `Sign up <https://groups.google.com/g"
+"/linkml-community>`_"
+msgstr ""
+
+#: ../../get-involved/index.rst:7
+msgid ""
+"**Slack**: `Submit this form to join <https://docs.google.com/forms/d/e"
+"/1FAIpQLScJbdW0QcCS3432mHkTiir9D-"
+"HwT5g2iaXYiiy2aOOiCFS3RQ/viewform?usp=dialog>`_"
+msgstr ""
+
+#: ../../get-involved/index.rst:8
+msgid "**LinkedIn group**: `join <https://www.linkedin.com/groups/14303246/>`_"
+msgstr ""
+
+#: ../../get-involved/index.rst:9
+msgid "**Mastodon**: `follow us <https://fosstodon.org/@linkml>`_"
+msgstr ""
+
+#: ../../get-involved/index.rst:10
+msgid "**YouTube**: `watch <https://www.youtube.com/@LinkML-org>`_"
+msgstr ""
+
+#: ../../get-involved/office-hours.md:1
+msgid "Monthly LinkML Office Hours"
+msgstr ""
+
+#: ../../get-involved/office-hours.md:3
+msgid ""
+"Office hours are no longer being held on a regular basis as of 2027. If "
+"you need support from the core developer team, please reach out to us via"
+" Slack (find the sign up link [here](https://linkml.io/linkml/get-"
+"involved/index.html)) or make a ticket in the [LinkML "
+"repo](https://github.com/linkml/linkml/).<br> <br> Monthly LinkML Office "
+"hours are a time every month where Core LinkML developers will be "
+"available for LinkML community users to pop in to ask questions, get "
+"feedback, or support for their LinkML projects. There is no agenda! Any "
+"community member is welcome to join the office hours to get support."
+msgstr ""
+
+#: ../../get-involved/office-hours.md:7 ../../get-involved/symposium-2026.md:8
+msgid "Logistics"
+msgstr ""
+
+#: ../../get-involved/office-hours.md
+msgid "2026 Office Hour Dates"
+msgstr ""
+
+#: ../../get-involved/office-hours.md
+msgid "April 2"
+msgstr ""
+
+#: ../../get-involved/office-hours.md
+msgid "May 7"
+msgstr ""
+
+#: ../../get-involved/office-hours.md
+msgid "June 4"
+msgstr ""
+
+#: ../../get-involved/office-hours.md
+msgid "July 2"
+msgstr ""
+
+#: ../../get-involved/office-hours.md
+msgid "August 6"
+msgstr ""
+
+#: ../../get-involved/office-hours.md
+msgid "September 3"
+msgstr ""
+
+#: ../../get-involved/office-hours.md
+msgid "October 1"
+msgstr ""
+
+#: ../../get-involved/office-hours.md
+msgid "November 5"
+msgstr ""
+
+#: ../../get-involved/office-hours.md:20
+msgid "Questions?"
+msgstr ""
+
+#: ../../get-involved/office-hours.md:21
+msgid ""
+"Contact Sarah Gehrke on [Slack](https://docs.google.com/forms/d/e"
+"/1FAIpQLScJbdW0QcCS3432mHkTiir9D-"
+"HwT5g2iaXYiiy2aOOiCFS3RQ/viewform?usp=dialog) and they can direct you to "
+"someone who can help."
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:1
+msgid "Virtual LinkML Symposium 2026"
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:3
+msgid "**Join us for the 2026 Virtual LinkML Community Symposium!**"
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:5
+msgid "About the Symposium"
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:6
+msgid ""
+"Over two days, presenters from across the LinkML community will share "
+"their work on schemas, domain modelling, tools, generators, workflows, "
+"and AI. All presenters share our open science philosophy, and every talk "
+"links to an openly accessible project. You can find each project link on "
+"the abstracts page."
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:9
+msgid "When"
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:10
+msgid ""
+"December 2 and 3, 2026 from 15:00 – 19:00 UTC (16:00–20:00 CET "
+"Berlin/Paris, 07:00–11:00 PST US West)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:12
+msgid "Where"
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:13
+msgid "Zoom. The Zoom link for the Symposium will be shared after you register."
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:15
+msgid "Recordings"
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:16
+msgid ""
+"The symposium will be posted on the [LinkML YouTube "
+"channel](https://www.youtube.com/@LinkML-org), so you can watch any talks"
+" you miss."
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:18
+msgid "Register for the Symposium"
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:19
+msgid "Registration closed at 23:00 on December 1, 2026."
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:21
+msgid "Schedule and Abstracts"
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:22
+msgid ""
+"Here is a quick look at both days. All times are in UTC, and the schedule"
+" is currently under review and subject to change. Select a session to see"
+" its talks on the schedule page. You can read the abstract for every "
+"presentation on the [abstracts page](symposium-2026-abstracts.md)."
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:24
+msgid ""
+"[Wednesday, December 2, 2026](symposium-2026-schedule.md#wednesday-"
+"december-2-2026) (15:00–19:00)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:26
+msgid ""
+"15:00–15:45: [Welcome & Keynote](symposium-2026-schedule.md#welcome--"
+"keynote)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:27
+msgid "15:45–15:55: Break"
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:28
+msgid ""
+"15:55–17:25: [Session 1: Schemas & domain "
+"modelling](symposium-2026-schedule.md#session-1-schemas--domain-"
+"modelling)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:29
+msgid "17:25–17:35: Break"
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:30
+msgid ""
+"17:35–18:50: [Session 2: Public-sector, library, geo & cross-domain "
+"schemas](symposium-2026-schedule.md#session-2-public-sector-library-geo"
+"--cross-domain-schemas)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:31
+msgid "18:50–19:00: [Wrap Up](symposium-2026-schedule.md#wrap-up)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:33
+msgid ""
+"[Thursday, December 3, 2026](symposium-2026-schedule.md#thursday-"
+"december-3-2026) (15:00–19:00)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:35
+msgid "15:00–15:10: [Welcome](symposium-2026-schedule.md#welcome)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:36
+msgid ""
+"15:10–16:20: [Session 3: Tools, generators & workflows "
+"I](symposium-2026-schedule.md#session-3-tools-generators--workflows-i)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:37
+msgid "16:20–16:30: Break"
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:38
+msgid ""
+"16:30–17:40: [Session 4: LinkML × AI / agentic and curation "
+"workflows](symposium-2026-schedule.md#session-4-linkml--ai--agentic-and-"
+"curation-workflows)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:39
+msgid "17:40–17:50: Break"
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:40
+msgid ""
+"17:50–18:50: [Session 5: Tools, generators & workflows "
+"II](symposium-2026-schedule.md#session-5-tools-generators--workflows-ii)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:41
+msgid "18:50–19:00: [Wrap Up](symposium-2026-schedule.md#wrap-up-1)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:51
+msgid "Questions and Support"
+msgstr ""
+
+#: ../../get-involved/symposium-2026.md:52
+msgid ""
+"Reach out to Sarah Gehrke (sarah@tislab.org) or Nico Matentzoglu "
+"(nicolas.matentzoglu@gmail.com) via email or Slack."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:1
+msgid "Symposium 2026 Abstracts"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:3
+msgid ""
+"Abstracts are listed in the same order as the "
+"[schedule](symposium-2026-schedule.md)."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:4
+msgid "Jump to an Abstract"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:12
+#: ../../get-involved/symposium-2026-schedule.md:14
+msgid "Session 1: Schemas & domain modelling"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:14
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Running LinkML in Production at the Human Tumor Atlas Network"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:16
+msgid "**Presenter:** Aditi Gopalan"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:17
+msgid "**Affiliation:** Sage Bionetworks"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:18
+msgid ""
+"**Project:** [github.com/ncihtan/htan2-data-"
+"model](https://github.com/ncihtan/htan2-data-model)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:20
+msgid ""
+"The Human Tumor Atlas Network (HTAN) is a National Cancer Institute-"
+"funded program developing multimodal atlases of human cancers. For HTAN "
+"Phase 2, we rebuilt the data model in LinkML, creating twelve modules "
+"that cover clinical, biospecimen, sequencing, single-cell, imaging, "
+"spatial omics, and mass spectrometry imaging data. These modules are "
+"organized as an inheritance chain, starting from a shared core file class"
+" and extending to specific assay classes. This talk will focus on the "
+"schema tooling. We convert each LinkML class into a flat Draft-07 JSON "
+"Schema, which Synapse uses for project metadata validation. Large "
+"vocabularies, such as ICD-O-3, are generated from upstream ontology "
+"releases at build time rather than maintained manually. Each build "
+"generates reports on added and obsolete terms. Schema pull requests "
+"undergo multi-agent LLM review to check inheritance and test coverage "
+"against repository rules. We will share our successes, challenges, and "
+"key lessons learned."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:22
+msgid "LinkML everything: How are we turning hundreds of ontologies to LinkML"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:24
+msgid "**Presenter:** Kacper Grzymkowski"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:25
+#: ../../get-involved/symposium-2026-abstracts.md:177
+#: ../../get-involved/symposium-2026-abstracts.md:231
+#: ../../get-involved/symposium-2026-abstracts.md:273
+msgid "**Affiliation:** NeverBlink"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:26
+msgid ""
+"**Project:** [github.com/NeverBlink-OSS/ohi](https://github.com"
+"/NeverBlink-OSS/ohi)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:27
+msgid "**Slides:** <https://doi.org/10.5281/zenodo.24820875>"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:29
+msgid ""
+"While more ontology languages have appeared recently, most existing "
+"ontologies are still only available in OWL. Conversions to LinkML have so"
+" far been mostly done by hand or on a case-by-case basis. Our earlier "
+"work on SAREF-LinkML showed that ontologies can be converted with good "
+"results, but left open the question whether the approach can be scaled."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:31
+msgid ""
+"This question became practical with ohi.dev, a package manager for "
+"ontologies, which needs hundreds of ontologies, in many formats. To solve"
+" it, we developed OWL tooling for ohi LinkML, and applied it to a large "
+"corpus of ontologies."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:33
+msgid ""
+"The talk will focus on conversion fidelity: which constructs are "
+"preserved, and which are lost. We then analyse the main sources of "
+"failure: limits in LinkML expressivity, and quality problems in the "
+"source ontologies. For each, we describe the strategies we used to "
+"recover as much information as possible."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:35
+msgid ""
+"The results give an empirical picture of how well OWL and LinkML map onto"
+" each other in practice, and point to concrete improvements for both the "
+"conversion tools and ontology publishing practices."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:37
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Aligning OKN Graphs with LinkML Representations"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:39
+msgid "**Presenter:** Mahir Morshed"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:40
+msgid "**Affiliation:** Renaissance Computing Institute"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:41
+msgid ""
+"**Project:** [github.com/frink-okn/schema-gen](https://github.com/frink-"
+"okn/schema-gen)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:43
+msgid ""
+"This session discusses representing ontologies and detailed relationship "
+"statistics of RDF graphs in the Open Knowledge Network (okn.us, formerly "
+"the Proto-OKN) in the LinkML schema format. Although this representation "
+"primarily assists in identifying opportunities for entity and predicate "
+"alignment across those graphs, the session also goes over automatic graph"
+" documentation based on entity metadata, linking schemas made for "
+"fundamental RDF ontologies for dependency tracking, and ultimately "
+"assisting external tools to optimize SPARQL query construction by "
+"reducing exploratory effort. The session will also cover some challenges "
+"in coercing arbitrary RDF to use the LinkML metamodel, including OWL "
+"restrictions, multi-class domains and ranges, and redundancy due to "
+"inferred triples, as well as customizations to LinkML runtime processing "
+"scripts that try to handle some of these."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:45
+#: ../../get-involved/symposium-2026-schedule.md
+msgid ""
+"DCAT-AP+ & ChemDCAT-AP: Building domain-specific subprofiles of DCAT-AP "
+"with LinkML"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:47
+msgid "**Presenter:** Philip Strömert"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:48
+msgid "**Affiliation:** TIB & NFDI4Chem"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:49
+msgid ""
+"**Project:** [nfdi-de.github.io/dcat-ap-plus/latest](https://nfdi-"
+"de.github.io/dcat-ap-plus/latest/)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:51
+msgid ""
+"DCAT-AP+ is a LinkML-based extension of the DCAT Application Profile 3.0 "
+"that adds a provenance layer for describing how a dataset was generated "
+"and what it is about, using the Starting Point Terms of PROV-O, the QUDT "
+"ontology, and Dublin Core Terms."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:53
+msgid ""
+"DCAT-AP+ is domain-agnostic. It provides a generic set of classes and "
+"properties that any domain can import and specialize into its own DCAT-AP"
+" conformant application profile. ChemDCAT-AP is the first such domain "
+"profile, built for chemistry and catalysis research data."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:55
+#: ../../get-involved/symposium-2026-schedule.md
+msgid ""
+"Common practices for interoperable LinkML schemas in the bioimaging "
+"community"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:57
+msgid "**Presenter:** Damien Goutte-Gattat"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:58
+msgid "**Affiliation:** German BioImaging e.V."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:59
+msgid ""
+"**Project:** [github.com/gouttegd/linkml-"
+"guidelines](https://github.com/gouttegd/linkml-guidelines)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:61
+msgid ""
+"Several projects in the bioimaging community have adopted or are on the "
+"verge of adopting LinkML as the schema definition language of choice to "
+"formally describe imaging (meta)data. For example, the QUAREP-LiMi "
+"Consortium is migrating its model for image acquisition metadata from XML"
+" Schema to LinkML; the Imaging-PHD project will use LinkML to define its "
+"Persistent Hardware Descriptors; and LinkML is under consideration to "
+"define at least parts of the Next Generation File Format (OME-NGFF, aka "
+"“OME-Zarr”)."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:63
+msgid ""
+"This broadening adoption creates a need to ensure that independently "
+"developed LinkML schemas are interoperable. To that effect, we are "
+"establishing a set of guidelines and recommendations for schema authors, "
+"that we propose as a complement to LinkML’s own documentation. The "
+"guidelines aim to promote schemas that are easily reusable, composable, "
+"and extensible while preserving backward, and ideally forward, "
+"compatibility."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:65
+#: ../../get-involved/symposium-2026-schedule.md
+msgid ""
+"A Shared LinkML Metadata Schema for FAIR, Machine-Actionable Scientific "
+"Data, Models, Agents, and Resources"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:67
+msgid "**Presenter:** Diana McSpadden"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:68
+msgid "**Affiliation:** Thomas Jefferson National Accelerator Facility"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:69
+msgid "**Project:** [doi.org/10.18141/3376151](https://doi.org/10.18141/3376151)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:71
+msgid ""
+"As AI, scientific machine learning, and agentic workflows become central "
+"to Department of Energy (DOE) science, machine-actionable metadata must "
+"cover not only datasets but also models, agents, software, and computing "
+"resources. This talk presents a shared LinkML-based framework and "
+"extensible “xCards” for describing these resources. Each card pairs "
+"validated structured data with human-readable context, enabling automated"
+" processing and understanding. FAIR-aligned features include discovery, "
+"access, interoperability, reuse, governance, and AI use. Controlled "
+"vocabularies, persistent identifiers, and typed relationships connect "
+"artifacts into a navigable scientific resource network. Relationships "
+"such as is derived from, is trained on, processes, and runs on support "
+"provenance, workflow composition, and grounded agent reasoning. "
+"Governance, sensitivity, licensing, and access details enable responsible"
+" reuse by humans and machines. The presentation covers the schema, "
+"standards alignment, validation tools, and integration with emerging "
+"xCard registries and discovery services."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:73
+#: ../../get-involved/symposium-2026-schedule.md:26
+msgid "Session 2: Public-sector, library, geo & cross-domain schemas"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:75
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Making the “Common” in CDEs More Common Using LinkML and Microschemas"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:77
+msgid "**Presenter:** Anne Thessen"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:78
+#: ../../get-involved/symposium-2026-abstracts.md:157
+#: ../../get-involved/symposium-2026-abstracts.md:288
+msgid "**Affiliation:** University of North Carolina Chapel Hill"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:79
+msgid ""
+"**Projects:** [github.com/linkml/linkml-microschema-"
+"profile](https://github.com/linkml/linkml-microschema-profile), "
+"[github.com/linkml/clinical-microschemas](https://github.com/linkml"
+"/clinical-microschemas), [github.com/linkml/bdc-variable-"
+"library](https://github.com/linkml/bdc-variable-library)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:81
+msgid ""
+"A Common Data Element (CDE) is a standardized representation of a "
+"measurement or survey question and its permissible answers. CDEs were "
+"designed to facilitate interoperability across biomedical studies, but do"
+" not yet meet this computability need. Working with CDEs is largely "
+"manual, constrained by partially overlapping CDEs and metadata that are "
+"implied rather than explicit, limiting interoperability at scale. To "
+"address this, we developed a generalizable LinkML microschema that "
+"defines an observation as a key-value pair. From this, we created "
+"clinical microschemas for numerical measurements, disease status, "
+"procedure status, and drug exposures, specifying required metadata, "
+"units, and plausible value ranges. We are applying these microschemas to "
+"the NHLBI BioData Catalyst ® (BDC) to test their efficacy for cross-study"
+" data integration. We will also create environmental microschemas to test"
+" cross-domain interoperability, linking clinical and geospatial data. We "
+"aim to show that a computationally actionable CDE can support data "
+"validation and integration across disciplines at scale."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:83
+#: ../../get-involved/symposium-2026-schedule.md
+msgid ""
+"LinkML Common Data Element Microschemas to Support Reuse of Myositis "
+"Clinical Research Data"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:85
+msgid "**Presenter:** Matthew Diller"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:86
+msgid "**Affiliation:** National Library of Medicine"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:87
+msgid ""
+"**Project:** [github.com/NIH-NLM/myositis_cdes](https://github.com/NIH-"
+"NLM/myositis_cdes)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:89
+msgid ""
+"The National Institutes of Health (NIH) Strategic Plan for Data Science "
+"promotes the use of common data elements (CDE) to enhance research data "
+"interoperability and reuse in adherence with FAIR principles. CDEs are "
+"standardized pairs of questions and allowed responses that are intended "
+"to be reused in multiple studies. Recently, US Congress appropriated "
+"funding for the development of CDEs for chronic autoimmune diseases to "
+"help accelerate clinical research in this area. However, NIH CDEs "
+"specific to the instruments and assessments used for myositis research "
+"have not yet been developed. To address this need, we are working with "
+"the International Myositis Assessment and Clinical Studies (IMACS) Group "
+"to develop CDEs for the myositis research community. To enhance the "
+"interoperability and reusability of these CDEs, we used LinkML to develop"
+" data representation design patterns (i.e., bundles) that we mapped to "
+"ontologies and OMOP. In total, we developed 852 CDEs in LinkML that are "
+"being deposited for reuse in REDCap electronic data capture forms and the"
+" NIH CDE Repository."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:91
+msgid "Generating the Human Reference Atlas KG"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:93
+msgid "**Presenter:** Bruce W. Herr II"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:94
+msgid "**Affiliation:** Indiana University"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:95
+msgid "**Project:** [humanatlas.io](https://humanatlas.io)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:96
+msgid "**Slides:** <https://doi.org/10.5281/zenodo.24793891>"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:98
+msgid ""
+"The Human Reference Atlas (HRA) for the healthy, adult body is being "
+"developed by a team of international, interdisciplinary experts across "
+"25+ consortia. It provides standard terminologies and data structures for"
+" describing specimens, biological structures, and spatial positions of "
+"experimental datasets and ontology-linked reference anatomical structures"
+" (ASs), cell types (CTs), and biomarkers (Bs). The presentation explains "
+"how the HRA Knowledge Graph is constructed including its extensible "
+"architecture, LinkML usage, automated normalization, enrichment, and "
+"publishing pipeline, Linked Open Data deployment, and access through "
+"SPARQL, REST APIs, and interactive applications."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:100
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Heritage/Data Custodian"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:102
+msgid "**Presenter:** Simon Kemper"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:103
+msgid "**Affiliation:** National Archives of the Netherlands, TextPast"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:104
+msgid ""
+"**Project:** [github.com/netwerk-digitaal-"
+"erfgoed/heritage_custodian](https://github.com/netwerk-digitaal-"
+"erfgoed/heritage_custodian)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:106
+msgid ""
+"The heritage custodian (bronhouder in Dutch) model was developed by us "
+"for the Netwerk Digitaal Erfgoed (NDE) last year to capture the "
+"properties of organisations and groups managing collections. The model "
+"conveys the work involved in looking after collections, including "
+"acquisition, accessioning, preservation, enrichment and access. It also "
+"expresses the ever-changing shape of heritage organisations, their teams "
+"and their infrastructure. Inspired by the work on enterprise engineering "
+"by late Jan Dietz, we are currently exploring the extension of this model"
+" into a general data custodian model that can also be applied outside the"
+" field of heritage."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:108
+msgid ""
+"The model is expressed through LinkML to allow conversions from our data "
+"lakehouse to property-, multi- and hypergraphs. The schemata are altered "
+"through automated updates of infrastructural and organisational data as "
+"well as manual edits through dashboards. Changes to the schemata alter "
+"how data flows through the databases connected to the application."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:110
+#: ../../get-involved/symposium-2026-schedule.md
+msgid ""
+"SOMA: An Open Framework for Linking Outcomes, Measurements, Assays, and "
+"Evidence Across Biological Scales"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:112
+msgid "**Presenter:** Sierra Moxon"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:113
+#: ../../get-involved/symposium-2026-abstracts.md:202
+msgid "**Affiliation:** Lawrence Berkeley National Laboratory"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:114
+msgid ""
+"**Project:** [github.com/EHS-Data-Standards](https://github.com/EHS-Data-"
+"Standards)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:116
+msgid ""
+"Developing analyses for environmental applications requires integrating "
+"evidence across biological scales, from molecular perturbations and "
+"cellular responses to animal observations, clinical measurements, and "
+"adverse health outcomes. Although existing resources capture portions of "
+"this information, linking outcomes, measurements, assays, and supporting "
+"evidence in a consistent, computable manner remains challenging."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:118
+msgid ""
+"To address this need, we developed the Schema for Outcomes, Measurements "
+"& Assays (SOMA), a flexible framework for representing relationships "
+"among biological outcomes, measurements, assays, and evidence. By "
+"incorporating multiple community standards, SOMA facilitates "
+"interoperability across platforms and datasets through an open, "
+"computable representation. The resulting framework supports the reuse of "
+"alternative and emerging methods across domains while preserving the "
+"contextual information needed to compare results."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:120
+#: ../../get-involved/symposium-2026-schedule.md:50
+msgid "Session 3: Tools, generators & workflows I"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:122
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Term Harvester"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:124
+#: ../../get-involved/symposium-2026-abstracts.md:253
+msgid "**Presenter:** Damion Dooley"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:125
+#: ../../get-involved/symposium-2026-abstracts.md:254
+msgid "**Affiliation:** Simon Fraser University"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:126
+msgid ""
+"**Project:** [github.com/ClimateSmartAgCollab/term-"
+"harvester](https://github.com/ClimateSmartAgCollab/term-harvester/)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:128
+msgid ""
+"Data specifications need to draw upon established or defacto-standards "
+"for measurement and metadata variable content, including picklists. Many "
+"diverse sources of controlled vocabulary may be referenced, ranging from "
+"ontologies to SKOS vocabularies like AGROVOC, terminology portals like "
+"BioPortal or EMBL-EBI Ontology Lookup Service, and even web pages like "
+"STATSCAN or pdf documents from USDA. Organizing and keeping up-to-date "
+"controlled vocabulary from all these sources is quite a challenge. The "
+"term_harvester.py script and its growing library of document or API "
+"fetch-and-parse scripts enable retrieval of known-good vocabulary "
+"according to a configuration file for use by a particular project or more"
+" broadly, by an agency."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:130
+msgid ""
+"Term library management mainly involves priming a configuration file for "
+"each desired term source, downloading or refreshing the source's document"
+" files, processing each into its LinkML YAML representation, and "
+"assembling them into a single schema.yaml file. Features include "
+"versioning, term translations, term/branch include & minus, and AI "
+"parsing of free-text."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:132
+#: ../../get-involved/symposium-2026-schedule.md
+msgid ""
+"LinkML Explorer: A highly interactive visualization tool for "
+"understanding schemas"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:134
+msgid "**Presenter:** Sigfried Gold"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:135
+msgid ""
+"**Project:** [github.com/Sigfried/dynamic-model-var-"
+"docs](https://github.com/Sigfried/dynamic-model-var-docs)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:137
+msgid ""
+"Understanding containment hierarchies and part-whole relationships "
+"between classes is essential for complex schemas, but it becomes "
+"difficult as they grow. Users need to see how classes fit together and "
+"determine what belongs to what. However, a standard class-ranged slot in "
+"LinkML does not inherently specify whether its domain class contains its "
+"range class or is contained by it."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:139
+msgid ""
+"LinkML Explorer shows these relationships (<https://sigfried.github.io"
+"/dynamic-model-var-docs?tour=ownership>) based on has-part/part-of "
+"specifications in the schema or rules in a separate configuration file."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:141
+msgid ""
+"The application allows users to selectively render classes in a left-to-"
+"right ownership diagram. Each class is presented as a node displaying its"
+" slots, with directed edges tracking the precise relationship from the "
+"source slot to the target class. This interactive visualization offers "
+"significant advantages over static documentation by improving navigation "
+"efficiency (eliminating page-to-page clicking), thoroughness, and "
+"cognitive legibility."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:143
+msgid ""
+"Standardizing Prefixes, CURIEs, and URIs in LinkML Schemas with the "
+"Bioregistry/Semantic Farm"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:145
+msgid "**Presenter:** Charles Tapley Hoyt"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:146
+msgid "**Affiliation:** RWTH Aachen University"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:147
+msgid ""
+"**Project:** "
+"[github.com/biopragmatics/bioregistry](https://github.com/biopragmatics/bioregistry/)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:148
+msgid "**Slides:** <https://doi.org/10.5281/zenodo.24753476>"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:150
+msgid ""
+"LinkML schemas have a first-class notion of a prefix map, which connects "
+"CURIE prefixes to URI prefix expansions. The Bioregistry (and its domain-"
+"agnostic counterpart, the Semantic Farm) provides an actionable standard "
+"for CURIE prefixes and URI prefixes. This presentation introduces a new "
+"workflow for validating the prefix map in a given LinkML schema and "
+"suggesting improvements to bolster the schema's semantic "
+"interoperability. It's available through the Bioregistry Python package "
+"and CLI (`bioregistry validate linkml`)."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:152
+msgid ""
+"For further reading, see <https://cthoyt.com/2026/01/06/bioregistry-"
+"linkml-validation.html>"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:154
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Tesserops: computable collaboration infrastructure"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:156
+msgid "**Presenter:** Julie McMurry"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:158
+msgid ""
+"**Project:** [github.com/collabri-community/core](https://github.com"
+"/collabri-community/core)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:160
+msgid ""
+"Collabri Core (<https://collabri-community.github.io/>) is a LinkML "
+"vocabulary for contract-scoped statements of work and the budgets that "
+"fund them. It defines a shared work hierarchy (task team → task → subtask"
+" → typed deliverables), structured evaluation (objectives, metrics, "
+"acceptance criteria), payment and cost bases, and a first-class change "
+"layer so amendments are addressable and versioned—not buried in prose. "
+"The goal is one unambiguous exchange model that sponsors, primes, and "
+"performers can validate and reuse across tools."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:162
+msgid ""
+"Tesserops is a purpose-built operations platform for sponsored research "
+"collaborations. It puts Collabri Core into day-to-day practice: shared "
+"SOWs, progress tracking, billing and claims, membership and training, and"
+" related coordination workflows for multi-org programs (e.g. RAPID, "
+"CLAD). Core stays the portable contract language; Tesserops is the living"
+" system of record and workflow surface that executes against it."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:164
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Native semantic storage: TypeDB as a LinkML store"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:166
+msgid "**Presenter:** Alex Walker"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:167
+msgid "**Affiliation:** TypeDB"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:168
+msgid "**Project:** [github.com/typedb/typedb](https://github.com/typedb/typedb)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:170
+msgid ""
+"LinkML and TypeDB were built independently but ended up making many of "
+"the same design choices. LinkML's classes, slots and hierarchies align "
+"closely with the inheritable entities, attributes, and multi-role "
+"relations of TypeDB."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:172
+msgid ""
+"We present the end-to-end toolchain connecting the two ecosystems: "
+"compiling LinkML schemas to TypeQL; a TypeDB backend adapter in linkml-"
+"store; and reverse schema generation to export TypeDB databases into "
+"LinkML. We demonstrate concrete mapping patterns on the kinds of complex "
+"association models that come up time and time again in scientific "
+"datasets. We share thoughts on practical divergences like mixins, and "
+"show how the integration provides LinkML with an expressive runtime "
+"database while also giving TypeDB a standardised schema ecosystem. And at"
+" the end, we'll discuss possible next steps for the project."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:174
+msgid "LinkML and Apache Ossie (incubating): two approaches to semantic modeling"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:176
+#: ../../get-involved/symposium-2026-abstracts.md:272
+msgid "**Presenter:** Piotr Sowiński"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:178
+#: ../../get-involved/symposium-2026-abstracts.md:274
+msgid "**Project:** [linkml.ohi.dev](https://linkml.ohi.dev/)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:179
+msgid "**Slides:** <https://doi.org/10.5281/zenodo.24821217>"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:181
+msgid ""
+"Apache Ossie (incubating), formerly OSI, is a new open initiative, "
+"creating specifications for exchanging semantic metadata between "
+"analytical and AI systems. Ossie is supported by many leading companies "
+"in data, AI, and finance. Ossie’s ontology layer describes business "
+"concepts, with mappings to BI metrics. LinkML, as a general-purpose "
+"modelling language addresses an overlapping problem. As both communities "
+"grow, it is worth asking how closely the two languages align and how to "
+"make them interoperable."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:183
+msgid ""
+"We will first give a short introduction to Ossie, followed by a "
+"comparison with LinkML, identifying constructs that map directly, and "
+"those that do not."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:185
+msgid ""
+"To put this into practice, we built converters in both directions, in ohi"
+" LinkML. They are currently being upstreamed both in LinkML and Ossie. "
+"With them, we evaluate round-trip conversion fidelity on a large corpus "
+"of LinkML schemas."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:187
+msgid ""
+"We will close with a discussion of where the two communities could align,"
+" including metamodel features, handling non-standard extensions, and "
+"common tooling."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:189
+#: ../../get-involved/symposium-2026-schedule.md:63
+msgid "Session 4: LinkML × AI / agentic and curation workflows"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:191
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "litschema: Turn a folder of PDFs into a dataset you can defend"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:193
+msgid "**Presenter:** Cory Levinson"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:194
+msgid "**Affiliation:** UC Davis"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:195
+msgid ""
+"**Project:** "
+"[github.com/clevinson/litschema](https://github.com/clevinson/litschema)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:197
+msgid ""
+"Evidence synthesis, from systematic reviews to meta-analyses, depends on "
+"data extracted by hand from hundreds of papers, a slow step that limits "
+"how often syntheses get done and updated. AI agents can now do this "
+"extraction in minutes, but there's a gap in auditability: their output is"
+" only useful if a researcher can check each value against its source and "
+"defend it to others. Litschema is a tool for that trusted extraction "
+"layer. Researchers define what to extract as a LinkML schema, written "
+"themselves or co-designed with an agent from a sample of their papers. An"
+" agent then extracts each paper into the schema, citing for every value "
+"the exact lines of the paper it came from along with its reasoning, and a"
+" second, independent model scores how likely each value is to be correct."
+" Researchers audit the values in a web app against the lines and "
+"paragraphs they cite, starting with the ones flagged as doubtful, and "
+"every decision is recorded in git. The result is a dataset where each "
+"value traces back to a sentence in a paper and a human who checked it."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:199
+#: ../../get-involved/symposium-2026-schedule.md
+msgid ""
+"Machine-Actionable Datasheets for Datasets: Schema-Guided Agentic "
+"Extraction from Project Documentation"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:201
+msgid "**Presenter:** Marcin Joachimiak"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:203
+msgid ""
+"**Project:** [github.com/bridge2ai/data-sheets-"
+"schema](https://github.com/bridge2ai/data-sheets-schema)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:205
+#, python-format
+msgid ""
+"Scientific dataset documentation is scattered across publications, "
+"protocols, and repositories, making context difficult to recover and "
+"reuse. We present a workflow that combines a modular LinkML schema, "
+"semantic mappings, and schema-guided agentic AI extraction to generate "
+"machine-actionable Datasheets for Datasets (D4D). The workflow integrates"
+" document preprocessing, structured generation, deterministic validation,"
+" rendering, and rubric-based evaluation. We apply it to four NIH "
+"Bridge2AI resources (AI-READI, CHORUS, CM4AI, and VOICE), assessing full "
+"and D4D-Core records in 32 evaluations across four rubrics. Mean scores "
+"ranged from 91.0–97.3% for field presence and compliance and 79.0–94.3% "
+"for semantic quality. The open schema and toolchain provide researchers, "
+"curators, and repositories with reusable resources to create, review, and"
+" exchange dataset documentation. Future D4D work will expand metadata "
+"integration, collaborative curation, and evaluation across scientific "
+"domains."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:207
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Knowledge Trust Ladder"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:209
+msgid "**Presenter:** Noel McLoughlin"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:210
+msgid "**Affiliation:** Open Engineering / TD Bank"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:211
+msgid ""
+"**Project:** [github.com/noelmcloughlin/knowledge-trust-"
+"ladder](https://github.com/noelmcloughlin/knowledge-trust-ladder)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:213
+msgid ""
+"Knowledge Trust Ladder keeps a repository's scattered knowledge as a "
+"collection: catalogued, authenticated and explained, with the trust in "
+"every claim left visible"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:215
+msgid ""
+"ORINOCO and ORINOCO-Lite: one LinkML-modelled knowledge base behind a "
+"research group’s website, slides, etc"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:217
+msgid "**Presenter:** John Lee"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:218
+#: ../../get-involved/symposium-2026-abstracts.md:296
+msgid "**Affiliation:** Center for Open Neuroscience"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:219
+msgid "**Project:** [github.com/ORINOCO-Lite](https://github.com/ORINOCO-Lite)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:220
+msgid "**Slides:** <https://doi.org/10.5281/zenodo.24787903>"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:222
+msgid ""
+"Research groups keep the same facts about people, projects, publications "
+"and funding in many places: the website, reports, CVs, slides. ORINOCO, "
+"developed by Michael Hanke’s Psychoinformatics group (Forschungszentrum "
+"Jülich), turns these facts into structured, linked records. They follow "
+"LinkML schemas from concepts.datalad.org, are edited through forms that "
+"the shacl-vue editor generates from the model, and are stored and served "
+"by dedicated services."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:224
+msgid ""
+"ORINOCO-Lite, developed and used at the Center for Open Neuroscience, "
+"brings the same model and editor to GitHub, so a group need not deploy "
+"any services. Records live in a repository in YAML files, edits made with"
+" agentic AI (or via shacl-vue) as pull requests, and CI validates and "
+"builds the outputs. A template lets a new group start its own site."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:226
+msgid ""
+"We will introduce the schemas, compare the two deployments, and show what"
+" one set of records yields: the group website at "
+"centerforopenneuroscience.org, a graph explorer, and materializations "
+"such as an acknowledgement slide."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:228
+msgid ""
+"ohi.dev: An ontology and LinkML schema package manager, for humans and "
+"agents"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:230
+msgid "**Presenter:** Alireza Furutanpey"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:232
+msgid "**Project:** [ohi.dev](https://ohi.dev)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:233
+msgid "**Slides:** <https://doi.org/10.5281/zenodo.24820569>"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:235
+msgid ""
+"Ontologies are meant to be reused, but in practice reuse is difficult. "
+"They are published across many institutional websites, their locations "
+"change and websites go down, versions are unclear, and they are available"
+" in only one or two formats. As a result, both people and AI agents often"
+" create new terms instead of reusing established ones."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:237
+msgid ""
+"ohi.dev addresses this by treating ontologies as versioned packages. It "
+"provides a searchable catalog of hundreds of ontologies, with explicit "
+"versions, recorded dependencies, and files in multiple formats, including"
+" LinkML. Users can search the catalog, inspect an ontology’s metadata, "
+"download a specific version in the format they need, and record their "
+"choices in a project file that keeps ontology files consistent and "
+"reproducible."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:239
+msgid ""
+"In this talk we explain the problem ohi.dev solves and show the main ways"
+" to use it, from single searches on the command line to managing the "
+"ontologies of a whole project. We then demonstrate how AI agents can use "
+"ohi.dev as a tool, through sample workflows, and what are the benefits of"
+" this approach."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:241
+#: ../../get-involved/symposium-2026-schedule.md
+msgid ""
+"From the Lab to the Knowledge Graph: Building BICAN Metadata Models with "
+"LinkML"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:243
+msgid "**Presenter:** Dorota Jarecka"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:244
+msgid "**Affiliation:** Massachusetts Institute of Technology"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:245
+msgid ""
+"**Project:** [brain-bican.github.io/models](https://brain-"
+"bican.github.io/models/)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:247
+msgid ""
+"In BICAN, metadata models are built together with the scientists who "
+"produce the data. We start by collecting the fields a lab records, with "
+"their definitions, units and example values, in simple tables. These "
+"tables are submitted as pull requests to the BICAN Metadata and Ontology "
+"Working Group repository, where they are reviewed, aligned with existing "
+"fields and ontologies, and versioned. The same CSV tables are the source "
+"of the LinkML model: schemasheets turns them into a LinkML schema, and "
+"automated workflows generate the other formats (JSON Schema, Python "
+"classes, diagrams and documentation). Finally, bkbit, our Python toolkit,"
+" reads the data files, creates objects validated against the model, links"
+" them through provenance, and writes JSON-LD or Turtle that can be "
+"ingested  into the BICAN knowledge graph."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:249
+#: ../../get-involved/symposium-2026-schedule.md:76
+msgid "Session 5: Tools, generators & workflows II"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:251
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "DataHarmonizer 2.0"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:255
+msgid ""
+"**Project:** "
+"[github.com/cidgoh/DataHarmonizer](https://github.com/cidgoh/DataHarmonizer/)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:257
+msgid ""
+"Data Harmonizer is a standardized browser-based tabular data editor and "
+"validator that can be run offline and which directly implements LinkML "
+"data specifications. This open source project, created by the Centre for "
+"Infectious Disease Genomics and One Health (CIDGOH) at Simon Fraser "
+"University, has also taken in contributions from the LinkML development "
+"team and others. The previous 1.0 version application's theory and design"
+" paper, which introduces DataHarmonizer's initial epidemiology data "
+"sharing standardization mission, is available at "
+"<https://doi.org/10.1099/mgen.0.000908>, and a "
+"<https://www.youtube.com/watch?v=rdN2_Vhwb8E> video illustrate various "
+"features such as versioning and ontology-mapped picklists that resolve "
+"traditional spreadsheet limitations."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:259
+msgid ""
+"DataHarmonizer's 2.0 vision will be demonstrated - the smooth "
+"incorporation of multiple tab and sub-tab user interface in 1-to-many "
+"relationships, such that sample/subsample/test result or other "
+"hierarchies of records can be managed. DataHarmonizer provides a way to "
+"edit the very LinkML schemas that specify such relationships!"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:261
+msgid "LinkML is Relatable"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:263
+msgid "**Presenter:** James Overton"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:264
+msgid "**Affiliation:** Knocean Inc."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:265
+msgid ""
+"**Project:** "
+"[github.com/rltbl/relatable](https://github.com/rltbl/relatable)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:266
+msgid "**Slides:** <https://doi.org/10.5281/zenodo.24789106>"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:268
+msgid ""
+"Relatable is a new tool for connecting your data. Backed by a SQL "
+"database, it handles large collections of messy data while you clean them"
+" and connect them to terminologies and ontologies. We will demonstrate "
+"how you can use your LinkML schema with a Relatable project to load, "
+"validate, edit, and share your data."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:270
+msgid "ohi LinkML: a modern tool stack for LinkML"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:275
+msgid "**Slides:** <https://doi.org/10.5281/zenodo.24821037>"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:277
+msgid ""
+"Data models often need to be reused across many platforms, processed "
+"quickly, and turned reliably into code. LinkML is a mature language for "
+"semantic modelling, but its first implementation is written in Python. "
+"This makes it hard to use in the JVM or web browsers, and too slow for "
+"interactive apps or huge schemas."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:279
+msgid ""
+"This talk presents ohi LinkML, an open-source (Apache 2.0) implementation"
+" of LinkML written in Scala. It runs on the JVM, in JavaScript, Python, "
+"C, C++ and Rust, and on the command line. It covers schema importing, "
+"derivation, validation, and code generation, and usually runs 10–100x "
+"faster than the Python implementation."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:281
+msgid ""
+"We describe the architecture of ohi LinkML and how we keep it reliable: "
+"10,000+ tests, a model zoo of 100+ schemas, and fuzz testing. We also "
+"cover new features, such as support for multilingual schemas. To show the"
+" project’s development pace, we present a timeline of its releases and "
+"major features."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:283
+msgid ""
+"Finally, we report on real-world enterprise deployments, and outline "
+"ongoing work on further features and interoperability with LinkML-Python."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:285
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "From Spec to Study: LinkML-Map in Production with dm-bip"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:287
+msgid "**Presenter:** Corey Cox"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:289
+msgid "**Project:** [github.com/linkml/dm-bip](https://github.com/linkml/dm-bip)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:291
+msgid ""
+"LinkML-Map lets you describe, in a YAML specification, how data in one "
+"LinkML schema maps to another, and then run that mapping. dm-bip is an "
+"ingest pipeline built on it, first deployed to harmonize dbGaP studies "
+"for NHLBI BioData Catalyst. This talk covers what happened when a "
+"declarative mapping tool met large, messy, real-world cohorts, and the "
+"changes that pushed into LinkML-Map for every user. We’ll close with "
+"where both are headed: dm-bip as a general-purpose ingest pipeline, and "
+"spec writing that scales past hand-written YAML."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:293
+#: ../../get-involved/symposium-2026-schedule.md
+msgid ""
+"From Pydantic to LinkML without changing the schema: migrating the DANDI "
+"archive metadata models"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:295
+msgid "**Presenter:** Yaroslav Halchenko"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:297
+msgid ""
+"**Project:** [github.com/dandi/dandi-schema](https://github.com/dandi"
+"/dandi-schema/)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:299
+msgid ""
+"DANDI is the NIH BRAIN Initiative archive for neurophysiology data: over "
+"1,200 datasets (over 2.5 PB) in NWB, Zarr, BIDS, etc. Its metadata "
+"schema, dandi-schema, describes datasets and their assets, and has been "
+"maintained as Pydantic models with custom Python validators. JSON Schema "
+"and a JSON-LD context are generated from those models. These validate "
+"submissions in the Python/command-line client and the archive backend, "
+"and drive the web metadata editor and dataset landing pages. Constraints "
+"written as Python code never reach JSON Schema, and every component is "
+"pinned to one schema version, so we maintain upgrade and downgrade "
+"migrations."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-abstracts.md:301
+msgid ""
+"We present our ongoing move to LinkML as the source of truth. We reduce "
+"Pydantic-specific constructs, convert the models automatically with our "
+"pydantic2linkml tool plus hand-written overlays, regenerate Pydantic and "
+"JSON Schema from LinkML. The aim is a change of representation only, "
+"leaving the schema itself \"effectively\" untouched for the moment of "
+"transition. We will share the workflow and some gotchas we hit in our "
+"way."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md:1
+msgid "Symposium 2026 Schedule"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md:3
+msgid "Wednesday, December 2, 2026"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md:5
+msgid ""
+"In Sessions 1 and 2, each presentation is 12 minutes, followed by 3 "
+"minutes for questions (15 minutes in total)."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md:7
+msgid "Welcome & Keynote"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Time (UTC)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Presentation Title"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Presenter"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "15:00–15:15"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Welcome & how this works"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Semanticly"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "15:15–15:45"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Keynote: LinkML: Things new and old"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Lawrence Berkeley National Laboratory"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "15:45-15:55"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Break (10 minutes)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md:15
+msgid "Total Session 1 time: 15:55 to 17:25 (90 min)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "15:55–16:10"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Aditi Gopalan"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Sage Bionetworks"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "16:10–16:25"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid ""
+"[LinkML everything: How are we turning hundreds of ontologies to "
+"LinkML](https://doi.org/10.5281/zenodo.24820875)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Kacper Grzymkowski"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "NeverBlink"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "16:25–16:40"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Mahir Morshed"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Renaissance Computing Institute"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "16:40–16:55"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Philip Strömert"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "TIB & NFDI4Chem"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "16:55–17:10"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "German BioImaging e.V."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "17:10–17:25"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Diana McSpadden"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Thomas Jefferson National Accelerator Facility"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "17:25–17:35"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md:27
+msgid "Total Session 2 time: 17:35 to 18:50 (75 min)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "17:35–17:50"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Anne Thessen"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "University of North Carolina Chapel Hill"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "17:50–18:05"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Matthew Diller"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "National Library of Medicine"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "18:05–18:20"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid ""
+"[Generating the Human Reference Atlas "
+"KG](https://doi.org/10.5281/zenodo.24793891)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Bruce W. Herr II"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Indiana University"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "18:20–18:35"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Simon Kemper"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "National Archives of the Netherlands, TextPast"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "18:35–18:50"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md:36
+#: ../../get-involved/symposium-2026-schedule.md:87
+msgid "Wrap Up"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "18:50–19:00"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Wrap-up day 1 & reminders about day 2"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md:41
+msgid "Thursday, December 3, 2026"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md:43
+msgid ""
+"In Sessions 3 to 5, each presentation is 10 minutes. Each session ends "
+"with a shared Q&A (question and answer) for all of that session's "
+"presenters."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md:45
+msgid "Welcome"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "15:00–15:10"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Welcome + Day 1 highlights"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md:51
+msgid "Total Session 3 time: 15:10 to 16:20 (70 min)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "15:10–15:20"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Simon Fraser University"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "15:20–15:30"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "15:30–15:40"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid ""
+"[Standardizing Prefixes, CURIEs, and URIs in LinkML Schemas with the "
+"Bioregistry/Semantic Farm](https://doi.org/10.5281/zenodo.24753476)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Charles Tapley Hoyt"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "RWTH Aachen University"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "15:40–15:50"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Julie McMurry"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "15:50–16:00"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Alex Walker"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "TypeDB"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "16:00–16:10"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid ""
+"[LinkML and Apache Ossie (incubating): two approaches to semantic "
+"modeling](https://doi.org/10.5281/zenodo.24821217)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "16:10–16:20"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Session Q&A"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "16:20–16:30"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md:64
+msgid "Total Session 4 time: 16:30 to 17:40 (70 min)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "16:30–16:40"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "UC Davis"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "16:40–16:50"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Marcin Joachimiak"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "16:50–17:00"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Noel McLoughlin"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Open Engineering / TD Bank"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "17:00–17:10"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid ""
+"[ORINOCO and ORINOCO-Lite: one LinkML-modelled knowledge base behind a "
+"research group’s website, slides, "
+"etc](https://doi.org/10.5281/zenodo.24787903)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "John Lee"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Center for Open Neuroscience"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "17:10–17:20"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid ""
+"[ohi.dev: An ontology and LinkML schema package manager, for humans and "
+"agents](https://doi.org/10.5281/zenodo.24820569)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Alireza Furutanpey"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "17:20–17:30"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Dorota Jarecka"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Massachusetts Institute of Technology"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "17:30–17:40"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "17:40–17:50"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md:77
+msgid "Total Session 5 time: 17:50 to 18:50 (60 min)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "17:50–18:00"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "18:00–18:10"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "[LinkML is Relatable](https://doi.org/10.5281/zenodo.24789106)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "James Overton"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Knocean Inc."
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "18:10–18:20"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid ""
+"[ohi LinkML: a modern tool stack for "
+"LinkML](https://doi.org/10.5281/zenodo.24821037)"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "18:20–18:30"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "18:30–18:40"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Yaroslav Halchenko"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "18:40–18:50"
+msgstr ""
+
+#: ../../get-involved/symposium-2026-schedule.md
+msgid "Wrap-up & next steps"
+msgstr ""
+
+#: ../../get-involved/workshops-and-presentations.md:1
+msgid "Workshops and Presentations"
+msgstr ""
+
+#: ../../get-involved/workshops-and-presentations.md:3
+msgid ""
+"This page is regularly updated to share links to previous LinkML "
+"workshops and presentations. Happy viewing!"
+msgstr ""
+
+#: ../../get-involved/workshops-and-presentations.md:6
+msgid "Annotating Data with Ontologies: LinkML Can Help"
+msgstr ""
+
+#: ../../get-involved/workshops-and-presentations.md:7
+msgid ""
+"November 5, 2025 <br> 16th International Conference on Biological and "
+"Biomedical Ontology (ICBO 2025) <br> Hosted by Sierra Moxon, Corey Cox, "
+"and Kevin Schaper"
+msgstr ""
+
+#: ../../get-involved/workshops-and-presentations.md:11
+msgid ""
+"This workshop provides an introduction to LinkML aimed at people who "
+"generate or work with scientific data. It includes hands-on sessions to "
+"help participants learn how to:"
+msgstr ""
+
+#: ../../get-involved/workshops-and-presentations.md:13
+msgid "Set up a LinkML schema repository locally"
+msgstr ""
+
+#: ../../get-involved/workshops-and-presentations.md:14
+msgid "Understand how ontologies are used in LinkML"
+msgstr ""
+
+#: ../../get-involved/workshops-and-presentations.md:15
+msgid ""
+"Integrate ontologies into LinkML models, focusing on creating controlled "
+"vocabularies, mappings, and enumerations based on existing ontologies"
+msgstr ""
+
+#: ../../get-involved/workshops-and-presentations.md:16
+msgid "Validate data against LinkML schemas"
+msgstr ""
+
+#: ../../get-involved/workshops-and-presentations.md:18
+msgid ""
+"[Workshop slides](https://docs.google.com/presentation/d"
+"/1IcVaRopn2HmvyFREWMd4k-"
+"k9cFLGDh9uZ1FszFSK9us/edit?slide=id.g274025f72a8_0_248#slide=id.g274025f72a8_0_248)"
+" <br> [Workshop recording](https://www.youtube.com/watch?v=ijCXDGO-"
+"NTU&t=4s)"
+msgstr ""
+

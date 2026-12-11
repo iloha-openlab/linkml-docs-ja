@@ -1,0 +1,91 @@
+name: Build and publish LinkML docs (ja)
+
+on:
+  push:
+    branches: [main]
+  # 翻訳（omegat-linkml-ja）の更新を拾うため定期実行
+  schedule:
+    - cron: "17 18 * * *"   # 毎日 03:17 JST
+  # omegat-linkml-ja 側から repository_dispatch で起動することもできる
+  repository_dispatch:
+    types: [translation-updated]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+env:
+  OMEGAT_PROJECT: omegat-linkml-ja
+  LANGUAGE: ja
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout linkml-docs-ja (with upstream submodule)
+        uses: actions/checkout@v4
+        with:
+          submodules: true        # fetch-depth 1 がサブモジュールにも適用される
+
+      - name: Checkout OmegaT team project
+        uses: actions/checkout@v4
+        with:
+          repository: iloha-openlab/omegat-linkml-ja
+          path: ${{ env.OMEGAT_PROJECT }}
+
+      # ---------- OmegaT で訳文 PO を生成（gradle-omegat-plugin） ----------
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.5"
+
+      - name: Generate translated PO files
+        working-directory: ${{ env.OMEGAT_PROJECT }}
+        run: |
+          gradle --no-daemon translate
+          ls -R target
+
+      # ---------- Sphinx で HTML 生成 ----------
+      - name: Install uv
+        uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+
+      - name: Install dependencies
+        run: uv sync
+
+      - name: Build HTML
+        # OmegaT の target/locale/ja/LC_MESSAGES/*.po を直接 locale_dirs として使う
+        run: make html LOCALES="$GITHUB_WORKSPACE/$OMEGAT_PROJECT/target/locale"
+
+      - name: Check CLI options are present
+        run: make check LOCALES="$GITHUB_WORKSPACE/$OMEGAT_PROJECT/target/locale"
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _build/${{ env.LANGUAGE }}/html
+
+  deploy:
+    needs: build
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,3376 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2021-2026, LinkML Authors
+# This file is distributed under the same license as the linkml package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr "Project-Id-Version: linkml \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 13:03+0900\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: ja\n"
+"Language-Team: ja <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../developers/index.rst:10
+msgid "Contents:"
+msgstr ""
+
+#: ../../developers/index.rst:4
+msgid "Schema Developers Guide"
+msgstr ""
+
+#: ../../developers/index.rst:6
+msgid ""
+"This section is for Python developers who want to use the LinkML "
+"framework programmatically to build schemas, work with data, and "
+"integrate LinkML into their applications."
+msgstr ""
+
+#: ../../developers/index.rst:8
+msgid ""
+"If you are looking to contribute to the LinkML framework itself, see the "
+":ref:`maintainers` guide."
+msgstr ""
+
+#: ../../developers/inference.rst:4
+msgid "Inferring Missing Values"
+msgstr ""
+
+#: ../../developers/inference.rst:7
+msgid "Expressions"
+msgstr ""
+
+#: ../../developers/inference.rst:9
+msgid ""
+"LinkML supports the use of expressions to define how slot values can be "
+"derived from other slot values. The slot `equals_expression "
+"<https://w3id.org/linkml/equals_expression>`_ specifies how to calculate "
+"the value of a slot, as demonstrated here:"
+msgstr ""
+
+#: ../../developers/inference.rst:31
+msgid "The following code will populate missing values:"
+msgstr ""
+
+#: ../../developers/inference.rst:43
+msgid "You can also use the ``linkml-convert`` script with the ``--infer`` flag"
+msgstr ""
+
+#: ../../developers/inference.rst:46
+msgid "String serialization"
+msgstr ""
+
+#: ../../developers/inference.rst:48
+msgid ""
+"For simple string based expressions, `string_serialization "
+"<https://w3id.org/linkml/string_serialization>`_ can be used:"
+msgstr ""
+
+#: ../../developers/inference.rst:63
+msgid "The following code will populate the full address:"
+msgstr ""
+
+#: ../../developers/inference.rst:76
+msgid "Configuration"
+msgstr ""
+
+#: linkml_runtime.utils.inference_utils.Config:1 of
+msgid "Controls which inferences are performed"
+msgstr ""
+
+#: linkml_runtime.utils.inference_utils.Config:3 of
+msgid "slot.string_serialization"
+msgstr ""
+
+#: linkml_runtime.utils.inference_utils.Config:4 of
+msgid "slot.equals_expression"
+msgstr ""
+
+#: linkml_runtime.utils.inference_utils.Policy:1 of
+msgid "Policy for when inferred values differ from already set values"
+msgstr ""
+
+#: ../../developers/inference.rst:86
+msgid "Code"
+msgstr ""
+
+#: linkml_runtime.utils.inference_utils.infer_slot_value:1 of
+msgid "Infer the value of a slot for an object"
+msgstr ""
+
+#: ../../developers/inference.rst ../../developers/loaders-and-dumpers.rst
+#: ../../developers/schemabuilder.rst ../../developers/schemaview.rst
+#: ../../developers/sqlstore.rst
+msgid "Parameters"
+msgstr ""
+
+#: linkml_runtime.utils.inference_utils.infer_slot_value:3 of
+msgid "mutable object to be transformed"
+msgstr ""
+
+#: linkml_runtime.utils.inference_utils.infer_all_slot_values:1 of
+msgid "Walks object tree inferring all slot values."
+msgstr ""
+
+#: linkml_runtime.utils.inference_utils.infer_all_slot_values:3 of
+msgid "if a slot has a string_serialization metaslot, apply this"
+msgstr ""
+
+#: linkml_runtime.utils.inference_utils.infer_all_slot_values:4 of
+msgid ""
+"if a slot has a equals_expression metaslot, apply this. See "
+":func:`eval_expr()`"
+msgstr ""
+
+#: linkml_runtime.utils.inference_utils.infer_all_slot_values:9 of
+msgid "default is STRICT"
+msgstr ""
+
+#: ../../developers/inference.rst ../../developers/loaders-and-dumpers.rst
+#: ../../developers/schemabuilder.rst ../../developers/schemaview.rst
+#: ../../developers/sqlstore.rst
+msgid "Returns"
+msgstr ""
+
+#: ../../developers/loaders-and-dumpers.rst:4
+msgid "Data Conversion: Loaders and Dumpers"
+msgstr ""
+
+#: ../../developers/loaders-and-dumpers.rst:6
+msgid ""
+"The linkml-runtime loaders and dumpers framework provide a way to convert"
+" different forms of data that conform to a LinkML Schema."
+msgstr ""
+
+#: ../../developers/loaders-and-dumpers.rst:9
+msgid "*Dumpers* dump an in-memory python object to a serialization format"
+msgstr ""
+
+#: ../../developers/loaders-and-dumpers.rst:11
+msgid ""
+"*Loaders* load a file or string that is in a supported format, "
+"translating into in-memory python objects."
+msgstr ""
+
+#: ../../developers/loaders-and-dumpers.rst:14
+msgid ""
+"All loaders take a target_class parameter that is the python class we "
+"want to reconstitute. Some loaders and dumpers also take a SchemaView as "
+"an argument."
+msgstr ""
+
+#: ../../developers/loaders-and-dumpers.rst:18
+msgid "The formats supported are:"
+msgstr ""
+
+#: ../../developers/loaders-and-dumpers.rst:20
+msgid "JSON"
+msgstr ""
+
+#: ../../developers/loaders-and-dumpers.rst:21
+msgid "YAML"
+msgstr ""
+
+#: ../../developers/loaders-and-dumpers.rst:22
+msgid "RDF (e.g. Turtle)"
+msgstr ""
+
+#: ../../developers/loaders-and-dumpers.rst:23
+msgid "TSV/CSV"
+msgstr ""
+
+#: ../../developers/loaders-and-dumpers.rst:29
+msgid "JSON Conversion"
+msgstr ""
+
+#: ../../developers/loaders-and-dumpers.rst:31
+msgid "JSON serialization closely follows the in-memory python serialization"
+msgstr ""
+
+#: linkml_runtime.loaders.delimited_file_loader.DelimitedFileLoader.load:1
+#: linkml_runtime.loaders.loader_root.Loader.load:1 of
+msgid "Load source as an instance of target_class"
+msgstr ""
+
+#: linkml_runtime.loaders.delimited_file_loader.DelimitedFileLoader.load:3
+#: linkml_runtime.loaders.loader_root.Loader.load:3 of
+msgid "source file/text/url to load"
+msgstr ""
+
+#: linkml_runtime.loaders.delimited_file_loader.DelimitedFileLoader.load:4
+#: linkml_runtime.loaders.loader_root.Loader.load:4 of
+msgid "destination class"
+msgstr ""
+
+#: linkml_runtime.loaders.delimited_file_loader.DelimitedFileLoader.load:5
+#: linkml_runtime.loaders.loader_root.Loader.load:5 of
+msgid "scoping directory for source if it is a file or url"
+msgstr ""
+
+#: linkml_runtime.loaders.delimited_file_loader.DelimitedFileLoader.load:6
+#: linkml_runtime.loaders.loader_root.Loader.load:6 of
+msgid "metadata about the source"
+msgstr ""
+
+#: linkml_runtime.loaders.delimited_file_loader.DelimitedFileLoader.load:7
+#: linkml_runtime.loaders.loader_root.Loader.load:7 of
+msgid "extensions"
+msgstr ""
+
+#: linkml_runtime.loaders.delimited_file_loader.DelimitedFileLoader.load:8
+#: linkml_runtime.loaders.loader_root.Loader.load:8 of
+msgid "instance of target_class"
+msgstr ""
+
+#: linkml_runtime.loaders.json_loader.JSONLoader.load_any:1 of
+msgid "Load the JSON in source into the python target_class structure"
+msgstr ""
+
+#: linkml_runtime.loaders.json_loader.JSONLoader.load_any:3 of
+msgid ""
+"JSON data source. Can be a URL, a file name, a JSON string, a resolveable"
+" filepath or an existing graph"
+msgstr ""
+
+#: linkml_runtime.loaders.json_loader.JSONLoader.load_any:4 of
+msgid "LinkML class to load the JSON into"
+msgstr ""
+
+#: linkml_runtime.loaders.json_loader.JSONLoader.load_any:5 of
+msgid ""
+"Base directory that can be used if file name or URL.  This is copied into"
+" metadata if present"
+msgstr ""
+
+#: linkml_runtime.loaders.json_loader.JSONLoader.load_any:6
+#: linkml_runtime.loaders.rdflib_loader.RDFLibLoader.load:11 of
+msgid ""
+"source information. Used by some loaders to record where information came"
+" from"
+msgstr ""
+
+#: linkml_runtime.loaders.json_loader.JSONLoader.load_any:7 of
+msgid "data instances of target_class"
+msgstr ""
+
+#: linkml_runtime.loaders.delimited_file_loader.DelimitedFileLoader.loads:1
+#: linkml_runtime.loaders.loader_root.Loader.loads:1
+#: linkml_runtime.loaders.rdflib_loader.RDFLibLoader.loads:1 of
+msgid ""
+"Load source as a string :param source: source :param target_class: "
+"destination class :param metadata: metadata about the source :param _: "
+"extensions :return: instance of taarget_class"
+msgstr ""
+
+#: linkml_runtime.loaders.loader_root.Loader.loads_any:1 of
+msgid ""
+"Load source as a string as an instance of target_class, or list of "
+"instances of target_class @param source: source @param target_class: "
+"destination class @param metadata: metadata about the source @param _: "
+"extensions @return: instance of taarget_class"
+msgstr ""
+
+#: ../../developers/loaders-and-dumpers.rst:43
+msgid "YAML Conversion"
+msgstr ""
+
+#: ../../developers/loaders-and-dumpers.rst:45
+msgid "YAML serialization is essentially the same as JSON"
+msgstr ""
+
+#: linkml_runtime.dumpers.dumper_root.Dumper.dump:1 of
+msgid ""
+"Write element to to_file :param element: LinkML object to be dumped "
+":param to_file: file to dump to :@param _: method specific arguments"
+msgstr ""
+
+#: linkml_runtime.dumpers.yaml_dumper.YAMLDumper.dumps:1 of
+msgid "Return element formatted as a YAML string"
+msgstr ""
+
+#: linkml_runtime.loaders.yaml_loader.YAMLLoader:1 of
+msgid ""
+"A Loader that is capable of instantiating LinkML data objects from a YAML"
+" file"
+msgstr ""
+
+#: linkml_runtime.loaders.delimited_file_loader.DelimitedFileLoader.load_any:1
+#: linkml_runtime.loaders.rdflib_loader.RDFLibLoader.load_any:1
+#: linkml_runtime.loaders.yaml_loader.YAMLLoader.load_any:1 of
+msgid ""
+"Load source as an instance of target_class, or list of instances of "
+"target_class"
+msgstr ""
+
+#: linkml_runtime.loaders.delimited_file_loader.DelimitedFileLoader.load_any:3
+#: linkml_runtime.loaders.rdflib_loader.RDFLibLoader.load_any:3
+#: linkml_runtime.loaders.yaml_loader.YAMLLoader.load_any:3 of
+msgid ""
+"@param source: source file/text/url to load @param target_class: "
+"destination class @param base_dir: scoping directory for source if it is "
+"a file or url @param metadata: metadata about the source @param _: "
+"extensions @return: instance of target_class"
+msgstr ""
+
+#: linkml_runtime.loaders.yaml_loader.YAMLLoader.loads_any:1 of
+msgid ""
+"Load source as a string @param source: source @param target_class: "
+"destination class @param metadata: metadata about the source @param _: "
+"extensions @return: instance of taarget_class"
+msgstr ""
+
+#: ../../developers/loaders-and-dumpers.rst:59
+msgid "RDF Conversion"
+msgstr ""
+
+#: linkml_runtime.dumpers.rdflib_dumper.RDFLibDumper:1 of
+msgid "Dumps from elements (instances of a LinkML model) to an rdflib Graph"
+msgstr ""
+
+#: linkml_runtime.dumpers.rdflib_dumper.RDFLibDumper:3 of
+msgid "Note: this should be used in place of rdf_loader for now"
+msgstr ""
+
+#: linkml_runtime.dumpers.rdflib_dumper.RDFLibDumper:5 of
+msgid "This requires a SchemaView object"
+msgstr ""
+
+#: linkml_runtime.dumpers.rdflib_dumper.RDFLibDumper.dump:1 of
+msgid "Write element as rdf to to_file"
+msgstr ""
+
+#: linkml_runtime.dumpers.rdflib_dumper.RDFLibDumper.dump:3 of
+msgid "element to represent in RDF"
+msgstr ""
+
+#: linkml_runtime.dumpers.rdflib_dumper.RDFLibDumper.dumps:1 of
+msgid "Convert element into an RDF graph guided by the schema"
+msgstr ""
+
+#: linkml_runtime.dumpers.rdflib_dumper.RDFLibDumper.dumps:7 of
+msgid "serialization of rdflib Graph containing element"
+msgstr ""
+
+#: ../../developers/loaders-and-dumpers.rst ../../developers/schemabuilder.rst
+#: ../../developers/schemaview.rst
+msgid "Raises"
+msgstr ""
+
+#: linkml_runtime.dumpers.rdflib_dumper.RDFLibDumper.dumps:8 of
+msgid ""
+"if an IRI or identifier holds a character that an IRI cannot, or a blank "
+"node label is outside the Turtle grammar"
+msgstr ""
+
+#: linkml_runtime.loaders.rdflib_loader.RDFLibLoader:1 of
+msgid "Loads objects from rdflib Graphs into the python target_class structure"
+msgstr ""
+
+#: linkml_runtime.loaders.rdflib_loader.RDFLibLoader:3 of
+msgid "Note: this is a more complete replacement for rdf_loader"
+msgstr ""
+
+#: linkml_runtime.loaders.rdflib_loader.RDFLibLoader.load:1 of
+msgid "Load the RDF in source into the python target_class structure"
+msgstr ""
+
+#: linkml_runtime.loaders.rdflib_loader.RDFLibLoader.load:3 of
+msgid ""
+"The assumption of all loaders is that the source contains exactly one "
+"instance of the target class. To load from graphs with multiple "
+"instances, use from_rdf_graph"
+msgstr ""
+
+#: linkml_runtime.loaders.rdflib_loader.RDFLibLoader.load:6 of
+msgid "RDF data source. Can be a file name, an open handle or an existing graph"
+msgstr ""
+
+#: linkml_runtime.loaders.rdflib_loader.RDFLibLoader.load:7 of
+msgid "LinkML class to load the RDF into"
+msgstr ""
+
+#: linkml_runtime.loaders.rdflib_loader.RDFLibLoader.load:8 of
+msgid "view over schema to guide instantiation"
+msgstr ""
+
+#: linkml_runtime.loaders.rdflib_loader.RDFLibLoader.load:9 of
+msgid "map of prefixes used in data"
+msgstr ""
+
+#: linkml_runtime.loaders.rdflib_loader.RDFLibLoader.load:10 of
+msgid "format of source if it isn't an existing Graph"
+msgstr ""
+
+#: linkml_runtime.loaders.rdflib_loader.RDFLibLoader.load:12 of
+msgid "additional arguments passed to from_rdf_graph"
+msgstr ""
+
+#: linkml_runtime.loaders.rdflib_loader.RDFLibLoader.load:13 of
+msgid "Instance of target_class"
+msgstr ""
+
+#: ../../developers/loaders-and-dumpers.rst:76
+msgid "CSV Conversion"
+msgstr ""
+
+#: linkml_runtime.dumpers.delimited_file_dumper.DelimitedFileDumper.dumps:1 of
+msgid "Return element formatted as CSV lines"
+msgstr ""
+
+#: linkml_runtime.dumpers.delimited_file_dumper.DelimitedFileDumper.dumps:3 of
+msgid "The element to dump"
+msgstr ""
+
+#: linkml_runtime.dumpers.delimited_file_dumper.DelimitedFileDumper.dumps:4 of
+msgid "The slot that indexes the top-level objects"
+msgstr ""
+
+#: linkml_runtime.dumpers.delimited_file_dumper.DelimitedFileDumper.dumps:5 of
+msgid "The schema definition"
+msgstr ""
+
+#: linkml_runtime.dumpers.delimited_file_dumper.DelimitedFileDumper.dumps:6 of
+msgid "The schema view"
+msgstr ""
+
+#: linkml_runtime.dumpers.delimited_file_dumper.DelimitedFileDumper.dumps:7 of
+msgid "Override wrapper style for lists (square, curly, paren, none)"
+msgstr ""
+
+#: linkml_runtime.dumpers.delimited_file_dumper.DelimitedFileDumper.dumps:8 of
+msgid "Override delimiter character between list items"
+msgstr ""
+
+#: linkml_runtime.dumpers.delimited_file_dumper.DelimitedFileDumper.dumps:9 of
+msgid "Override whether to strip whitespace around delimiters"
+msgstr ""
+
+#: linkml_runtime.dumpers.delimited_file_dumper.DelimitedFileDumper.dumps:10 of
+msgid "Override whether to raise on delimiter-in-data conflicts"
+msgstr ""
+
+#: linkml_runtime.dumpers.delimited_file_dumper.DelimitedFileDumper.dumps:11 of
+msgid "Output format for booleans (true, yes, 1, on, etc.)"
+msgstr ""
+
+#: linkml_runtime.dumpers.delimited_file_dumper.DelimitedFileDumper.dumps:12 of
+msgid "Additional arguments passed to flatten_to_csv"
+msgstr ""
+
+#: linkml_runtime.dumpers.delimited_file_dumper.DelimitedFileDumper.dumps:14 of
+msgid "CSV/TSV formatted string"
+msgstr ""
+
+#: ../../developers/manage-releases.md:1
+msgid "How to Manage Releases of your LinkML Schema"
+msgstr ""
+
+#: ../../developers/manage-releases.md:3
+msgid ""
+"Making a schema release in LinkML can be streamlined and efficient if "
+"done correctly. This guide will walk you through the process, focusing on"
+" semantic versioning, using GitHub for release notes, and ensuring your "
+"releases are consistent and well-documented."
+msgstr ""
+
+#: ../../developers/manage-releases.md:5
+msgid ""
+"Note: This guide assumes you use the [LinkML Project Copier](/howtos"
+"/linkml-project-copier) template to seed your repository. If you did not,"
+" then you should still be able to adapt this guide to your workflow."
+msgstr ""
+
+#: ../../developers/manage-releases.md:8
+msgid "Follow Semantic Versioning (SemVer)"
+msgstr ""
+
+#: ../../developers/manage-releases.md:10
+msgid ""
+"**Version Format:** Always use the `vX.X.X` format for your versions. "
+"This follows the [Semantic Versioning "
+"Specification](https://semver.org/), which is essential for maintaining "
+"clarity and consistency."
+msgstr ""
+
+#: ../../developers/manage-releases.md:12
+msgid "**Version Types:**"
+msgstr ""
+
+#: ../../developers/manage-releases.md:13
+msgid "**Major (`X.0.0`):** Introduce breaking changes."
+msgstr ""
+
+#: ../../developers/manage-releases.md:14
+msgid "**Minor (`0.X.0`):** Add functionality in a backward-compatible manner."
+msgstr ""
+
+#: ../../developers/manage-releases.md:15
+msgid "**Patch (`0.0.X`):** Make backward-compatible bug fixes."
+msgstr ""
+
+#: ../../developers/manage-releases.md:17
+msgid ""
+"You may wish to document local conventions for how you apply semver to "
+"your schema. See the [HCA guidelines](https://github.com/HumanCellAtlas"
+"/metadata-schema/blob/master/docs/evolution.md#schema-versioning) for an "
+"example."
+msgstr ""
+
+#: ../../developers/manage-releases.md:20
+msgid "Using GitHub for Release Notes"
+msgstr ""
+
+#: ../../developers/manage-releases.md:22
+msgid ""
+"**Automated Release Setup:** A GitHub action should be pre-configured to "
+"automatically create releases"
+msgstr ""
+
+#: ../../developers/manage-releases.md:23
+msgid ""
+"If you configured your repo as a Python repo, schema releases will be "
+"auto-distributed to PyPI"
+msgstr ""
+
+#: ../../developers/manage-releases.md:24
+msgid ""
+"Currently the standard release mechanism does not handle package "
+"repositories for other languages, you will need to manage this part "
+"yourself"
+msgstr ""
+
+#: ../../developers/manage-releases.md:26
+msgid "**Creating a GitHub Release:**"
+msgstr ""
+
+#: ../../developers/manage-releases.md:27
+msgid ""
+"When ready for a new release, create a GitHub release using the GitHub "
+"web interface"
+msgstr ""
+
+#: ../../developers/manage-releases.md:28
+msgid "Ensure the version follows the `vX.X.X` format."
+msgstr ""
+
+#: ../../developers/manage-releases.md:29
+msgid ""
+"__NOTE__ if you used the project template, the version in "
+"`pyproject.toml` is managed dynamically via `uv-dynamic-versioning` and "
+"derived from Git tags. There is no need to manually set the version."
+msgstr ""
+
+#: ../../developers/manage-releases.md:31
+msgid "**Autogenerating Release Notes:**"
+msgstr ""
+
+#: ../../developers/manage-releases.md:32
+msgid ""
+"Click the “Generate Release Notes” button to auto-fill from Pull Requests"
+" (PRs)."
+msgstr ""
+
+#: ../../developers/manage-releases.md:33
+msgid ""
+"**Important:** You can tweak these notes, but ensure PR titles are clear "
+"and concise, as they form the basis of these notes."
+msgstr ""
+
+#: ../../developers/manage-releases.md:34
+msgid ""
+"Note that this procedure will auto-credit PR contributors, and mark "
+"first-time contributors, which is a good feature for ensuring attribution"
+" of contributions"
+msgstr ""
+
+#: ../../developers/manage-releases.md:36
+msgid ""
+"**No Separate CHANGELOG:** Instead of maintaining a separate CHANGELOG "
+"file, all changes should be documented directly in the release notes."
+msgstr ""
+
+#: ../../developers/manage-releases.md:38
+msgid "**Post-Release Actions:**"
+msgstr ""
+
+#: ../../developers/manage-releases.md:39
+msgid ""
+"After the release is created, the GitHub action triggers to publish the "
+"release to PyPI using the version specified (if configured as a PyPI "
+"repo)"
+msgstr ""
+
+#: ../../developers/manage-releases.md:41
+msgid "**Handling Release Failures:**"
+msgstr ""
+
+#: ../../developers/manage-releases.md:42
+msgid "If the PyPI release fails, make necessary fixes."
+msgstr ""
+
+#: ../../developers/manage-releases.md:43
+msgid "Delete the problematic GitHub release."
+msgstr ""
+
+#: ../../developers/manage-releases.md:44
+msgid "Recreate a new release with the same version."
+msgstr ""
+
+#: ../../developers/manage-releases.md:47
+msgid "Making pre-releases"
+msgstr ""
+
+#: ../../developers/manage-releases.md:49
+msgid ""
+"Sometimes you may want to make a pre-release. These should follow "
+"standard conventions:"
+msgstr ""
+
+#: ../../developers/manage-releases.md:51
+msgid ""
+"Using `vX.Y.ZrcN` as the version, where this is the `N`th pre-release "
+"candidate for `X.Y.Z` (which is not yet released)"
+msgstr ""
+
+#: ../../developers/manage-releases.md:52
+msgid ""
+"Select \"this is a pre-release\" (this will automatically tag the PyPI "
+"release as a pre-release)"
+msgstr ""
+
+#: ../../developers/manage-releases.md:54
+#: ../../developers/manage-releases.md:99
+msgid "Best Practices"
+msgstr ""
+
+#: ../../developers/manage-releases.md:56
+msgid ""
+"**PR Titles:** Ensure these are descriptive yet concise. This is crucial "
+"as they are directly used in autogenerating release notes."
+msgstr ""
+
+#: ../../developers/manage-releases.md:57
+msgid ""
+"**Regular Releases:** Frequent releases help in maintaining a consistent "
+"and up-to-date package."
+msgstr ""
+
+#: ../../developers/manage-releases.md:58
+msgid ""
+"**Pre-Release Testing:** Always test the package thoroughly before "
+"creating a release to minimize failures."
+msgstr ""
+
+#: ../../developers/manage-releases.md:60
+msgid "Database Migrations and Their Role in Releases"
+msgstr ""
+
+#: ../../developers/manage-releases.md:62
+msgid ""
+"Database migrations are a critical aspect of managing and releasing "
+"updates in any software that relies on a database. They ensure that "
+"changes to the database schema and data are applied in a consistent, "
+"reliable, and reversible manner. When accompanying releases, database "
+"migrations play a key role in maintaining the integrity and performance "
+"of the application. Here's how to effectively incorporate database "
+"migrations into your release process:"
+msgstr ""
+
+#: ../../developers/manage-releases.md:64
+msgid "Understanding Database Migrations"
+msgstr ""
+
+#: ../../developers/manage-releases.md:66
+msgid ""
+"**Definition:** A database migration refers to the process of moving from"
+" one version of a database schema to another, typically when the "
+"application code requires changes to the database structure or data."
+msgstr ""
+
+#: ../../developers/manage-releases.md:68
+msgid "**Purpose:** Migrations are essential for:"
+msgstr ""
+
+#: ../../developers/manage-releases.md:69
+msgid "Applying schema changes (like adding or altering tables or columns)."
+msgstr ""
+
+#: ../../developers/manage-releases.md:70
+msgid "Modifying existing data (like transforming values or adding new rows)."
+msgstr ""
+
+#: ../../developers/manage-releases.md:71
+msgid ""
+"Ensuring that these changes can be applied across different environments "
+"(development, testing, production) in a controlled manner."
+msgstr ""
+
+#: ../../developers/manage-releases.md:73
+msgid "Integrating Migrations in Releases"
+msgstr ""
+
+#: ../../developers/manage-releases.md:75
+msgid "**Synchronizing with Code Changes:**"
+msgstr ""
+
+#: ../../developers/manage-releases.md:76
+msgid ""
+"Migrations should be part of the same release as the corresponding "
+"application code changes."
+msgstr ""
+
+#: ../../developers/manage-releases.md:77
+msgid ""
+"This ensures that the database schema is always compatible with the "
+"application version."
+msgstr ""
+
+#: ../../developers/manage-releases.md:79
+msgid "**Version Control for Migrations:**"
+msgstr ""
+
+#: ../../developers/manage-releases.md:80
+msgid ""
+"Store migration scripts in your version control system alongside your "
+"application code."
+msgstr ""
+
+#: ../../developers/manage-releases.md:81
+msgid ""
+"This practice helps in tracking changes and facilitates rollback if "
+"needed."
+msgstr ""
+
+#: ../../developers/manage-releases.md:83
+msgid "**Automated Migration Scripts:**"
+msgstr ""
+
+#: ../../developers/manage-releases.md:84
+msgid ""
+"Use automated scripts or migration tools that can apply migrations in a "
+"consistent order."
+msgstr ""
+
+#: ../../developers/manage-releases.md:85
+msgid ""
+"This automation reduces human error and ensures a smooth transition "
+"between database versions."
+msgstr ""
+
+#: ../../developers/manage-releases.md:87
+msgid "**Testing Migrations:**"
+msgstr ""
+
+#: ../../developers/manage-releases.md:88
+msgid ""
+"Always test migrations in a staging environment before applying them to "
+"production."
+msgstr ""
+
+#: ../../developers/manage-releases.md:89
+msgid ""
+"This testing should include both the application of the migration and the"
+" rollback process."
+msgstr ""
+
+#: ../../developers/manage-releases.md:91
+msgid "**Release Documentation:**"
+msgstr ""
+
+#: ../../developers/manage-releases.md:92
+msgid ""
+"Include detailed notes about the database migrations in your release "
+"documentation."
+msgstr ""
+
+#: ../../developers/manage-releases.md:93
+msgid ""
+"This should cover what the migration does, any potential impacts, and "
+"rollback procedures."
+msgstr ""
+
+#: ../../developers/manage-releases.md:95
+msgid "**Monitoring Post-Release:**"
+msgstr ""
+
+#: ../../developers/manage-releases.md:96
+msgid ""
+"After applying migrations in a production environment, monitor the "
+"application and database performance closely."
+msgstr ""
+
+#: ../../developers/manage-releases.md:97
+msgid "Be prepared to quickly address any issues that arise from the migration."
+msgstr ""
+
+#: ../../developers/manage-releases.md:101
+msgid ""
+"**Reversible Migrations:** Design migrations so they can be reversed "
+"without data loss. This is crucial for quick rollbacks in case of issues."
+msgstr ""
+
+#: ../../developers/manage-releases.md:102
+msgid ""
+"**Incremental Changes:** Prefer small, incremental changes over large, "
+"complex migrations. This approach reduces risk and makes troubleshooting "
+"easier."
+msgstr ""
+
+#: ../../developers/manage-releases.md:103
+msgid ""
+"**Communication:** Coordinate with the development team, database "
+"administrators, and operations team to ensure everyone is aware of the "
+"changes and their potential impact."
+msgstr ""
+
+#: ../../developers/manage-releases.md:104
+msgid ""
+"**Backup:** Always backup the database before applying migrations, "
+"especially in a production environment."
+msgstr ""
+
+#: ../../developers/manage-releases.md:106
+#: ../../developers/manage-releases.md:110
+msgid "Conclusion"
+msgstr ""
+
+#: ../../developers/manage-releases.md:108
+msgid ""
+"Database migrations are a vital component of a well-managed release "
+"process. By carefully planning, testing, and documenting these "
+"migrations, you can ensure smooth and successful releases that maintain "
+"the integrity and performance of your database-dependent applications."
+msgstr ""
+
+#: ../../developers/manage-releases.md:112
+msgid ""
+"Following these guidelines ensures that your LinkML schema releases are "
+"efficient, consistent, and well-documented. Always remember the "
+"importance of semantic versioning and clear communication through your PR"
+" and issue titles."
+msgstr ""
+
+#: ../../developers/manipulating-schemas.rst:2
+msgid "Manipulating Schemas"
+msgstr ""
+
+#: ../../developers/manipulating-schemas.rst:4
+msgid ""
+"There are a number of ways of programmatically manipulating and working "
+"with LinkML schemas"
+msgstr ""
+
+#: ../../developers/manipulating-schemas.rst:6
+msgid "Working directly with YAML objects"
+msgstr ""
+
+#: ../../developers/manipulating-schemas.rst:7
+msgid "Using the metamodel classes such as SchemaDefinition"
+msgstr ""
+
+#: ../../developers/manipulating-schemas.rst:8
+#: ../../developers/schemaview.rst:2
+msgid "SchemaView"
+msgstr ""
+
+#: ../../developers/manipulating-schemas.rst:9
+msgid "Creating schemas using the schema builder"
+msgstr ""
+
+#: ../../developers/notebooks.md:1
+msgid "Jupyter Notebooks"
+msgstr ""
+
+#: ../../developers/notebooks.md:3
+msgid ""
+"Currently there are a small number of example notebooks that demonstrate "
+"programmatic usage"
+msgstr ""
+
+#: ../../developers/notebooks.md:5
+msgid "LinkML Notebooks"
+msgstr ""
+
+#: ../../developers/notebooks.md:7
+msgid "These notebooks illustrate different aspects of the linkml ecosystem:"
+msgstr ""
+
+#: ../../developers/notebooks.md:9
+msgid "[github.com/linkml/linkml/tree/main/notebooks](https://github.com/linkml/linkml/tree/main/notebooks)"
+msgstr ""
+
+#: ../../developers/notebooks.md:11
+msgid "linkml-runtime Notebooks"
+msgstr ""
+
+#: ../../developers/notebooks.md:13
+msgid ""
+"Currently the only notebooks here demonstrate [schema views"
+"](manipulating-schemas). More will be added later."
+msgstr ""
+
+#: ../../developers/notebooks.md:15
+msgid "[github.com/linkml/linkml/tree/main/packages/linkml_runtime/notebooks](https://github.com/linkml/linkml/tree/main/packages/linkml_runtime/notebooks)"
+msgstr ""
+
+#: ../../developers/schemabuilder.rst:2
+msgid "SchemaBuilder"
+msgstr ""
+
+#: ../../developers/schemabuilder.rst:4
+msgid ""
+"The SchemaBuilder class in the linkml_runtime package provides a way of "
+"programmatically constructing schemas following a `Builder pattern "
+"<https://en.wikipedia.org/wiki/Builder_pattern>`_."
+msgstr ""
+
+#: ../../developers/schemabuilder.rst:7
+msgid ""
+"``SchemaBuilder`` from ``linkml.utils.schema_builder`` is deprecated. Use"
+" ``from linkml_runtime.utils.schema_builder import SchemaBuilder`` "
+"instead."
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder:1 of
+msgid "Builder class for SchemaDefinitions."
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder:3 of
+msgid "Example"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder:13 of
+msgid ""
+"Most builder methods accepts either a string, an instance of a metamodel "
+"element, or a dictionary.  If a string is provided, then a new element is"
+" created with this as the name."
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder:17 of
+msgid ""
+"This follows the standard Builder pattern, so the results of a build "
+"operation are a builder, allowing chaining. For example:"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_class:1 of
+msgid "Adds a class to the schema."
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_class:3 of
+msgid "name, dict object, or ClassDefinition object to add"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_class:4 of
+msgid ""
+"list of slot names or slot objects, or a dict mapping slot names to dicts"
+" of slot properties. Must be a list of `SlotDefinition` objects if "
+"`use_attributes=True`"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_class:7 of
+msgid ""
+"dict mapping slot names to `SlotDefinition` objects or dicts of slot "
+"properties, or a list of `SlotDefinition` objects. Ignored if "
+"`use_attributes=True`"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_class:10 of
+msgid "if True, replace existing class if present"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_class:11 of
+msgid ""
+"Whether to specify the given slots as an inline definition of slots, "
+"attributes, in the class definition"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_class:13 of
+msgid "additional ClassDefinition properties"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_class:14
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_defaults:7
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_enum:10
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_imports:4
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_prefix:5
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_slot:7
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_type:8
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.set_slot:5 of
+msgid "builder"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_class:15 of
+msgid "if class already exists and replace_if_present=False"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_defaults:1 of
+msgid "Sets defaults, including:"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_defaults:3 of
+msgid "default_range"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_defaults:4 of
+msgid "default imports to include linkml:types"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_defaults:5 of
+msgid "default prefixes"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_enum:1 of
+msgid "Adds an enum to the schema"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_enum:3 of
+msgid "The base specification of the enum to be added"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_enum:4 of
+msgid "Additional, or overriding, permissible values of the enum to be added"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_enum:6 of
+msgid "Whether to replace the enum if it already exists in the schema by name"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_enum:8 of
+msgid ""
+"Additional `EnumDefinition` properties to be set as part of the enum to "
+"be added"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_enum:11 of
+msgid "if enum already exists and replace_if_present=False"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_imports:1 of
+msgid "Adds imports to the schema"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_imports:3 of
+msgid "list of imports"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_prefix:1 of
+msgid "Adds a prefix for use with CURIEs"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_prefix:6 of
+msgid "if prefix already exists and replace_if_present=False"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_slot:1 of
+msgid "Adds the slot to the schema."
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_slot:3 of
+msgid "name, dict object, or SlotDefinition object to add"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_slot:4 of
+msgid "if specified, this will become a valid slot for this class"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_slot:5 of
+msgid "if True, replace existing slot if present"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_slot:6 of
+msgid "additional properties"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_slot:8 of
+msgid "if slot already exists and replace_if_present=False"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_type:1 of
+msgid "Adds the type to the schema"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_type:4 of
+msgid "if specified, the parent type"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_type:5 of
+msgid "if specified, the URI or curie of the type"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.add_type:9 of
+msgid "if type already exists and replace_if_present=False"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.as_dict:1 of
+msgid "Returns the schema as a dictionary."
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.as_dict:3 of
+msgid "Compaction is performed to eliminate redundant keys"
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.as_dict:5 of
+msgid "dictionary representation"
+msgstr ""
+
+#: ../../docstring linkml_runtime.utils.schema_builder.SchemaBuilder.id:1 of
+msgid "Initialized id for the schema."
+msgstr ""
+
+#: ../../docstring linkml_runtime.utils.schema_builder.SchemaBuilder.name:1 of
+msgid "Initialized name for the schema."
+msgstr ""
+
+#: ../../docstring linkml_runtime.utils.schema_builder.SchemaBuilder.schema:1
+#: of
+msgid "generated SchemaDefinition object."
+msgstr ""
+
+#: linkml_runtime.utils.schema_builder.SchemaBuilder.set_slot:1 of
+msgid "Set details of the slot"
+msgstr ""
+
+#: ../../developers/schemaview.rst:4
+msgid ""
+"The SchemaView class in the linkml-runtime provides a method for "
+"dynamically introspecting and manipulating schemas."
+msgstr ""
+
+#: ../../developers/schemaview.rst:7
+msgid ""
+"See `SchemaView notebooks "
+"<https://github.com/linkml/linkml/tree/main/packages/linkml_runtime/notebooks>`_"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView:1 of
+msgid ""
+"A SchemaView provides a virtual schema layered on top of a schema plus "
+"its import closure."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView:3 of
+msgid ""
+"Most operations are parameterized by `imports`. If this is set to True "
+"(default), then the full import closure is considered when answering"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView:6 of
+msgid "This class utilizes caching for efficient lookup operations."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView:8 of
+msgid ""
+"TODO: decide how to use this in conjunction with the existing "
+"schemaloader, which injects into the schema rather than providing dynamic"
+" methods."
+msgstr ""
+
+#: ../../developers/using-sql-dbs.rst:7
+#: linkml_runtime.utils.schemaview.SchemaView:11 of
+msgid "See:"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView:12 of
+msgid "https://github.com/linkml/linkml/issues/59"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView:13 of
+msgid "https://github.com/linkml/linkml/discussions/144"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView:14 of
+msgid "https://github.com/linkml/linkml/issues/48"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView:15 of
+msgid "https://github.com/linkml/linkml/issues/270"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.add_class:1 of
+msgid "Add a class to the schema."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.add_class:3 of
+msgid "class to be added"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.add_enum:1 of
+msgid "Add an enum to the schema."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.add_enum:3 of
+msgid "enum to be added"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.add_slot:1 of
+msgid "Add a slot to the schema."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.add_slot:3 of
+msgid "slot to be added"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.add_subset:1 of
+msgid "Add a subset to the schema."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.add_subset:3 of
+msgid "subset to be added"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.add_type:1 of
+msgid "Add a type to the schema."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.add_type:3 of
+msgid "type to be added"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.all_aliases:1 of
+msgid "Get all aliases."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.all_aliases:3 of
+msgid "list of aliases"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.all_class:1 of
+msgid "Return all classes."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.all_class:3
+#: linkml_runtime.utils.schemaview.SchemaView.all_classes:4
+#: linkml_runtime.utils.schemaview.SchemaView.all_element:3
+#: linkml_runtime.utils.schemaview.SchemaView.all_elements:3
+#: linkml_runtime.utils.schemaview.SchemaView.all_enum:3
+#: linkml_runtime.utils.schemaview.SchemaView.all_enums:3
+#: linkml_runtime.utils.schemaview.SchemaView.all_schema:3
+#: linkml_runtime.utils.schemaview.SchemaView.all_slot:3
+#: linkml_runtime.utils.schemaview.SchemaView.all_slots:4
+#: linkml_runtime.utils.schemaview.SchemaView.all_subset:3
+#: linkml_runtime.utils.schemaview.SchemaView.all_subsets:3
+#: linkml_runtime.utils.schemaview.SchemaView.all_type:3
+#: linkml_runtime.utils.schemaview.SchemaView.all_types:3
+#: linkml_runtime.utils.schemaview.SchemaView.class_slots:4
+#: linkml_runtime.utils.schemaview.SchemaView.get_element:4
+#: linkml_runtime.utils.schemaview.SchemaView.get_mappings:4
+#: linkml_runtime.utils.schemaview.SchemaView.get_uri:22
+#: linkml_runtime.utils.schemaview.SchemaView.induced_slot:11 of
+msgid "include imports closure"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.all_class:4
+#: linkml_runtime.utils.schemaview.SchemaView.all_classes:5 of
+msgid "all classes in schema view"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.all_classes:1 of
+msgid "Retrieve all classes from a schema."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.all_classes:3 of
+msgid ""
+"an enumerated parameter that returns all the classes in the order "
+"specified."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.all_element:1
+#: linkml_runtime.utils.schemaview.SchemaView.all_elements:1 of
+msgid "Retrieve all elements from the schema."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.all_element:4
+#: linkml_runtime.utils.schemaview.SchemaView.all_elements:4 of
+msgid "all elements in schema view"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.all_enum:1
+#: linkml_runtime.utils.schemaview.SchemaView.all_enums:1 of
+msgid "Retrieve all enums from the schema."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.all_enum:4
+#: linkml_runtime.utils.schemaview.SchemaView.all_enums:4 of
+msgid "all enums in schema view"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.all_schema:1 of
+msgid "Return all schemas."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.all_schema:4 of
+msgid "all schemas"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.all_slot:1
+#: linkml_runtime.utils.schemaview.SchemaView.all_slots:1 of
+msgid "Retrieve all slots from the schema."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.all_slot:4
+#: linkml_runtime.utils.schemaview.SchemaView.all_slots:6 of
+msgid "all slots in schema view"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.all_slots:3 of
+msgid "an enumerated parameter that returns all the slots in the order specified."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.all_slots:5 of
+msgid "include attributes as slots or not, default is to include."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.all_subset:1
+#: linkml_runtime.utils.schemaview.SchemaView.all_subsets:1 of
+msgid "Retrieve all subsets from the schema."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.all_subset:4
+#: linkml_runtime.utils.schemaview.SchemaView.all_subsets:4 of
+msgid "all subsets in schema view"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.all_type:1
+#: linkml_runtime.utils.schemaview.SchemaView.all_types:1 of
+msgid "Retrieve all types from the schema."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.all_type:4
+#: linkml_runtime.utils.schemaview.SchemaView.all_types:4 of
+msgid "all types in schema view"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.annotation_dict:1 of
+msgid ""
+"Return a dictionary where keys are annotation tags and values are "
+"annotation values for any given element."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.annotation_dict:3 of
+msgid "Note this will not include higher-order annotations"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.annotation_dict:5 of
+msgid "See also: https://github.com/linkml/linkml/issues/296"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.annotation_dict:7 of
+msgid "The name of the schema element for which to retrieve annotations."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.annotation_dict:8 of
+msgid "Whether to include the imports closure when looking up for the element."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.annotation_dict:9 of
+msgid ""
+"If set, `element_name` is assumed to be a slot name, and this method will"
+" return the annotations carried by the induced slot in the context of the"
+" indicated class."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.annotation_dict:12 of
+msgid "annotation dictionary"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.class_ancestors:1 of
+msgid "Return the closure of class_parents method."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.class_ancestors:3
+#: linkml_runtime.utils.schemaview.SchemaView.class_descendants:3 of
+msgid "query class"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.class_ancestors:4
+#: linkml_runtime.utils.schemaview.SchemaView.class_children:4
+#: linkml_runtime.utils.schemaview.SchemaView.class_descendants:4
+#: linkml_runtime.utils.schemaview.SchemaView.class_parents:4
+#: linkml_runtime.utils.schemaview.SchemaView.enum_ancestors:4
+#: linkml_runtime.utils.schemaview.SchemaView.get_class:4
+#: linkml_runtime.utils.schemaview.SchemaView.get_enum:4
+#: linkml_runtime.utils.schemaview.SchemaView.get_slot:4
+#: linkml_runtime.utils.schemaview.SchemaView.get_subset:4
+#: linkml_runtime.utils.schemaview.SchemaView.get_type:4
+#: linkml_runtime.utils.schemaview.SchemaView.slot_ancestors:4
+#: linkml_runtime.utils.schemaview.SchemaView.slot_children:4
+#: linkml_runtime.utils.schemaview.SchemaView.slot_descendants:4
+#: linkml_runtime.utils.schemaview.SchemaView.slot_parents:4
+#: linkml_runtime.utils.schemaview.SchemaView.type_ancestors:4
+#: linkml_runtime.utils.schemaview.SchemaView.type_parents:4 of
+msgid "include import closure"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.class_ancestors:5
+#: linkml_runtime.utils.schemaview.SchemaView.class_children:5
+#: linkml_runtime.utils.schemaview.SchemaView.class_descendants:5
+#: linkml_runtime.utils.schemaview.SchemaView.class_parents:5
+#: linkml_runtime.utils.schemaview.SchemaView.enum_ancestors:5
+#: linkml_runtime.utils.schemaview.SchemaView.slot_ancestors:5
+#: linkml_runtime.utils.schemaview.SchemaView.slot_children:5
+#: linkml_runtime.utils.schemaview.SchemaView.slot_descendants:5
+#: linkml_runtime.utils.schemaview.SchemaView.slot_parents:5 of
+msgid "include mixins (default is True)"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.class_ancestors:6
+#: linkml_runtime.utils.schemaview.SchemaView.class_children:6
+#: linkml_runtime.utils.schemaview.SchemaView.class_descendants:6
+#: linkml_runtime.utils.schemaview.SchemaView.class_leaves:5
+#: linkml_runtime.utils.schemaview.SchemaView.class_roots:5
+#: linkml_runtime.utils.schemaview.SchemaView.enum_ancestors:6
+#: linkml_runtime.utils.schemaview.SchemaView.slot_ancestors:6
+#: linkml_runtime.utils.schemaview.SchemaView.slot_children:6
+#: linkml_runtime.utils.schemaview.SchemaView.slot_descendants:6 of
+msgid "include is_a parents (default is True)"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.class_ancestors:7
+#: linkml_runtime.utils.schemaview.SchemaView.enum_ancestors:7
+#: linkml_runtime.utils.schemaview.SchemaView.slot_ancestors:7
+#: linkml_runtime.utils.schemaview.SchemaView.type_ancestors:5 of
+msgid "include self in set of ancestors"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.class_ancestors:9
+#: linkml_runtime.utils.schemaview.SchemaView.type_ancestors:7 of
+msgid "ancestor class names"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.class_children:1 of
+msgid "Return class children."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.class_children:3 of
+msgid "parent class name"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.class_children:7 of
+msgid "all direct child class names (is_a and mixins)"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.class_descendants:1 of
+msgid "Return the closure of class_children method."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.class_descendants:7
+#: linkml_runtime.utils.schemaview.SchemaView.slot_descendants:7 of
+msgid "include self in set of descendants"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.class_descendants:8 of
+msgid "descendants class names"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.class_induced_slots:1 of
+msgid ""
+"Retrieve all slots that are asserted or inferred for a class, with their "
+"inferred semantics."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.class_induced_slots:5 of
+msgid "inferred slot definition"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.class_leaves:1 of
+msgid "Return all classes that have no children."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.class_name_mappings:1 of
+msgid ""
+"Return a mapping between processed safe class names (following naming "
+"conventions) and classes."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.class_name_mappings:3 of
+msgid ""
+"For example, a class may have name 'named thing', the code-safe version "
+"is `NamedThing`"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.class_name_mappings:5 of
+msgid "mapping from safe names to class"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.class_parents:1 of
+msgid "Get the parents of a class."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.class_parents:3 of
+msgid "child class name"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.class_parents:6 of
+msgid "all direct parent class names (is_a and mixins)"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.class_roots:1 of
+msgid "Return all classes that have no parents."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.class_slots:1 of
+msgid "Return all slots for a class."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.class_slots:5 of
+msgid "only returns slots directly associated with a class (default is False)"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.class_slots:6 of
+msgid "include attribute declarations as well as slots (default is True)"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.class_slots:7 of
+msgid "all slot names applicable for a class"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.compress_uri:1 of
+msgid ""
+"Compress a URI or CURIE to a CURIE string using the schema's registered "
+"prefixes."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.compress_uri:3 of
+msgid "This is the inverse of :meth:`expand_curie`."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.compress_uri:5 of
+msgid "Resolution order:"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.compress_uri:7 of
+msgid ""
+"Try to compress *uri* with "
+":meth:`~linkml_runtime.utils.namespaces.Namespaces.curie_for`."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.compress_uri:9 of
+msgid ""
+"If compression fails but *uri* is already a valid CURIE, return it as-is "
+"(emitting a warning when it looks like a plain ``http(s)://`` URL to "
+"alert callers that disambiguation is impossible)."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.compress_uri:12 of
+msgid ""
+"If *uri* is a fully-qualified URI with no matching prefix, raise "
+":exc:`ValueError`."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.compress_uri:14 of
+msgid ""
+"If *uri* is neither a valid URI nor a valid CURIE, raise "
+":exc:`ValueError`."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.compress_uri:16 of
+msgid "A URI or CURIE string."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.compress_uri:17
+#: linkml_runtime.utils.schemaview.SchemaView.get_curie:15 of
+msgid "A CURIE string such as ``\"schema:Event\"`` or ``\"ex:something_else\"``."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.compress_uri:18 of
+msgid ""
+"When *uri* is a fully-qualified URI whose namespace is not registered, or"
+" when it is not a syntactically valid URI or CURIE."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.copy_schema:1 of
+msgid "Generate a copy of the schema."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.copy_schema:3 of
+msgid "name for the new schema, defaults to None"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.copy_schema:5 of
+msgid "copied SchemaDefinition, optionally with new name"
+msgstr ""
+
+#: ../../developers/schemaview.rst
+msgid "Return type"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.delete_class:1 of
+msgid "Delete a class from the schema."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.delete_class:3 of
+msgid "class to be deleted"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.delete_enum:1 of
+msgid "Delete an enum from the schema."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.delete_enum:3 of
+msgid "enum to be deleted"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.delete_slot:1 of
+msgid "Delete a slot from the schema."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.delete_slot:3 of
+msgid "slot to be deleted"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.delete_subset:1 of
+msgid "Delete a subset from the schema."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.delete_subset:3 of
+msgid "subset to be deleted"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.delete_type:1 of
+msgid "Delete a type from the schema."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.delete_type:3 of
+msgid "type to be deleted"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.enum_ancestors:1 of
+msgid "Return the closure of enum_parents method."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.enum_ancestors:3 of
+msgid "query enum"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.enum_ancestors:9 of
+msgid "ancestor enum names"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.enum_parents:1 of
+msgid "Get the parents of an enum."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.enum_parents:3 of
+msgid "child enum name"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.enum_parents:4 of
+msgid "include import closure (False)"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.enum_parents:5 of
+msgid "include mixins (default is False)"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.enum_parents:6
+#: linkml_runtime.utils.schemaview.SchemaView.type_parents:5 of
+msgid "all direct parent enum names (is_a and mixins)"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.expand_curie:1 of
+msgid "Expand a URI or CURIE to a full URI."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.expand_curie:4 of
+msgid "URI as a string"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_children:1 of
+msgid "Get the children of an element (any class, slot, enum, type)."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_children:3 of
+msgid "name of the parent element"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_children:4 of
+msgid "include mixins"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_children:5 of
+msgid "list of child element"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_class:1 of
+msgid "Retrieve a class from the schema."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_class:3 of
+msgid "name of the class to be retrieved"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_class:5 of
+msgid "class definition"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_classes_by_slot:1 of
+msgid "Get all classes that use a given slot, either as a direct or induced slot."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_classes_by_slot:3
+#: linkml_runtime.utils.schemaview.SchemaView.get_classes_modifying_slot:3 of
+msgid "slot in consideration"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_classes_by_slot:4 of
+msgid "supplement all direct slots with induced slots, defaults to False"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_classes_by_slot:5 of
+msgid "list of slots, either direct, or both direct and induced"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_classes_modifying_slot:1 of
+msgid "Get all ClassDefinitions that modify a given slot."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_classes_modifying_slot:4 of
+msgid "list of ClassDefinitions modifying the slot of interest"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_curie:1 of
+msgid ""
+"Return the CURIE for a schema element, compressing full URIs where "
+"possible."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_curie:3 of
+msgid ""
+"This is the CURIE-returning companion to :meth:`get_uri`.  It first "
+"resolves the element's declared URI via :meth:`get_uri`, then compresses "
+"it to a CURIE using the schema's registered prefixes via "
+":meth:`compress_uri`."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_curie:7 of
+msgid ""
+"When the declared URI is already a CURIE (the common case) it is returned"
+" unchanged.  When no URI is declared, :meth:`get_uri` constructs the "
+"fallback ``\"<default_prefix>:<element_name>\"`` CURIE, which is then "
+"returned as-is. When the URI is a full URI that cannot be compressed, a "
+":exc:`ValueError` is raised."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_curie:13 of
+msgid "Name of schema element or element object."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_curie:14 of
+msgid "Include imports closure when resolving the element."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_curie:16 of
+msgid ""
+"When the element's URI is a fully-qualified URI with no matching prefix "
+"registered in the schema, or when it is not a valid URI or CURIE."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_element:1 of
+msgid "Fetch an element by name."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_element:3 of
+msgid "query element"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_elements_applicable_by_identifier:1
+#: of
+msgid "Get a model element by identifier."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_elements_applicable_by_identifier:3
+#: of
+msgid ""
+"The model element corresponding to the given identifier as available via "
+"the id_prefixes mapped to that element."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_elements_applicable_by_identifier:7
+#: linkml_runtime.utils.schemaview.SchemaView.get_elements_applicable_by_prefix:7
+#: of
+msgid "Optional[str]"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_elements_applicable_by_prefix:1
+#: of
+msgid "Get a model element by prefix."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_elements_applicable_by_prefix:3
+#: of
+msgid ""
+"The model element corresponding to the given prefix as available via the "
+"id_prefixes mapped to that element."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_elements_applicable_by_prefix:6
+#: of
+msgid "the prefix of a CURIE"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_enum:1 of
+msgid "Retrieve an enum from the schema."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_enum:3 of
+msgid "name of the enum to be retrieved"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_enum:5 of
+msgid "enum definition"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_identifier_slot:1 of
+msgid "Retrieve the slot that is the identifier for the given class."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_identifier_slot:3
+#: linkml_runtime.utils.schemaview.SchemaView.get_key_slot:3
+#: linkml_runtime.utils.schemaview.SchemaView.get_type_designator_slot:3 of
+msgid "class name"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_identifier_slot:5 of
+msgid "slot that acts as identifier, if present"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_key_slot:1 of
+msgid "Retrieve the slot that is the key for the given class."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_key_slot:5 of
+msgid "slot that acts as key, if present"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_mapping_index:1 of
+msgid "Return an index of all elements keyed by the mapping value."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_mapping_index:3 of
+msgid "The index values are tuples of mapping type and element"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_mapping_index:6 of
+msgid "if true the index will be keyed by expanded URIs, not CURIEs"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_mapping_index:7 of
+msgid "index"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_mappings:1 of
+msgid "Get all mappings for a given element."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_mappings:3 of
+msgid "the query element"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_mappings:5 of
+msgid "expand CURIEs to URIs"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_mappings:6 of
+msgid "index keyed by mapping type"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_slot:1 of
+msgid "Retrieve a slot from the schema."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_slot:3 of
+msgid "name of the slot to be retrieved"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_slot:5 of
+msgid "include attributes"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_slot:6
+#: linkml_runtime.utils.schemaview.SchemaView.get_subset:5 of
+msgid "raise ValueError if not found"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_slot:7 of
+msgid "slot definition"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_slots_by_enum:1 of
+msgid ""
+"Get all slots that use a given enum: schema defined, attribute, or "
+"slot_usage."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_slots_by_enum:3 of
+msgid "enum in consideration"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_slots_by_enum:4 of
+msgid "list of slots, either schema or both class attribute defined"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_subset:1 of
+msgid "Retrieve a subset from the schema."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_subset:3 of
+msgid "name of the subset to be retrieved"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_subset:6 of
+msgid "subset definition"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_type:1 of
+msgid "Retrieve a type from the schema."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_type:3 of
+msgid "name of the type to be retrieved"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_type:5 of
+msgid "type definition"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_type_designator_slot:1 of
+msgid "Get the type designator slot for a class."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_type_designator_slot:5 of
+msgid "name of slot that acts as type designator for the given class"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_uri:1 of
+msgid "Return the CURIE or URI for a schema element."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_uri:3 of
+msgid ""
+"If the schema declares a specific URI for the element (e.g. "
+"``class_uri``, ``slot_uri``, ``type.uri``, ``enum_uri``), that declared "
+"URI is used. Otherwise — or when ``native=True`` — the *native* URI is "
+"constructed from the schema's ``default_prefix`` combined with the "
+"normalized element name."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_uri:8 of
+msgid ""
+"When ``native=True`` this method returns the element's ``definition_uri``"
+" value (as a CURIE, or expanded to a full URI when ``expand=True``).  The"
+" name-casing convention matches "
+":func:`linkml.utils.mergeutils.set_from_schema`:"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_uri:13 of
+msgid "**Slots** – :func:`~linkml_runtime.utils.formatutils.underscore`"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_uri:14 of
+msgid ""
+"**All other elements** (classes, types, enums, subsets) – "
+":func:`~linkml_runtime.utils.formatutils.camelcase`"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_uri:17 of
+msgid ""
+"When ``native=False`` (the default) the same casing is used for the "
+"native fallback (applied when the element has no declared URI), but the "
+"element's own declared URI takes precedence."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_uri:21 of
+msgid "name of schema element"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_uri:23 of
+msgid ""
+"return the native URI (``definition_uri`` semantics) rather than what is "
+"declared in the element's URI slot"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_uri:25 of
+msgid "expand the result from a CURIE to a full URI; defaults to ``False``"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_uri:27 of
+msgid ""
+"when constructing the native URI, insert the element type as a path "
+"segment (e.g. ``core:class/TestClass``)"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.get_uri:29 of
+msgid "URI or CURIE as a string"
+msgstr ""
+
+#: ../../docstring linkml_runtime.utils.schemaview.SchemaView.importmap:1 of
+msgid ""
+"Optional mapping between schema names and local paths/URLs, or in-memory "
+"schema dicts"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.imports_closure:1 of
+msgid "Return all imports."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.imports_closure:3 of
+msgid ""
+"Objects in imported classes override one another in a \"python-like\" "
+"order - from the point of view of the importing schema, imports will "
+"override one another from first to last, recursively for each layer of "
+"imports."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.imports_closure:7 of
+msgid "An import tree like::"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.imports_closure:19 of
+msgid "will override objects with the same name, in order::"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.imports_closure:23 of
+msgid "bool (default: ``True`` ) include imported schemas, recursively"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.imports_closure:24 of
+msgid ""
+"bool, optional (default: ``True`` ) (Deprecated, use ``imports`` ). if "
+"true, traverse recursively"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.imports_closure:26 of
+msgid "all schema names in the transitive reflexive imports closure"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.in_schema:1 of
+msgid "Retrieve the name of the schema in which an element is defined."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.in_schema:4 of
+msgid "name of schema in which element is defined"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.induced_class:1 of
+msgid "Generate an induced class."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.induced_class:3 of
+msgid "the class will have no slots"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.induced_class:4 of
+msgid "the class will have one attribute per `class_induced_slots`"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.induced_class:6 of
+msgid ""
+"Induced slots are represented as attributes as these are fully locally "
+"owner by the class :param class_name: base class name :param imports: "
+":return: induced class"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.induced_enum:1 of
+msgid "Generate an induced enum."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.induced_slot:1 of
+msgid "Generate a SlotDefinition with all properties materialized."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.induced_slot:3 of
+msgid ""
+"Given a slot, in the context of a particular class, yield a dynamic "
+"SlotDefinition that has all properties materialized."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.induced_slot:6 of
+msgid ""
+"This makes use of schema slots, such as attributes, slot_usage. It also "
+"uses ancestor relationships to infer missing values, for inheritable "
+"slots"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.induced_slot:9 of
+msgid "slot to be queries"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.induced_slot:10 of
+msgid "class used as context"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.induced_slot:12 of
+msgid "dynamic slot constructed by inference"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.induced_slot_range:1 of
+msgid ""
+"Retrieve all applicable ranges for a slot, falling back to the default if"
+" necessary."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.induced_slot_range:3 of
+msgid ""
+"Performs several validation checks if `strict` is True: - ensures that "
+"the slot has a range specified - requires the slot range to be set to a "
+"class with CURIE `linkml:Any` if one of the boolean specifiers is used "
+"for the range - ensures that only one of `any_of` and `exactly_one_of` is"
+" used if the range is `linkml:Any`"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.induced_slot_range:8 of
+msgid "the slot to be investigated"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.induced_slot_range:10 of
+msgid ""
+"whether or not to throw errors if there are validation issues with the "
+"schema, defaults to False"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.induced_slot_range:12 of
+msgid "set of ranges"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.induced_type:1 of
+msgid "Generate an induced type."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.induced_type:4 of
+msgid "induced type"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.inverse:1 of
+msgid ""
+"Determine whether the given name is a relationship, and return the "
+"inverse (if available)."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.inverse:3 of
+msgid "If that relationship has an inverse, returns the inverse."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.inverse:5
+#: linkml_runtime.utils.schemaview.SchemaView.is_mixin:5 of
+msgid "The name or alias of an element in the model"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.inverse:6 of
+msgid "inverse_name"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.is_inlined:1 of
+msgid "Return true if slot is inferred or asserted inline."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.is_inlined:3 of
+msgid "A slot is inlined when:"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.is_inlined:5 of
+msgid ""
+"``slot.inlined`` or ``slot.inlined_as_list`` is ``True`` (directly or "
+"inherited through the slot's ``is_a`` / ``mixins`` ancestry), **or**"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.is_inlined:7 of
+msgid ""
+"the slot's range is a class with no identifier/key slot (which forces "
+"inlining because there is no reference to use)."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.is_mixin:1 of
+msgid "Determine whether the given name is the name of a mixin."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.is_mixin:3 of
+msgid "An element is a mixin if one of its properties is \"is_mixin:true\""
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.is_mixin:6
+#: linkml_runtime.utils.schemaview.SchemaView.slot_is_true_for_metadata_property:8
+#: of
+msgid "boolean"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.is_multivalued:1 of
+msgid "Return True if slot is multivalued, else returns False."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.is_multivalued:3
+#: linkml_runtime.utils.schemaview.SchemaView.slot_is_true_for_metadata_property:6
+#: of
+msgid "slot to test for multivalued"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.is_multivalued of
+msgid "return boolean"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.is_relationship:1 of
+msgid "Test if a class represents a relationship or reified statement."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.is_relationship:5 of
+msgid "true if the class represents a relationship"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.is_slot_percent_encoded:1 of
+msgid "Return true if slot or its range is has a percent_encoded annotation."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.is_slot_percent_encoded:3 of
+msgid ""
+"This is true for type fields that are the range of identifier columns, "
+"where the identifier is not guaranteed to be a valid URI or CURIE"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.load_import:1 of
+msgid "Handle import directives."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.load_import:3 of
+msgid "The value of the import can be:"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.load_import:5 of
+msgid "a URL (specified as either a full URL or a CURIE)"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.load_import:6 of
+msgid "a local file path"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.load_import:7 of
+msgid "an in-memory schema dict supplied via the importmap"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.load_import:9 of
+msgid "The import should leave off the .yaml suffix."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.load_import:11 of
+msgid ""
+"If the import is a URL then the import is fetched over the network UNLESS"
+" this is a metamodel import, in which case it is fetched from within the "
+"linkml_runtime package, where the yaml is distributed. This ensures that "
+"the version of the metamodel imported matches the version of the "
+"linkml_runtime package."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.load_import:16 of
+msgid ""
+"In future, this mechanism may be extended to arbitrary modules, such that"
+" we avoid network dependence at runtime in general."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.load_import:19 of
+msgid ""
+"For local paths, the import is resolved relative to the directory "
+"containing the source file, or the URL of the source file, if it is a "
+"URL."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.materialize_derived_schema:1 of
+msgid "Materialize a schema view into a schema definition."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.materialize_patterns:1 of
+msgid "Materialize structured patterns into regular expressions in place."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.materialize_patterns:3 of
+msgid "include definitions from imported schemas, defaults to True"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.merge_imports:1 of
+msgid "Merge the full imports closure."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.merge_schema:1 of
+msgid "Merge another schema into this one."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.merge_schema:3 of
+msgid ""
+"If the other schema has an element with the same name as an element in "
+"this schema, then this element is NOT copied."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.merge_schema:6 of
+msgid "schema to be merged"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.merge_schema:7 of
+msgid "if True, then overwrite existing elements"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.namespaces:1 of
+msgid "Return the namespaces present in a schema."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.namespaces:3 of
+msgid ""
+"Note: the output of this function will differ, depending on whether any "
+"functions that process imports have been run."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.namespaces:5 of
+msgid "namespaces"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.ordered:1 of
+msgid ""
+"Order a dictionary of elements with some ordering method in "
+":class:`.OrderedBy`."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.permissible_value_ancestors:1 of
+msgid "Return the closure of permissible_value_parents method."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.permissible_value_ancestors:7
+#: linkml_runtime.utils.schemaview.SchemaView.permissible_value_ancestors:9 of
+msgid "..., defaults to True"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.permissible_value_ancestors:11 of
+msgid "closure of permissible_value_parents"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.permissible_value_descendants:1
+#: of
+msgid "Return the closure of permissible_value_children method."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.permissible_value_descendants:3
+#: of
+msgid ":enum"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.permissible_value_parents:1 of
+msgid "Get the parents of a permissible value."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.permissible_value_parents:3 of
+msgid "permissible value"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.permissible_value_parents:4 of
+msgid "enum for which this is a permissible value"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.permissible_value_parents:5 of
+msgid "all direct parent enum names (is_a)"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.resolve_pattern:1 of
+msgid ""
+"Return the effective regular-expression pattern for a slot or type "
+"definition."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.resolve_pattern:3 of
+msgid ""
+"Structured patterns are resolved using settings from the schema that "
+"defined the supplied definition. The definition and underlying schemas "
+"are not modified."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.resolve_pattern:6 of
+msgid "slot or type definition whose pattern should be resolved"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.resolve_pattern:7 of
+msgid "asserted or materialized regular-expression pattern, if present"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.set_modified:1 of
+msgid "Increase the number of schema modifications by 1."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.slot_ancestors:1 of
+msgid "Return the closure of slot_parents method."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.slot_ancestors:3
+#: linkml_runtime.utils.schemaview.SchemaView.slot_descendants:3 of
+msgid "query slot"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.slot_ancestors:8 of
+msgid "ancestor slot names"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.slot_applicable_range_elements:1
+#: of
+msgid "Retrieve all applicable metamodel elements for a slot range."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.slot_applicable_range_elements:3
+#: of
+msgid ""
+"(metamodel class names returned: class_definition, enum_definition, "
+"type_definition)"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.slot_applicable_range_elements:5
+#: of
+msgid ""
+"Typically any given slot has exactly one range, and one metamodel element"
+" type. Starting at LinkML 1.2, ranges can be defined as unions of "
+"multiple types."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.slot_applicable_range_elements:8
+#: of
+msgid ""
+"Additionally, if linkml:Any is a class_uri then this maps to the \"Any\" "
+"element"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.slot_applicable_range_elements:11
+#: of
+msgid "list of element types"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.slot_children:1 of
+msgid "Return slot children."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.slot_children:3 of
+msgid "parent slot name"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.slot_children:7 of
+msgid "all direct child slot names (is_a and mixins)"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.slot_descendants:1 of
+msgid "Return the closure of slot_children method."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.slot_descendants:8 of
+msgid "descendants slot names"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.slot_is_true_for_metadata_property:1
+#: of
+msgid "Return true if the value of the provided \"metadata_property\" is True."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.slot_is_true_for_metadata_property:3
+#: of
+msgid ""
+"For example, sv.slot_is_true_for_metadata_property('id','identifier') "
+"will return True if the slot id has the identifier property set to True."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.slot_is_true_for_metadata_property:7
+#: of
+msgid "controlled vocabulary for boolean attributes"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.slot_leaves:1 of
+msgid "Return all slots that have no children."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.slot_name_mappings:1 of
+msgid ""
+"Return a mapping between processed safe slot names (following naming "
+"conventions) and slots."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.slot_name_mappings:3 of
+msgid ""
+"For example, a slot may have name 'lives at', the code-safe version is "
+"`lives_at`"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.slot_name_mappings:5 of
+msgid "mapping from safe names to slot"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.slot_parents:1 of
+msgid "Return the parent of a slot, if it exists."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.slot_parents:3 of
+msgid "child slot name"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.slot_parents:6 of
+msgid "all direct parent slot names (is_a and mixins)"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.slot_range_as_union:1 of
+msgid "Retrieve all applicable ranges for a slot."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.slot_range_as_union:3 of
+msgid ""
+"Typically, any given slot has exactly one range, and one metamodel "
+"element type. LinkML 1.2 allows the use of range expressions, where "
+"ranges can be defined as unions."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.slot_range_as_union:7 of
+msgid "list of ranges"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.slot_roots:1 of
+msgid "Return all slots that have no parents."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.type_ancestors:1 of
+msgid "Return all ancestors of a type via typeof."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.type_ancestors:3 of
+msgid "query type"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.type_parents:1 of
+msgid "Return the parent of a type, if it exists."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.type_parents:3 of
+msgid "child type name"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.type_roots:1 of
+msgid "Return all types that have no parents."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.type_roots:3 of
+msgid "whether or not to include imports, defaults to True"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.type_roots:5 of
+msgid "list of all root types"
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.usage_index:1 of
+msgid "Fetch an index that shows the ways in which each element is used."
+msgstr ""
+
+#: linkml_runtime.utils.schemaview.SchemaView.usage_index:3 of
+msgid "dictionary of SchemaUsages keyed by used elements"
+msgstr ""
+
+#: ../../developers/sqlstore.rst:2
+msgid "SQLStore"
+msgstr ""
+
+#: linkml.utils.sqlutils.SQLStore:1 of
+msgid "A wrapper for a SQLite database."
+msgstr ""
+
+#: linkml.utils.sqlutils.SQLStore:3 of
+msgid "This provides two core operations for storing and retrieving data"
+msgstr ""
+
+#: linkml.utils.sqlutils.SQLStore:5 of
+msgid ":meth:`dump`"
+msgstr ""
+
+#: linkml.utils.sqlutils.SQLStore:6 of
+msgid ":meth:`load`"
+msgstr ""
+
+#: linkml.utils.sqlutils.SQLStore:8 of
+msgid "The wrapper transparently will take care of:"
+msgstr ""
+
+#: linkml.utils.sqlutils.SQLStore:10 of
+msgid "mapping your LinkML schema into SQL Tables"
+msgstr ""
+
+#: linkml.utils.sqlutils.SQLStore:11 of
+msgid "creating a SQL Alchemy ORM layer"
+msgstr ""
+
+#: linkml.utils.sqlutils.SQLStore:12 of
+msgid ""
+"mapping your data/objects in any LinkML compliant data format (json. "
+"yaml, rdf) into ORM objects"
+msgstr ""
+
+#: linkml.utils.sqlutils.SQLStore.compile:1 of
+msgid "Compile SQLAlchemy object model"
+msgstr ""
+
+#: linkml.utils.sqlutils.SQLStore.compile:3 of
+msgid "Uses Declarative by default."
+msgstr ""
+
+#: linkml.utils.sqlutils.SQLStore.compile:5 of
+msgid "Note that the SQLA model is different from the native dataclass model"
+msgstr ""
+
+#: linkml.utils.sqlutils.SQLStore.compile:7
+#: linkml.utils.sqlutils.SQLStore.compile_native:3 of
+msgid "compiled module"
+msgstr ""
+
+#: linkml.utils.sqlutils.SQLStore.compile_native:1 of
+msgid "Compile native python object model"
+msgstr ""
+
+#: linkml.utils.sqlutils.SQLStore.db_exists:1 of
+msgid "check if database exists, optionally create if not present"
+msgstr ""
+
+#: linkml.utils.sqlutils.SQLStore.db_exists:3 of
+msgid "create if does not exist"
+msgstr ""
+
+#: linkml.utils.sqlutils.SQLStore.db_exists:4 of
+msgid "recreate database, destroying any content if previously present"
+msgstr ""
+
+#: linkml.utils.sqlutils.SQLStore.db_exists:5 of
+msgid "path"
+msgstr ""
+
+#: linkml.utils.sqlutils.SQLStore.dump:1 of
+msgid "Store an element in the database"
+msgstr ""
+
+#: linkml.utils.sqlutils.SQLStore.from_sqla:1 of
+msgid "Translate from SQLAlchemy declarative module to native LinkML"
+msgstr ""
+
+#: linkml.utils.sqlutils.SQLStore.from_sqla:3 of
+msgid "sqla object"
+msgstr ""
+
+#: linkml.utils.sqlutils.SQLStore.from_sqla:4 of
+msgid "native dataclass object"
+msgstr ""
+
+#: linkml.utils.sqlutils.SQLStore.load:1 of
+msgid "Loads a LinkML object from the wrapped SQLite database"
+msgstr ""
+
+#: linkml.utils.sqlutils.SQLStore.to_sqla:1 of
+msgid "Translate native LinkML object to SQLAlchemy declarative module"
+msgstr ""
+
+#: ../../docstring linkml.utils.sqlutils.SQLStore.use_memory:1 of
+msgid ""
+"//docs.sqlalchemy.org/en/20/dialects/sqlite.html#using-a-memory-database-"
+"in-multiple-threads"
+msgstr ""
+
+#: ../../docstring linkml.utils.sqlutils.SQLStore.use_memory of
+msgid "type"
+msgstr ""
+
+#: ../../docstring linkml.utils.sqlutils.SQLStore.use_memory:3 of
+msgid "https"
+msgstr ""
+
+#: ../../developers/sqlstore.rst:12
+msgid "Command Line"
+msgstr ""
+
+#: ../../linkml-sqldb:1
+msgid "Run the LinkML SQL CLI."
+msgstr ""
+
+#: ../../developers/sqlstore.rst
+msgid "Options"
+msgstr ""
+
+#: ../../linkml-sqldb:1
+msgid ""
+"Increase the default limit for maximum field size. See "
+"https://docs.python.org/3/library/csv.html#csv.field_size_limit"
+msgstr ""
+
+#: ../../linkml-sqldb:1
+msgid "Show the version and exit."
+msgstr ""
+
+#: ../../developers/sqlstore.rst
+msgid "Commands"
+msgstr ""
+
+#: ../../linkml-sqldb:1
+msgid "Dumps data to a SQL store"
+msgstr ""
+
+#: ../../linkml-sqldb:1
+msgid "Loads data from a SQL store"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:2
+msgid "Tool Implementer Guide"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:4
+msgid ""
+"This guide is for developers of *generic* LinkML tools that operate over "
+"the linkml metamodel, for example:"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:7
+msgid "Generic Web-based data submission tools driven by a LinkML schema"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:8
+msgid "Tools that produce or modify LinkML schemas"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:9
+msgid "Tools that analyze schemas or align schemas or schema elements"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:10
+msgid "Tools that auto-genete APIs from schemas"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:11
+msgid ""
+"Generic faceted data browsers that flexibly operate over multiple schemas"
+" (see `this draft <https://docs.google.com/document/d"
+"/1jOLRF_doeSomVxZD5H8Ig_WujQ-2sNxhvWBmojZos3o/edit>`_)"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:13
+msgid "Schema editors for LinkML itself"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:16
+msgid ""
+"This guide is *not* intended for developers of *specific* applications "
+"that are built for any one particular schema. For example, if I am "
+"building an application geared towards entering phenotypic data about "
+"patients then I may want to build that application around a schema for "
+"patients. In this case, my application isn't intended to work with other "
+"schemas, and hence does not need to know anything about the linkml "
+"metamodel."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:25
+msgid ""
+"An example of a generic-schema driven editing application is json-editor "
+"`<https://github.com/json-editor/json-editor>`_, which provides a way to "
+"create instance data for an arbitrary JSON-Schema."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:29
+msgid ""
+"[react-jsonschema-form](https://rjsf-team.github.io/react-jsonschema-"
+"form/) is based on the same idea."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:32
+msgid ""
+"Another example is `DataHarmonizer "
+"<https://github.com/cidgoh/DataHarmonizer>`_ which provides a "
+"spreadsheet-like data entry interface for any \"flat\" LinkML schema."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:38
+msgid "General Considerations"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:40
+msgid ""
+"Any generic LinkML application will be driven by a LinkML *model* "
+"(schema), which itself conforms to the `LinkML metamodel "
+"<https://w3id.org/linkml>`_. It follows that these applications will "
+"itself need to conform to that model."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:45
+msgid ""
+"One challenge is that the LinkML metamodel includes many different "
+"features, not all of which may be required for a particular application. "
+"See the section on Schema Conformance Levels for guidance here, as this "
+"will help you target your application to a particular profile."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:51
+msgid ""
+"Another challenge is working with schemas themselves. The native syntax "
+"for LinkML is YAML, and YAML parsers are provided with all major "
+"languages. However, you will likely need to do more than parse the model."
+" There is a lot of \"business logic\" associated with a model. For "
+"example, the rules that govern :doc:`inheritance and refinement of slots "
+"</schemas/inheritance>`."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:58
+msgid ""
+"For Python applications, the SchemaView library provides this business "
+"logic, but currently this logic must be re-implemented for different "
+"languages. This may be a concern if you are building web applications in "
+"JavaScript. The section on Working with Other Languages addresses this."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:64
+msgid ""
+"Another challenge with building generic applications is making these "
+"configurable at the schema level for different domains. The section on "
+"customization and application hints deals with this."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:68
+msgid ""
+"Finally, you may wish to target a different framework than LinkML itself."
+" For semantic web applications, ShEx or SHACL may be a good choice to "
+"build applications from. One advantage of LinkML is that you can author "
+"in LinkML and compile to these other frameworks. But there are trade-offs"
+" here. See the section on Other Frameworks."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:76
+msgid "Schema Conformance Levels"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:78
+msgid ""
+"LinkML is a rich language supporting extensible types, inheritance, use "
+"of Linked Data IRIs, ontological enums, imports, rules, boolean "
+"constructs. It can be daunting to consider building a tool that supports "
+"all of this. Thankfully this is not necessary."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:83
+msgid ""
+"We are including support for the notion of \"conformance levels\" or "
+"\"profiles\" to LinkML. This will allow applications to clearly state "
+"what parts of the specification are supported, and for people deploying "
+"the application to adapt accordingly."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:88
+msgid ""
+".note:: An example use case is a simple questionnaire UI/application that"
+" is"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:89
+msgid ""
+"driven by a LinkML schema, where each question is a slot and each answer "
+"either free text or in the case of multiple choice, an enum. There is no "
+"need for inheritance in this case, so the application only needs to pay "
+"attention to elements in the schema such as `slots` and "
+"`permissible_values`."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:96
+msgid ""
+"Currently specific conformance levels in LinkML have not been defined, "
+"but current thinking is to have different categories:"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:99
+msgid ""
+"A *structural* conformance level that pertains to logical parts of the "
+"schema"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:102
+msgid ""
+"The minimal level would include `classes`, `attributes`, `range` and "
+"basic builtin types, as well as cardinalities"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:104
+msgid "The next level would include class inheritance and slots, and basic enums"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:106
+msgid ""
+"The level above this would include slot inheritance, and slot overrides "
+"with `slot_usage`"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:108
+msgid "The highest level would include boolean expressions and rules"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:110
+msgid ""
+"A *metadata* conformance level that pertains to informational aspects of "
+"the schema that do not drive validation or inference"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:113
+msgid "minimal metadata would include metaslots for `description`, `comments`"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:115
+msgid ""
+"above this, a minimal semantic level would include class and slot uris, "
+"and mappings"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:117
+msgid "the full level would include all possible metaslots"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:119
+msgid ""
+"The LinkML framework provides some functionality for being able to do "
+"transformations \"down\" levels. For example, a rich schema that uses "
+"inheritance and `slot_usage` can be \"rolled down\" to a schema that "
+"includes only leaf elements, with inferred slots materialized as "
+"attributes. The resulting schema will be less rich, but may be sufficient"
+" for certain kinds of applications."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:126
+msgid "See the YAML Generator for one such tool."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:129
+msgid "Other Languages"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:131
+msgid ""
+"LinkML is programming language neutral. However, currently much of the "
+"stack for introspecting schemas is written in Python."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:134
+msgid ""
+"For example, in Python, if you want a list of slots for that class you "
+"can use :attr:`class_slots "
+"<linkml_runtime.utils.schemaview.SchemaView.class_slots>`. But what if "
+"you are building a generic JavaScript data entry widget that will work "
+"for any LinkML class?"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:139
+msgid "There are a few broad approaches here:"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:141
+msgid ""
+"1. Use the direct output of your language's YAML/JSON parser, and "
+"implement logic ad-hoc"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:143
+msgid ""
+"2. Develop a full blown analog of the Python SchemaView class for your "
+"language"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:145
+msgid ""
+"3. Write Python code to transform LinkML YAML into a native form geared "
+"for your application"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:149
+msgid ""
+"The first approach may be easiest, but we would only recommend this for "
+"simple schemas (low structural conformance -- see above)."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:152
+msgid ""
+"If you are interested in approach 2, please make an issue on our GitHub "
+"repo so we can coordinate! We may have suggestions for general strategies"
+" for bootstrapping. And we may already have prototype implementations for"
+" your language."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:157
+msgid ""
+"For example, we have a prototype Java code generator that can create Java"
+" classes for any LinkML model. The LinkML metamodel is in LinkML, so this"
+" can be used to make a Java object model for LinkML itself, which can "
+"help bootstrap efforts to make domain logical libraries."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:163
+msgid "Materializing imports and inferences"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:165
+msgid ""
+"The :doc:`linkml generator <../generators/linkml>` can be used to "
+"materialize imports closure and to materialize inferred/induced slots as "
+"attributes. This frees the client logic from needing to implement this "
+"logic locally."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:172
+msgid "General Guidelines for applications"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:174
+msgid ""
+"These guidelines apply to how applications should use elements of the "
+"LinkML metamodel."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:177
+msgid ""
+"Applications should use `title <https://w3id.org/linkml/>`_ to obtain the"
+" user-friendly name for a slot. For example a spreadsheet-like data entry"
+" tool should display these as column headers"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:181
+msgid "If `title` field is not available, use the `name` slot"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:182
+msgid ""
+"The `description <https://w3id.org/linkml/description>`_ slot should be "
+"used to provide information to users, e.g. as tool-tips"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:184
+msgid ""
+"The `pattern <https://w3id.org/linkml/pattern>`_ slot should be used to "
+"constrain values entered by the user"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:186
+msgid ""
+"The `required <https://w3id.org/linkml/required>`_ slot should be used to"
+" indicate to users if a field is not filled in. Applications MAY choose "
+"to still allow such data to be saved, e.g. if the user is in an "
+"intermediate state"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:190
+msgid ""
+"The `multivalued <https://w3id.org/linkml/multivalued>`_ slot should be "
+"used to indicate whether data should be inputted or displayed as a "
+"list/set"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:193
+msgid ""
+"The `range <https://w3id.org/linkml/range>`_ slot should be used to "
+"constrain values for a slot. The application should also apply relevant "
+"logic to this calculation depending on conformance level supported."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:197
+msgid ""
+"The URI of a construct may be used to provide links for a user to find "
+"more information in an element. For example, in a data entry form a "
+"column may have a hyperlink to complete documentation on that data "
+"dictionary element"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:201
+msgid ""
+"An application may use the primary URI of a concept or its mappings to "
+"look up semantics for the type and behave appropriately (see examples "
+"with geolocation below)"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:204
+msgid ""
+"Minimally, data entry applications should treat enums as dropdowns or "
+"radio-button selectors"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:206
+msgid ""
+"In a data entry application, a slot that is multivalued and has a range "
+"of an enum may be implemented as a multi-select."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:208
+msgid ""
+"Enums that take exactly two possible permissible values may be displayed "
+"as toggles"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:210
+msgid ""
+"Applications may choose to use standard ontology browsers such as OLS or "
+"BioPortal, or standard query endpoints to obtain more information on "
+"enums. See below."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:215
+msgid "Slots that may potentially be added to provide applications with hints:"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:218
+msgid "precedence order"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:219
+msgid "grouping categories"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:224
+msgid "Customizing and application hints"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:226
+msgid ""
+"One challenge with generic applications is that they often look and "
+"feel... generic. This can have some advantages, e.g. consistent look and "
+"feel. But in general UX can be improved by customizing things."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:230
+msgid "There are three broad approaches:"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:232
+msgid ""
+"Make a custom application, with custom domain logic implemented "
+"programmatically"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:233
+msgid "Define configuration files"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:234
+msgid "Add schema hints"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:236
+msgid ""
+"The first approach is out of scope for this guide -- but if you do go "
+"down this route, the LinkML framework provides various utilities that may"
+" help, such as the ability to generate custom language bindings."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:240
+msgid ""
+"The other two approaches are fairly similar and involve providing a "
+"mechanism for a generic application to customize look, feel, and behavior"
+" in a way that doesn't require changing software/code."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:245
+msgid "External Configuration"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:247
+msgid ""
+"External configuration files may be best for \"style sheet\" type "
+"configurations for controlling colors, shapes, sizes, etc. These could "
+"potentially be tweaked by an individual user."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:251
+msgid ""
+"It is easy to roll your own configuration format, but we would recommend "
+"creating a schema for your configuration data model. An example of this "
+"is `KGViz Schema <https://berkeleybop.github.io/kgviz-model/>`_ which is "
+"a stylesheet language for visualizing ontology graphs, based on "
+"`Graphviz<https://graphviz.org/>`."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:258
+msgid "Schema Hints"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:260
+msgid ""
+"Schema hints embed additional information in the schema itself. In "
+"contrast to external configurations, this is harder for a user to change,"
+" and so is best suited for 'centralized' configuration."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:264
+msgid ""
+"A simple example might be a slot that takes a string as range. A generic "
+"data entry application has no way of knowing how big a text entry box to "
+"provide, and whether this should accept single-line or multi-line output."
+" The application could 'play it safe' and give the user a large multi-"
+"line box, but this would be poor UX if the string field is always a "
+"3-letter code."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:271
+msgid ""
+"LinkML allows for slots and types to be annotated with information that "
+"would serve as hints for applications. It is up to you the level of "
+"granularity you provide here. However, specifying the precise number of "
+"rows and columns may be embedding too much application logic in the "
+"schema. Instead we encourage thinking of \"semantic types\". For example,"
+" you could define two types:"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:305
+msgid "And then hardcode these types into the application."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:307
+msgid "A more flexible approach would be instead to use annotations on the types:"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:329
+msgid ""
+"This is better as you can reuse the same vocabulary on different types, "
+"and you introduce decoupling between specific schemas and your "
+"application."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:333
+msgid ""
+"In this case, we are reusing the `dash vocabulary "
+"<https://datashapes.org/forms.html>`_ which is intended for exactly this "
+"kind of purpose. Furthermore, if you compile your schema to SHACL then it"
+" will have the dash annotations, allowing you to leverage generic SHACL "
+"applications (next section)."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:340
+msgid "Using ontologies and standard vocabularies to drive behavior"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:342
+msgid ""
+"Consider a schema that reuses standard vocabularies such as wgs84 for "
+"slots:"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:372
+msgid ""
+"Applications may choose to have specific behavior for lat-long fields, "
+"for example, including a map widget. Applications may also choose to use "
+"mappings as well as the primary URI."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:377
+msgid "Handling enums"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:379
+msgid ""
+"In addition to the general guidance above, applications may allow for "
+"custom behavior with enums."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:382
+msgid ""
+"Applications may choose to display enum permissible values as a "
+"hierarchy, especially if there are many permissible values. The hierarchy"
+" is not provided in the schema itself, but additional APIs or ontology "
+"files can be used. The choice of which relationship types to display in "
+"the hierarchy may be ontology or application dependent but applications "
+"are encouraged to use standard annotations from an ontology like OMO."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:390
+msgid ""
+"For open-ended enums or enums with very many permissible values, "
+"applications may choose to use an autocomplete service from an existing "
+"ontology. This has the advantage of lookup on multiple different aliases."
+" However, note the autocomplete service may return more values than are "
+"present in the permissible value list."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:398
+msgid "Handling units and quantities"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:400
+msgid ""
+"There are a wide variety of ways to model quantities, and these are use "
+"case dependent. Is it important to capture ranges or precision/error "
+"bars? Is the unit baked in to the slot, or does the user specify this? Is"
+" the quantity captured as a single parseable text string, or is a complex"
+" object used?"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:406
+msgid ""
+"The modeling decisions will vary based on the use case. However, if "
+"certain conventions are followed, then generic applications can be made "
+"'smart'."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:410
+msgid ""
+"For example, if we model quantity values as classes and reuse the concept"
+" from the standard `qudt<http://qudt.org/>` vocabulary:"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:437
+msgid ""
+"Then applications can be aware of the semantics of this field and act "
+"accordingly; for example:"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:440
+msgid ""
+"allow free text entry and use a library like "
+"`quantulum<https://github.com/marcolagi/quantulum>` to parse into "
+"structured form"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:442
+msgid "allow for conversion between units"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:443
+msgid "use sliders to allow input"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:444
+msgid "etc"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:448
+msgid "Using other frameworks"
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:450
+msgid ""
+"You should also feel free to build applications that use other "
+"frameworks. You can compile to these from LinkML, but be aware that you "
+"will be restricted to the expressivity of that language--e.g. a project "
+"like json-edit can only make use of what is expressible in JSON Schema."
+msgstr ""
+
+#: ../../developers/tool-developer-guide.rst:456
+msgid ""
+"If considering a non-LinkML framework for form-based data entry we would "
+"strongly recommend SHACL + DASH. See `Form Generation using SHACL and "
+"DASH <https://datashapes.org/forms.html>`_."
+msgstr ""
+
+#: ../../developers/using-sql-dbs.rst:2
+msgid "Using SQL Databases"
+msgstr ""
+
+#: ../../developers/using-sql-dbs.rst:4
+msgid ""
+"`SQL Alchemy <https://docs.sqlalchemy.org/>`_ is a SQL framework for "
+"python. It has a core layer, and an ORM layer."
+msgstr ""
+
+#: ../../developers/using-sql-dbs.rst:9
+msgid ":doc:`/generators/sqlalchemy` for generating SQL Alchemy code"
+msgstr ""
+
+#: ../../developers/using-sql-dbs.rst:10
+msgid ":doc:`/generators/sqltable` for generating SQL DDL"
+msgstr ""
+
+#: ../../developers/using-sql-dbs.rst:12
+msgid ""
+"The :doc:`SQLStore <sqlstore>` class provides a convenient wrapper around"
+" these generators for working with SQL Data"
+msgstr ""
+
