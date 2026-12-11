@@ -54,6 +54,7 @@ jobs:
       - name: Generate translated PO files
         working-directory: ${{ env.OMEGAT_PROJECT }}
         run: |
+          mkdir -p target tm
           gradle --no-daemon translate
           ls -R target
 
