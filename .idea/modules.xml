@@ -2,11 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/linkml.iml" filepath="$PROJECT_DIR$/.idea/linkml.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/linkml-docs-ja.iml" filepath="$PROJECT_DIR$/.idea/linkml-docs-ja.iml" />
-      <module fileurl="file://$PROJECT_DIR$/.idea/linkml-runtime.iml" filepath="$PROJECT_DIR$/.idea/linkml-runtime.iml" />
-      <module fileurl="file://$PROJECT_DIR$/.idea/personinfo.iml" filepath="$PROJECT_DIR$/.idea/personinfo.iml" />
-      <module fileurl="file://$PROJECT_DIR$/.idea/upstream.iml" filepath="$PROJECT_DIR$/.idea/upstream.iml" />
     </modules>
   </component>
 </project>

@@ -22,6 +22,7 @@ concurrency:
 
 env:
   OMEGAT_PROJECT: omegat-linkml-ja
+  LINKML_PROJECT: upstream
   LANGUAGE: ja
 
 jobs:
@@ -30,8 +31,11 @@ jobs:
     steps:
       - name: Checkout linkml-docs-ja (with upstream submodule)
         uses: actions/checkout@v6
+      - name: Checkout Upstream linkml project
+        uses: actions/checkout@v6
         with:
-          submodules: true        # fetch-depth 1 がサブモジュールにも適用される
+          repository: linkml/linkml
+          path: ${{ env.LINKML_PROJECT }}
 
       - name: Checkout OmegaT team project
         uses: actions/checkout@v6
@@ -50,6 +54,11 @@ jobs:
         uses: gradle/actions/setup-gradle@v6
         with:
           gradle-version: "8.14"
+
+      - name: Set up plugin
+        run: |
+          mkdir -p ${{ env.OMEGAT_PROJECT }}/build/omegat/plugins/
+          cp plugins/omegat-sphinx-filter*.jar ${{ env.OMEGAT_PROJECT }}/build/omegat/plugins/
 
       - name: Generate translated PO files
         working-directory: ${{ env.OMEGAT_PROJECT }}
